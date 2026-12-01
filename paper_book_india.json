@@ -9,7 +9,7 @@
     "ITC.NS"
   ],
   "sleeve": 2000.0,
-  "cash": 2336.1930190360167,
+  "cash": 2337.0750938728875,
   "positions": {
     "ICICIBANK.NS": {
       "qty": 1,
@@ -32,7 +32,36 @@
       "avg_price": 752.1999816894531
     }
   },
-  "pending": [],
+  "pending": [
+    {
+      "symbol": "ICICIBANK.NS",
+      "action": "TARGET",
+      "target_value": 2145.16,
+      "reason": "Rebalancing ICICIBANK: underweight at 16% of the book vs 20% target; volatility against (-0.94, trusted 22%); trend supportive (+0.99, trusted 17%)",
+      "queued_on": "2026-11-30"
+    },
+    {
+      "symbol": "PETRONET.NS",
+      "action": "TARGET",
+      "target_value": 2145.16,
+      "reason": "Buying PETRONET: 0% -> 100% of its share; trend supportive (+0.96, trusted 17%); momentum supportive (+0.43, trusted 28%)",
+      "queued_on": "2026-11-30"
+    },
+    {
+      "symbol": "IOC.NS",
+      "action": "TARGET",
+      "target_value": 459.24,
+      "reason": "Trimming IOC: 93% -> 21% of its share; news against (-0.63, trusted 33%); momentum against (-0.53, trusted 28%); material news overrode the waiting period",
+      "queued_on": "2026-11-30"
+    },
+    {
+      "symbol": "ITC.NS",
+      "action": "TARGET",
+      "target_value": 2145.16,
+      "reason": "Adding to ITC: 58% -> 100% of its share; news supportive (+0.70, trusted 33%); momentum against (-0.63, trusted 28%)",
+      "queued_on": "2026-11-30"
+    }
+  ],
   "trades": [
     {
       "date": "2026-09-25",
@@ -446,10 +475,17 @@
       "benchmark_equity": 11391.19,
       "cash": 2336.19,
       "holdings": 5
+    },
+    {
+      "date": "2026-11-30",
+      "equity": 10725.82,
+      "benchmark_equity": 11370.02,
+      "cash": 2337.08,
+      "holdings": 5
     }
   ],
   "benchmark": {
-    "cash": 81.59832732768996,
+    "cash": 81.62913635360519,
     "positions": {
       "HDFCBANK.NS": {
         "qty": 2,
@@ -475,7 +511,7 @@
     "started": true,
     "started_on": "2026-09-24"
   },
-  "cash_accrued_through": "2026-11-27",
-  "last_session": "2026-11-27",
-  "last_run_utc": "2026-11-27T11:04:39.809306+00:00"
+  "cash_accrued_through": "2026-11-30",
+  "last_session": "2026-11-30",
+  "last_run_utc": "2026-12-01T06:00:14.302905+00:00"
 }

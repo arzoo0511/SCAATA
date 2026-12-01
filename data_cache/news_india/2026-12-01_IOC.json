@@ -1,0 +1,322 @@
+{
+  "symbol": "IOC.NS",
+  "date": "2026-12-01",
+  "headlines": [
+    {
+      "title": "Retail prices of petrol & diesel remain unchanged for general public: Indian Oil Corporation Ltd.",
+      "source": "News On AIR",
+      "published_utc": "2026-12-01T01:26:00+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPMVlzRnV6RkpfT0tQQzNMZHNnQmRManRLZWhOR1YzdkQzaVNTdUF3NnJrVVhKelBJalFaRmVVcE5yeVVPQm43cWhPMHdrd2w5dS1ncDBGTXdGWE4yY2hBbG1rTnpDZjB1bGVlX0VYTDVsOWZSUi1iSVNzWVMtNUltczNsSlNYak5lckhVQzJjQUJHbWRwQWc1T2MwczBVd3VNTVNLbE8zbFF4akw0MEFMejFUUGd1dGx5ekFV?oc=5",
+      "relevant": true,
+      "sentiment": 0.0,
+      "material": 0.1,
+      "scorer": "openai/gpt-oss-120b",
+      "event": "crude"
+    },
+    {
+      "title": "Indian Oil Producers: Elevated Crude Prices and Upstream Revenue Exposure",
+      "source": "Kalkine India",
+      "published_utc": "2026-11-30T12:14:00+00:00",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZ1laSVVJVERhZk1CaEdRWXRKUnRHRF90S3lXdVpQZUNwV1FPUGZDemY0ZVh1S2Z1TVFlNHkxT0YweXZQSm5IRi1WQV94UUd5c0d4ajBrRHcza1ViTEVqUTEwdzY4azFzSU9TSHNUaVBCZXE1QUFPS3BkMm5SUGVPa1N4UDlrX0VvdUhwbjdaVFVxVUpTQzFJM1JIRjNSRzhTMVlSaUxETU5rVVk1U3gxMg?oc=5",
+      "relevant": true,
+      "sentiment": -1.0,
+      "material": 0.6,
+      "scorer": "openai/gpt-oss-120b",
+      "event": "results"
+    },
+    {
+      "title": "Indian Oil pipeline unions seek President's intervention to stop restructuring within PSU",
+      "source": "PSU Watch",
+      "published_utc": "2026-11-30T10:49:01+00:00",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOeW1FT3plQktVOUZLUFU5Q0xiT2VNeVRiZXV0RFRrYmxneEZUUEhUUUFBU3JEeXVRQTBxMUtNc0E4dFJ5VGNEbnpOTkRFNFRLeVI1Yk1xUzd5SDJrSExlTF9wUFg4YThYd3NLZmNDWkU1Qk1XeWltaUc2OW5zTzZCNlduUXlhTF9pUTVOSmNtd25HS1IweTZzM0l0ZXhXU1lyWktfUU5CWmd4Sjg1RlZNdzRqMWkxZXlmejVySl9R0gHLAUFVX3lxTFByS2tHV3M5dlRmMkNhRXpNYzVWbTc2Y2V1SkdkMlNnTW5jQVIzZXhmN1JfNndVS3pDTDhOS0NnU2wzRnJYWEczUHJ6TDkyWHlLZ000X0x4dV9rRTJEbkM5bEoySGVpeDI1bGFGU3hZWUVpSGVEM0s5RzlIT2lrSHBKWFFuOEl6RndOQ3NKblFBcGVNbmo0ODk1RXpXdkFZc0twUEFCVEZJWFI2b2RPNXJPMkROci1DRkNXUVY4RWtHQUl6bjNPMU1NV2Yw?oc=5",
+      "relevant": true,
+      "sentiment": -1.0,
+      "material": 0.5,
+      "scorer": "openai/gpt-oss-120b",
+      "event": "business"
+    },
+    {
+      "title": "LPG Cylinder Price Hike From December 1: Will Domestic and Commercial Gas Become Costlier? Check Company-Wise Expected Rate Changes",
+      "source": "Jagran Josh",
+      "published_utc": "2026-11-30T07:30:40+00:00",
+      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNaG0zc0dFUkg0QjNESlR0ZUFWdlZQWTJ6VnZNMUF5UGRkdW51RHVtblQ1S1RpRmZndVoxRHFucjU2ZUdURlh3UVREamJqd3A4dEliMnJ0Wmh3ODc0T193Y1lEOXFyeEYtQVVicnBkZEk0X1Y3b3d4RDNyRHMtNVVNRGRWcTZ6UGlyVlNraWphUnZOcXpzNWpTSEJaSVBDRThLMHRtOS1qWHRkT3pFT1lNQkdMQllIcW1ULWlEN0twTEZvQzYySndXMEx4bUhTeGJpYUJTdHNZNVl1czJtZ1VhNzdGV0thMHllVm9hNnZB0gH0AUFVX3lxTFBVUWxJbHkzc2M2Umlab0lPdlg2aHZ4V1BKbnlMWlRpck1NQVdLOE1SamZWUGYzTi00eHcyV0djc2dyZ1BlV3BYXzJWYWJSNi1lU0lBWWhhOW15Y25zaGNtUHd3MFB4UTFXTS1yQXRfN1g0WGc0bVh1UUtRbnRWUmt6NW1jdEl0U1hfWDVBMk5ZT2xYU2JOQTdvUkxNbmhvdnFnblJWdllaSkdXM0ZsbExwV3N0dnNiQ2Q4NjM5X3FES3hCUkZXLUgxTTVtbE1QVTVmYmt6MzRMUDJ2Qnk2OXZLcVhOYUNjZDdGV1k0YlJpMkZJOUc?oc=5",
+      "relevant": false,
+      "sentiment": 0.0,
+      "material": 0.0,
+      "scorer": "openai/gpt-oss-120b",
+      "event": "crude"
+    },
+    {
+      "title": "Karnataka Issues Notice To IOC Over Excessive Ethanol In Petrol",
+      "source": "Trak.in",
+      "published_utc": "2026-11-30T07:21:03+00:00",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOM3B5UC1qaTFlbFZBVUFIbGdEWU9BNlhSRU41UkpyT2piWVBuMjNaVkI2WGtmbEY0cmRGSjRaaGVZQjBVSldlYkZpOUloY2Q0eHU1UERUYm1faHRGTlc4R2pfRFNhQWlMbHBpQ0dXTHNVNzJmaXNvZnZQcGI3RUZlaUllNVZxU25fdDllblYwSXRDQQ?oc=5",
+      "relevant": true,
+      "sentiment": -1.0,
+      "material": 0.4,
+      "scorer": "openai/gpt-oss-120b",
+      "event": "crude"
+    },
+    {
+      "title": "Indian Oil Share Price - Live NSE: IOC Stock Price & Chart",
+      "source": "Upstox",
+      "published_utc": "2026-11-30T04:56:04+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBGZVNnY0dLam9NNTc3Y2MwNzgwVEV4Mmo0V3lpcHp6MXFqT1l6UGlLNWR3dFZCeVRIVjI2bm5lMmdWQ3pfbkcyckx0Tkh5elZhd2dkQVN5NEhTRWswVmliengyU1hYRjZudUE?oc=5",
+      "relevant": false,
+      "sentiment": 0.0,
+      "material": 0.0,
+      "scorer": "openai/gpt-oss-120b",
+      "event": "other"
+    },
+    {
+      "title": "HPCL, IndiGo, Asian Paints: Oil-linked stocks in focus as OPEC+ delays sharing oil output target for 2027; things to know",
+      "source": "Upstox",
+      "published_utc": "2026-11-30T02:57:37+00:00",
+      "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNczBQOW9hWUVRWXdzX1MzSFRlM1pNeElSalZPSWlNSUt5Nnhudlk5NGtmQVFzVWFsYlNWYUh0anVrSzRjbmZfZHY2MGpvRzlpZlFJUGZtdHpuUmdMd1NkYzA4OU9iNFFXYkNqTFQ3OTB2RkhIekdrSlFOMTd0blNndG9zelJRczZqdzJBZnFfa2J3bGNpeVl3cUxQckNOaTJ4UlIxbjlqdXZ4eDdhdi1VZjlEdllTakNqOWZvYi1YN0xBTFpZZ20xMklOWENuUWFRTUV5QW9xdWVrM1BtTlpHWkZxenpNZ1BPanREbE9nSV83MGJ0ZVJodQ?oc=5",
+      "relevant": false,
+      "sentiment": 0.0,
+      "material": 0.0,
+      "scorer": "openai/gpt-oss-120b",
+      "event": "crude"
+    },
+    {
+      "title": "India's Russian Oil Imports Fall 40% From July Peak as Gulf Supplies Return",
+      "source": "Industry Odisha",
+      "published_utc": "2026-11-30T00:00:05+00:00",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQU2VjNzJhQU1uSVc4S05UazRpck15Y1JIc0FfWmNsV1VfNnRVcTV2Ni1hWVNJWHNZZlZfVzNfeVNrbFdzTGRGRnJNdURCcjF6alVzeHROS29PcnRNUjl1QnJOYWdheVh1VVpDQkhSWnVlZDNXcjZKSXRuaXB2dlROdENqNWpLVGhudUMzd1k1VGhSczRDaUtUMEV6VnByTjBpZ1BaZ3R1clRlNkhrdDA0SQ?oc=5",
+      "relevant": false,
+      "sentiment": 0.0,
+      "material": 0.0,
+      "scorer": "openai/gpt-oss-120b",
+      "event": "other"
+    },
+    {
+      "title": "Indian Oil Corporation Limited (IOC.NS) stock price, news, quote and history",
+      "source": "Yahoo Finance Singapore",
+      "published_utc": "2026-11-29T22:24:43+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE96NGNHRU9YQXRlcnQtWGh6OUVrWlNySUx3Y3FIeGRzWDE5Z281Qm5tQi1sZHFUVUJMWmE5NmR4N0M4NkN2ZmU0SW12eXR6bFVnQ3hrNg?oc=5",
+      "relevant": false,
+      "sentiment": 0.0,
+      "material": 0.0,
+      "scorer": "openai/gpt-oss-120b",
+      "event": "other"
+    },
+    {
+      "title": "Who won the 43rd Indian Oil Servo Surjit Hockey Tournament?",
+      "source": "GK Today",
+      "published_utc": "2026-11-29T13:55:45+00:00",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNRlcxUW1wbE9sTHllNmdqenBMQzBBNzQzTkNVQ2dfNnNQa2hTVmI2NEcxMmRZeXdWc3hDV2tON1VXZjdHX1hlZU1sVnhheGd0Sk5xYzFRaTBUcG1ULWZvRXc1azh2VnZEY3FIWVRiM3l0NS14bjhITFJnMFRkUGVDREdONFdtU1lBS2FlTUZybXBSR3c1?oc=5",
+      "relevant": false,
+      "sentiment": 0.0,
+      "material": 0.0,
+      "scorer": "openai/gpt-oss-120b",
+      "event": "other"
+    },
+    {
+      "title": "Delhi High Court summons Indian Oil-Adani Gas official over access to unfiled PNGRB affidavit",
+      "source": "India Legal",
+      "published_utc": "2026-11-29T13:55:00+00:00",
+      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPUzkzNVE4WmFXcjE1Z08yMjJXa0F2ZU12cjdjSUJ0MFdzWlZrbFQwNjdrOEhINzFLVl9QcS1WZ1ZxSVJ1UHlhV1hNOHJkbGVrdnFaWmNhSVpJYUFmNlJ5MXRjeVBXUTJIdndNTDg4elJnNkN5eDduSjJHT19qem9ZRW1lSnJSS25BOHUteU0xQ0FERWxjc0otT1ROaF9QVjRyQl9WUWlWaXhFNlNMVmJfT1VxeEFXY2RoNFlyeThZcnBhZENoWHpHdk1ESFlpVlczMnpvOWZBNnNmN2RkazJTVFEzRXdXQ1ZzcGVnbzV3?oc=5",
+      "relevant": true,
+      "sentiment": -1.0,
+      "material": 0.5,
+      "scorer": "openai/gpt-oss-120b",
+      "event": "legal"
+    },
+    {
+      "title": "Indian Oil shareholders pass all resolutions at 67th AGM",
+      "source": "scanx.trade",
+      "published_utc": "2026-11-29T11:12:17+00:00",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPRnJwbjh2Nl9DWVVqWHpGcWR4emlXZVA0TVpSaDBLdjYtVUVZRURfOEdtY0pGX1djSFZRajlGYmRWWDc3MWlzQWd4TGNJTlExa0hCaHNvTS1xdEZISUZNYU5mbVd2cG9yMDRyclJ2MFpYMEppMVVUc0ZYRWlzSWVqS3ZNQTVpSlA5VFFLLXRlVUYtUXotRWFGLVVoWDd1Sm9r?oc=5",
+      "relevant": true,
+      "sentiment": 0.0,
+      "material": 0.2,
+      "scorer": "openai/gpt-oss-120b",
+      "event": "other"
+    },
+    {
+      "title": "Punjab Police clinch 43rd Indian Oil Servo Surjit Hockey Tournament title, Beat CAG Delhi 7-6",
+      "source": "Punjab Newsline",
+      "published_utc": "2026-11-29T10:06:38+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNNDZ6ZDhKeHQzWGVqOWwzdHUzMlhtNzJoNjdGcGNsRzFDeFpvRDc1NFJacXdHQ3NTUnVrM09fVm1rRmJXQlhOam1TOFdOQjNoc1ZTdUpmdk5BbUlqRW9EODRIUldZRm8zMWtnSXh6OWtfcHNfakpYdG16Q3VlalVrZDhWdjdpM0dTMTBaZFpvWjRTSk9TVVItNjRDQ2xDQVc5UGtRRXJEVDdVdHpDUU5RWk9GcnlDY1pHdk1paGpDdjZ1UQ?oc=5",
+      "relevant": false,
+      "sentiment": 0.0,
+      "material": 0.0,
+      "scorer": "openai/gpt-oss-120b",
+      "event": "other"
+    },
+    {
+      "title": "US West Texas Intermediate Crude Oil May Near $75, Easing Indian Stocks",
+      "source": "Multibagg AI",
+      "published_utc": "2026-11-29T09:00:39+00:00",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOc0x3QTNKTmxMRnZOZnZHWWlTM2lqRjB3d2NxMEVoU3lZX0dITWFzMkhKMWNkczZhb054UXdCYmlNRmwzTFd4LVhsVU9MRlpsZWZhVUtKdFUwOHlwSDZvdXo3dGxZWDBVYVRXQV9aSlR5ZW9yOWU2RUVrcG5uX3d5VzVZQm5PV1JZb3Roa3dBbHJ4MlZzQ1djZF9vTkVCWGl5?oc=5",
+      "relevant": false,
+      "sentiment": 0.0,
+      "material": 0.0,
+      "scorer": "openai/gpt-oss-120b",
+      "event": "crude"
+    },
+    {
+      "title": "Indian refiners lock in tankers as freight volatility raises crude import costs",
+      "source": "The Business Times",
+      "published_utc": "2026-11-29T08:46:00+00:00",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOV1cxMmhKaHlfS3ZQYVgwNzRQZ0VRLU1oZmp4UVJOdDQxRG81R0l2cTZqQlRVWjFZUGRhMHBMQjhSWVdlaDJ1clo1RlpRR1NRUm56M3RBckZfdmlDcklrazBWcjVYTFJzUzV0UDdNWTdoUDl2UjhDVGJFcmdZenNTZHlDLUUzRDFVMFl3M0xTQlRzek5yS3JscFdDMXNNcTJwR1pRQ0RHSVh2S0FXaGNlelUxUnVTVVdPT1lKUzhCTUVRdnQzSVE?oc=5",
+      "relevant": false,
+      "sentiment": 0.0,
+      "material": 0.0,
+      "scorer": "openai/gpt-oss-120b",
+      "event": "crude"
+    },
+    {
+      "title": "Indian Oil Corporation: 21% upside - From refiners to hotels: 7 offbeat stocks Jefferies says buy for up to 28% returns",
+      "source": "The Economic Times",
+      "published_utc": "2026-11-29T07:18:34+00:00",
+      "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPdi1RTTNZMWRMU0gzUzk5Nm5LMWVYLXkyMWx5Z19uZDZWS21kdDZUUktrRmtyU3BTNVdZR3N1SjlWR1VkUzlxdU5ZVnkxZVl3bk5jOTd2YWtTanpGaTU3OExpUGFqcVR3VDVFREhqck9SZkVJWXlOSTFTS1FGSm91dWg0bkpPQXRQSV9lNmp5Sjd4U1pYbDhzUkFLX0sySHo3NU5YRHh1ME05aU52N2toTUxHN1JwOERmdEhWQU1yWmNsTnVOMXhROWhLU1ExLS1zR3EtQU5xTjN0MU92R3F6MlRRdXBzSy12dHIxQjJNQ3BWd3htOFBZOW85cVJuZ3Bqak83dTJBX3hkaXU5UXBJajNsUQ?oc=5",
+      "relevant": true,
+      "sentiment": 1.0,
+      "material": 0.3,
+      "scorer": "openai/gpt-oss-120b",
+      "event": "other"
+    },
+    {
+      "title": "Punjab Police clinch 43rd Indian Oil Servo Surjit Hockey Tournament title",
+      "source": "News On AIR",
+      "published_utc": "2026-11-29T05:18:38+00:00",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNcThxcTg2RnRlS0pHQUJtdFZTNnZkUlFGWGwwQmxORDlsZVlBaTI1SjMwRG9nUm9EY0xYekNOTnVubnVYbTNMWUNHQ21GR0thNTZiRW1sM2l5OTlPRkk4ZDg3WVZ0cmNtTklOSGYxNERacEgtNzBGYm5OLVNONmp6eGRVY1dWbGxQZGhCRDFtQ2VSSl90VXhRenQ5Q19jZ2Zz?oc=5",
+      "relevant": false,
+      "sentiment": 0.0,
+      "material": 0.0,
+      "scorer": "openai/gpt-oss-120b",
+      "event": "other"
+    },
+    {
+      "title": "India's Russian Oil Imports Decline, Refiners Diversify Sourcing",
+      "source": "Rediff MoneyWiz",
+      "published_utc": "2026-11-29T04:35:22+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQQTVDbDVaeElFRmFDMFM2TUNIc0dyOUxZZ3FLWVF4MGlaRE1FU1p0SkwwWDliWDVhVUxNbmxWMTFsR0haRHRtTVJhN245ZnJTampBMDF4NERhMlRnb1lDM3RRZmdudG84RndVWVNWUzdNa1JxYVJSNjZGcFd0MGN0eHhsZWdqZ0JiNTdlV3ctenc5bFRNWDRmM3ZrWEtYaDBIb2FzZ2Z4VFdUV2hoNTY0MFlJY2pyaVpDRjBB0gG7AUFVX3lxTFBBNUNsNVp4SUVGYUMwUzZNQ0hzR3I5TFlncUtZUXgwaVpETUVTWnRKTDBYOWJYNWFVTE1ubFYxMWxHSFpEdG1NUmE3bjlmclNqakEwMXg0RGEyVGdvWUMzdFFmZ250bzhGd1VZU1ZTN01rUnFhUlI2NkZwV3QwY3R4eGxlZ2pnQmI1N2VXdy16dzlsVE1YNGYzdmtYS1hoMEhvYXNnZnhUV1RXaGg1NjQwWUljanJpWkNGMEE?oc=5",
+      "relevant": false,
+      "sentiment": 0.0,
+      "material": 0.0,
+      "scorer": "openai/gpt-oss-120b",
+      "event": "other"
+    },
+    {
+      "title": "NSDF, SAI Partner with Indian Oil to Strengthen Boxing Ecosystem in India",
+      "source": "www.pib.gov.in",
+      "published_utc": "2026-11-29T03:27:20+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBHNVB3S01QZEVOT2haVzdtZGVEN1NONG5Eclc3eVZXRXF6YU5oT1llLWw4QTBjWVV1ODdvMGFCbkRRSkM1cmdNTDY2NFJuRklmUTJFX19fTUQzT2xjYkgtc1Q5eTJIblp6V0ZfQTc5WE1pdFBxUHB5WkN3?oc=5",
+      "relevant": true,
+      "sentiment": 0.0,
+      "material": 0.1,
+      "scorer": "openai/gpt-oss-120b",
+      "event": "other"
+    },
+    {
+      "title": "Indian Oil Fuel Prices: Chairman Says Worst of Fuel Price Crisis May Be Over",
+      "source": "theopenpress.in",
+      "published_utc": "2026-11-29T02:52:07+00:00",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQMk5xbVZHQmNMSkp1SlRZY3FMRkNsR2VJOVFPcFhtVUkwbWNmY2F2VlFHU090bFJESG9qOVR5WXczOFE4S0t5aWZXT1I1MGVyRGxXb1ZaWV9BM1VyOW4tdUpnTkl2clEtbnVKczlLWGRSdXlEdzhpbks0ekpZXzljWnJ1aDR1UQ?oc=5",
+      "relevant": true,
+      "sentiment": 1.0,
+      "material": 0.3,
+      "scorer": "openai/gpt-oss-120b",
+      "event": "crude"
+    },
+    {
+      "title": "How did IndianOil-Adani Gas access affidavit not part of court record? Delhi High Court summons company's official",
+      "source": "Bar and Bench",
+      "published_utc": "2026-11-28T14:38:32+00:00",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNcDdoTy1rb0RINmN2OF9IZjFNMWVhendiaVZXdUlxYVVmQ2gwcEU3OVF2YXJ1ZlRtN3RyN3pYUVgydngxbmJYOFpPVzZJVjl4RDhfdXVTZElka3NSRjI3T281OFNaeUxOUE1vSHZMYURKTzNiSTJ0OGw3WVExZ3JmSHZpVnVCRkJkZEJ0WklsSTE4T214WUxvWFZwUWowczNYSjYtNlY5a2w2bUVObFZhN01mUzdKaV84aHVFMERHQU5BZEtuNnR1OVJ0bU5zWmdlUFE3d3FGVUkzSFd3c1HSAesBQVVfeXFMTkFmZWNubWFSVmZ6bTVtZ3E3ZDNGcFk5STdNUXFNbzN3WFNYYjNoX05TOURmUHQ5eTdYeVI4eXd0OGJYMW5Yd3o2YkZIWm1VNlF2RjNGdldnMWtlN3E2MWFtcF9ld3BkMTJkaTAtUkF6aFBnUjM3QUlHQ04wV1FUblpVcXBYc2prTHNvNUQzR0FlWXdLa0lpcXFDd20wZzhKUnlMUnc1ZkE2WXdYZzNOemU4dFRxdm9IZURPM1Z2bTAwLWZnNnBkM1BHRFJEdmU0QXN4SmRWLWRxb2lCZW9PRlJaV3N2bS14eF9qYw?oc=5",
+      "relevant": true,
+      "sentiment": -1.0,
+      "material": 0.5,
+      "scorer": "openai/gpt-oss-120b",
+      "event": "legal"
+    },
+    {
+      "title": "Indian Oil Stock And Dividend Yield In Focus After Dangote Refinery IPO",
+      "source": "Yahoo Finance",
+      "published_utc": "2026-11-28T08:12:03+00:00",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQVUhQcDFPejdBa3pxNU51OXpJWE14bzJEeTZyQTNvM0tucmpTSk1NT3J0UXJkYUQ1NHJ5eldDeklmaHVYUkF5RWR5S0Y3U2dOUHBRa1d1Q2lrNGhWbXNDdEZXTDhueU8yRFRuTFN6RkRYTndERUt2T0VwLTZzcjVYelQzaGdEeDloME1WeUt1ejRjdWMxalJpMkEtLVM?oc=5",
+      "relevant": true,
+      "sentiment": 0.0,
+      "material": 0.2,
+      "scorer": "openai/gpt-oss-120b",
+      "event": "crude"
+    },
+    {
+      "title": "Indian Oil Fined \u20b914.47 Lakh Each by BSE and NSE for Board Gaps, Again: Fines Are Up Nearly 2.7 Times Since 2024",
+      "source": "PSU Connect",
+      "published_utc": "2026-11-28T07:46:00+00:00",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZVdsMktSdEhuRFNISExuSFN3djNRMnVHczUxNVhTa0ZtMmZOZFFvT3dtWF92MGxzWVFuX3hHZzhxTzM1cE9qU2publBnZmlOZUxlV08zajBiWUlVLUY5b0JQSXNkZDByRlhOdWozY2V6ZFhEdXRiTzlGRXg3S3FHekdfSmpuU1BDd2ExM0xzYlhlTHRhUzJFZWVCNXFuQjJiVE80eg?oc=5",
+      "relevant": true,
+      "sentiment": -1.0,
+      "material": 0.4,
+      "scorer": "openai/gpt-oss-120b",
+      "event": "regulation"
+    },
+    {
+      "title": "India may have passed worst of fuel-price crisis, says Indian Oil chief; OMCs remain under financial stress",
+      "source": "Fortune India",
+      "published_utc": "2026-11-28T07:27:37+00:00",
+      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQR29xX0NSRXBVcnY4X0h1OVAtYS0tMGhyUlVrNHd2MmJVME4zYU05b3VlUC00UEptZGM5elJCa29paVNXYVJ2NXVPZFd0a2ZNcl9DX3lPZHE4Y3ZiWmtvRHRKYlZjYUFSYWx5bXNSZV9xcFBGNmdvUXBuRV9tbkZDQ3RZbU9ZUGhwdGhtTFduaHRobHVwa2lYV1RVQ1VWT21vOHZ6bGc2TnpidGZZcUkwMkU2N2lKZVJmTXlHV2t0M0JFOTMxQnlvMnplb2VJYXJySW9yNFVjdUxRVlpLSC1tUTVUa1pFS2o1Y2FZ0gH4AUFVX3lxTE83dTRYV0gyMDhKcE1CYzJScVVTa2F4cXNmd21aQUZubS1OcHZkWHhLX3loSldiWGlPLVRfdUJWU3dfMVd6NlpvQTFuN1dGZENaMFhiX2dfdFRxRmJBNXNHbXJob2d5ZmRTdkF2MmdqSTdNMTcwODNkOVFUNklpR25wUk54YUNzT0Y2SXBrakxuNTZUM0Fka0dsN0NmOE52RzBZZFFRV1pBNVRBTmctTjZFTnNid1kyLTlLQWI1YmhUZi13MFlMV3BfQWtjMWdXbnRmc3YyUnhZeDdYMXljSER1X1pFbmlVTG1VNEE2eFZvUHBMY3BSZWdF?oc=5",
+      "relevant": true,
+      "sentiment": 1.0,
+      "material": 0.3,
+      "scorer": "openai/gpt-oss-120b",
+      "event": "other"
+    },
+    {
+      "title": "Karnataka govt issues show-cause notice to Indian Oil: What ethanol measurement discrepancies did it find?",
+      "source": "Livemint",
+      "published_utc": "2026-11-28T07:25:21+00:00",
+      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQTm5QN1B6cVZpUG9sc3QzSURwNnpneEpDdkwyUUp2ZUh5c082ZHhjQ1cwU1hRTTJES3Rkd0VOM0xMdUdnaGhzaTZJdG1tS1ZwNFZBVllnaHlOckhaOGR0UDI2ZlNDRVg5Qk9kcjRKZ01TU2F1QlZEYnRLenhhX2FVd0ZZTGFicWhvOWJucmVQMG4xbExjNUR5TGJzcjZtSS05Wks1WGpIbnZ2X0NJMC1rMmlRRE9BUmw0TlNxdDlrYnZWczRlX1gzam5tTWt0YVdXZ25pc3lwa1V4dHhUV1pVYTZUTVdNemo0cXdWRmtYT1dfd9IB9wFBVV95cUxQZHpxWHVsdmFMZXdDal83MHJIUEd2SXR4Mnh5QmNVcUNVd2ZzaUJxa3ZFOFdWLXR1NU13bFFxU3U2RGRYVGttZERSdGllNW1obW44bGhxSVhSNHRyazd0RFB6TzBDdG9nQnBmYktnajB0bW1WRTNEejdwWXFTOHViTnM3VmFVS2RfOVVOQzNJdjBqd3hfOWllYUR0aUpWSmtZTkhNTFZZekpfa0JGWlVhU1RLbkN1amZkelpYYmI2djVxZklvUUxvdjRBNlFOclA0M3BFX3BEQ0l3a2ZqbHZzRm5sNTZtdlptVWRlUWhERndQajROXzJj?oc=5",
+      "relevant": true,
+      "sentiment": -1.0,
+      "material": 0.4,
+      "scorer": "openai/gpt-oss-120b",
+      "event": "regulation"
+    },
+    {
+      "title": "Indian Oil fined \u20b914.47 lakh by exchanges for board composition lapses",
+      "source": "scanx.trade",
+      "published_utc": "2026-11-28T06:50:37+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVC1pNzhmZ3NodHZUdWgyYi1kZzlITEhzaTJhSXRub2lRVWpHTUFpOWhFeDFNTzRWZjJ2bzhmUlU1VjhPZ3hMYkZrRGhBYlNMeXRuMTBYWEdva0hfYWgwb0ItZ25ZczdCcndxWmo0ZTlDbUI1VkZiRm9rQlN3QVI5ejNVWUpaMFkxaVpHaE0yRG12azRsQlgzbXIydUZ6MkR2a2x6YjF1eWRoSlp1c0I3d25tcW1pT0plMDBN?oc=5",
+      "relevant": true,
+      "sentiment": -1.0,
+      "material": 0.4,
+      "scorer": "openai/gpt-oss-120b",
+      "event": "regulation"
+    },
+    {
+      "title": "Indian Oil Corporation challenges \u20b914,46,680 fine for non-compliance with SEBI regulations",
+      "source": "Business Upturn",
+      "published_utc": "2026-11-28T06:44:59+00:00",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOcXA1T1kwUUdGTTdHYS1hdWl1RDNXazMwZkdtOVFkNUxETmVkU0U3ejNDN3pmd2YyVV9uam0tcl9lZzZ2VHRQeThoU01maG9zQWpWWG45aHNSNkJBXzBBN2dxaGZZb2FwR1lsTnJPSUQ5NjlkbG4yNlJGaFVWTGZRSWRsSkVFRzdPUnBNcE91amxrRGRlWHBlNnltZ2tURFBoYXo1bnBNQzlFNUFsX3VFQXAzcHZ1QjJDRDlHWFczcHVZOWotblk4?oc=5",
+      "relevant": true,
+      "sentiment": -1.0,
+      "material": 0.5,
+      "scorer": "openai/gpt-oss-120b",
+      "event": "regulation"
+    },
+    {
+      "title": "Indian Oil Corporation (NSE:IOC): Why Did It Disclose SEBI LODR Non-Compliance Fines?",
+      "source": "Kalkine India",
+      "published_utc": "2026-11-28T06:39:00+00:00",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPWk5LT1Z3bWs5MjlKNjZJN1ZYTlJQdmNQWFhhYU45V0JMRDdlSXNyUnIyNC1BaDNfTXphaTduRE9DWWJTaFpQclB4VUZRcjhCajRMc3c5S2Z1aXh5YTRGWllRcmhDUWFPaXhTYjB0cm5hWkp5Xzl0dVhucXFoX1pBOXhGeDhUMVAwQ3FYRDU4c3B2YS1OV2RlM1JpU2RuZWZxU29LTFR2ZkhSZmVJUXhORnl5X1JVdjZzRzZNUUFReDR3aFBrdmo0?oc=5",
+      "relevant": true,
+      "sentiment": 0.0,
+      "material": 0.2,
+      "scorer": "openai/gpt-oss-120b",
+      "event": "regulation"
+    }
+  ],
+  "signal": {
+    "score": -0.632,
+    "strength": 1.0,
+    "material_count": 4,
+    "view": -0.632
+  },
+  "scorer": "openai/gpt-oss-120b",
+  "fetched_utc": "2026-12-01T06:00:12.105706+00:00"
+}
