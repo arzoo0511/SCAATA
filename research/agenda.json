@@ -17,7 +17,7 @@
   },
   {
     "question": "Is HANSEI's caution worth what it costs in a rally?",
-    "trigger": "Live, -5.94% of the -6.44% gap to holding comes from being on average 53% invested; stock choice moved it -0.50%.",
+    "trigger": "Live, -6.29% of the -6.12% gap to holding comes from being on average 53% invested; stock choice moved it +0.18%.",
     "experiment": "edge-by-market-condition",
     "status": "answered",
     "verdict": "not_supported",
@@ -25,7 +25,7 @@
   },
   {
     "question": "Is trend earning its place?",
-    "trigger": "Live, it was right 44% of the time over 117 judged opinions (20 sessions ahead): worse than a coin flip.",
+    "trigger": "Live, it was right 43% of the time over 122 judged opinions (20 sessions ahead): worse than a coin flip.",
     "experiment": "without-trend",
     "status": "answered",
     "verdict": "not_supported",
@@ -33,7 +33,7 @@
   },
   {
     "question": "Is momentum earning its place?",
-    "trigger": "Live, it was right 49% of the time over 118 judged opinions (20 sessions ahead): worse than a coin flip.",
+    "trigger": "Live, it was right 49% of the time over 123 judged opinions (20 sessions ahead): worse than a coin flip.",
     "experiment": "without-momentum",
     "status": "answered",
     "verdict": "not_supported",
@@ -41,7 +41,7 @@
   },
   {
     "question": "Does learning which advisors to trust actually help?",
-    "trigger": "Live, trust has moved from equal to news 33% and trend 17%.",
+    "trigger": "Live, trust has moved from equal to news 35% and trend 16%.",
     "experiment": "learning-switched-off",
     "status": "answered",
     "verdict": "not_supported",
@@ -49,7 +49,7 @@
   },
   {
     "question": "How much does whole-share rounding cost on a ₹10,000 book?",
-    "trigger": "Live, the brain wanted 69% invested on average and held 52%.",
+    "trigger": "Live, the brain wanted 69% invested on average and held 53%.",
     "experiment": "live-like-book",
     "status": "answered",
     "verdict": "not_supported",

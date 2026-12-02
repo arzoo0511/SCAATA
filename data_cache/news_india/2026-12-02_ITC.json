@@ -1,0 +1,311 @@
+{
+  "symbol": "ITC.NS",
+  "date": "2026-12-02",
+  "headlines": [
+    {
+      "title": "ITC shares log highest ever monthly gain in November, analysts decode outlook",
+      "source": "Business Today",
+      "published_utc": "2026-12-01T04:36:10+00:00",
+      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOS3dCdUt2MDhrejFlRW5lcmhuMkdKSzI0ZEU5b3N1ZWdNX3NaZ2UxbkdJUVNtcURacGtFYzM0MFgxNVh3cHkxOXlVMkRmdjZ2VTRjTUNQX3RLYzczaEx2N3FkaFo0czlmQmU3YkV1ejlzTWxoa0VudDVTWDY2c0Vid19JdzZCbFFsR280OHBOaWpzdmNfX0I1eE1ORFdDLXNwMm0zRldUaFFFNHVzTlhJMnRmZzh4RlZPUmNmM3VWT1cyUGR4ZHNnT19yNktaSWFScVAzbXhmYk1LcmItZDhEdGV30gHiAUFVX3lxTE5Ld0J1S3YwOGt6MWVFbmVyaG4yR0pLMjRkRTlvc3VlZ01fc1pnZTFuR0lRU21xRFpwa0VjMzQwWDE1WHdweTE5eVUyRGZ2NnZVNGNNQ1BfdEtjNzNoTHY3cWRoWjRzOWZCZTdiRXV6OXNNbGhrRW50NVNYNjZzRWJ3X0l3NkJsUWxHbzQ4cE5panN2Y19fQjV4TU5EV0Mtc3AybTNGV1RoUUU0dXNOWEkydGZnOHhGVk9SY2YzdVZPVzJQZHhkc2dPX3I2S1pJYVJxUDNteGZiTUtyYi1kOER0ZXc?oc=5",
+      "relevant": true,
+      "sentiment": 1.0,
+      "material": 0.2,
+      "scorer": "openai/gpt-oss-120b",
+      "event": "other"
+    },
+    {
+      "title": "ITC Hotels Block Deal: BAT Exit Lifts Stock 6.5 Percent",
+      "source": "theopenpress.in",
+      "published_utc": "2026-12-01T02:55:13+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPcXNXdXlLbGgyVnRpSXROU3RpVVkxZS1BX0R6aGVQNDVHWXJmeTZpYTBPMjZ0T3ZmRUUxQWhxRXF4bEw5MDFlVzFOX3VVY0x5WkRDazlYMVBfSDNSVTN6S0ZMUEJ2TVhRWWhyMzR5WG5FelpvdkJjWDJPUVB6TkhmMGxsLWFjRzdY?oc=5",
+      "relevant": true,
+      "sentiment": 1.0,
+      "material": 0.9,
+      "scorer": "openai/gpt-oss-120b",
+      "event": "deal"
+    },
+    {
+      "title": "ITC, Coforge: Kotak Neo's Shrikant Chouhan sees value in two stocks",
+      "source": "Business Standard",
+      "published_utc": "2026-12-01T02:22:35+00:00",
+      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPU2dlSXN4eS1PcVpQOWVlSHdtbE9TN2x0RlFnZGQ2czJiWmw2WFR2MVY4V3h4THo1SXJPUEJKUEo1OGItbE4wSXczZEVUQ25JeWFJei1IUHV2RnpVOE1BUlBpdEF5N2p0aUxWOVRFSGVodWY2UjhQQzg1djBsQThpdGFDNDVNd0RYUm00UGVyRW5RNFhwNzRlcUxDOWVGX09OUXFrXzhtbGFaTzRodFJqQTJWNUxzbTNMTFkxdU5nWlhSZVlsQ3Jsczc4M0NpMVpBMFZmVlNRbXNCbFB1UmFiUUNyV1l6VkXSAewBQVVfeXFMTm5LbUprLXRjSXRBSUZNLVFCMWxfT3FwRl9EYkp1Y1BSOGMxQ09jMDNoV0U3dDdrN2VSdlZEWGFiY3VQbll5a3FPajhzZHVzcThyODEzU0dhYnpfb2FkTFZZc2M3RGtHYkFMLS1xM3lLSTZYWnVKZEV5dUhuTGNzV3NtU3NiQXdpYU15QU1YN3dBRHYtMDBiZ1NXWXVCUklhdVJRcGt0dk5Tb3VVN0xyc1Z3LUlFYVdaSXJWdG00aWJDMGpLbXYzRUhzTC14Qk1kZU1NaktIWHRGczhodmI4MnNZbjRQcHVxT0pRWjM?oc=5",
+      "relevant": true,
+      "sentiment": 1.0,
+      "material": 0.5,
+      "scorer": "openai/gpt-oss-120b",
+      "event": "other"
+    },
+    {
+      "title": "Buy, Sell Or Hold: L&T, ITC, Biocon, Ola Electric, Swiggy And BEL \u2014 Ask Profit",
+      "source": "NDTV Profit",
+      "published_utc": "2026-12-01T00:00:01+00:00",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWWdsS1F6MnBNR3JZbW5WWGdjZ2xzcERQRndtQkZEazBFMXNfRER3Zl9lT21NbFNpSUFjZGYwZ21NQ0tERGhNZDBpd2tpeHMwRDVyUlFJN0llSVEwVTk0MG5tNk5DcDlOa2NWTGExUzBpNkhEWmJNcjhFNzloMzhmd2dkT2JyT25qNUZQNV9SN0hkeHBxOXctYWxoNGEweGFvSm9BNmhMRmVYNVJlaUViT3pBWWLSAbwBQVVfeXFMTU96dEh1QzhqbFVmYWVyOTk5cnVXV1VaQVJNeERpZkpEQzNFY0Z1SlhNSmRteFJzX3VWN1oxREJOLXZPZ2I5R1NyTUxrQ3pxM1RWYktmYUIwSGZieXZla0hBX3pzakZ1VHBOaW45cDgtVXg0S0NhT1Y0TjRrdXQwSGxtd3ZFMnpyUUgzZFhCMzNmYk9zVjNja1lSb25BVlFweEhBZ3hVR0hYbTllZE5pSElfLVNXWlZUOTNxUFQ?oc=5",
+      "relevant": true,
+      "sentiment": 0.0,
+      "material": 0.1,
+      "scorer": "openai/gpt-oss-120b",
+      "event": "results"
+    },
+    {
+      "title": "BAT Sells Remaining Stake in India\u2019s ITC Hotels",
+      "source": "Tobacco Reporter",
+      "published_utc": "2026-11-30T21:41:43+00:00",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxONHR3RXI1ME0teG9sbEtYaWxuYUtSREhIOHoxSW4xREVDWUlTQlpESGRKMWdjT29JZkFlTFFlWENIMWpHSVZCS0JIbmE4TmlpLWhZcEZKTFZWOU1xaF9wWkthRWNlV1BuQTQ2SE5hdEpkOXZ4LWotbkhIRVVlWHBFcVlYY2FqTkUyLTBzN25ZVQ?oc=5",
+      "relevant": true,
+      "sentiment": 1.0,
+      "material": 0.9,
+      "scorer": "openai/gpt-oss-120b",
+      "event": "deal"
+    },
+    {
+      "title": "British American Tobacco exits ITC Hotels, offloads 6.3% stake for Rs 2,340 crore",
+      "source": "The Economic Times",
+      "published_utc": "2026-11-30T16:48:14+00:00",
+      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOb19GNGExbzVobjl5a3pla0ROY1l6aTBxQnlkYmxOZWRCY09xWk45ZWNOaDZKMkQ0WXUwczdDaVkzVjVjWmJwNGtYTHV5SS1SNjYzOGs5dU1mTldFUnBWcU54NEhkUVpRc0hjSDZBLWJJRlowZVpHb2dhTnJaVGNxdUdhbWY3NkpGQVZLSFpmTVFFZi1XbnIxZGJHRDVSaFN1MEdLdm9HQmV5Z3pwN3JtZEJNY2dndVU4SmRBZWwtdWtzdXgtUG1EZXl2bjlUZjJyUWZLWFBCSW1xX3ZMU3k2bzZfdGdlMGfSAewBQVVfeXFMTlFoRWlqejBMMzdKQW5OcUtrZkYxY2V3U0dYeFdRRFJpemNqbWlKR3otLTU4NXdRRnljN3o3VFRnclNOQW9yR0pNQ2VkN1JuNjBCUHcyUkpjejdlTW11Q2dSRGtfVG5FZUpLY1I0bkJjRW1XTkdBdWN1cWppOHBWcDBFXzU5aVZhVXpNSmY5N1RKZGRfTUtQazh1bXFTcGxadXFxTGpJdFF2MEd1ZFByR2RyVkFzTkI3VXROYWswcHhNZUNxUHFQYTM2UGpoeVUwMElBNXRvQ0dBYll3VENMQWVZWTR3VWlUY293ZDQ?oc=5",
+      "relevant": true,
+      "sentiment": 1.0,
+      "material": 0.9,
+      "scorer": "openai/gpt-oss-120b",
+      "event": "deal"
+    },
+    {
+      "title": "BAT prepares to sell entire remaining stake in ITC Hotels",
+      "source": "Indian Television Dot Com",
+      "published_utc": "2026-11-30T12:43:05+00:00",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPSmJHWDVZcHlyT1lySTJfaXdCTkZlOEFYcHlYQXkzc0tULTZ3ajNucEFUUFNta3ZWVlVSVHhSRGVUTXUwekZqZ21ocm52ZGxIVmxlMGhrNUdaU28td25TZEtCSExOWEtsdFI5R1JZSHloVG0zVndEdFFVdXV0NTVrbUc1MjJTQUZnY3FhZFphLTB0ckVQNnc?oc=5",
+      "relevant": true,
+      "sentiment": 1.0,
+      "material": 0.8,
+      "scorer": "openai/gpt-oss-120b",
+      "event": "deal"
+    },
+    {
+      "title": "British American Tobacco sells remaining 6.3% stake in ITC Hotels through block deal",
+      "source": "Livemint",
+      "published_utc": "2026-11-30T12:30:29+00:00",
+      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPa1lncHFXbkJUQnBRSVU0TWhMU2VCd0RraDljbzRRLUZKMS1qSFZ2WVpzT05yUTBRSGFMajFLXzlncXdBcC1tMkhGazNoUVI0MkZpTUhDV3ExWXdlSmdEd3R3dDR2SWl5cHVGd3h4dUVQTFd0djRMRUZRSXl6c1VTdzd1TkdmSFgzSHNUTjh3RVVRSlV0bVpFSGVZdThvaUdFZ1JvSThPRF9xVjY1T3IyOEFKVUFfcHExNEdKZ1MtV3FoRTJhdzdpSW41Q21mRHBRTF9mMDBLZGl2WU3SAeABQVVfeXFMTmNHbVVacVhhd1J3NkkteHlMZ3kzbm9nX2EySjhyUF9JSzBSdFMyS2x2dC1TeVVVNTZhVElZa0hTRDJKUE9FYjVDOHREMC1LTVB2LXh3YVQxTW8wTlpTbFJSbzBhRElhc2hRRnVFRGxkUFZfWTFmUTBhN0luUU0xazhyMzlITVFfalgwWDg3RjAwZXVpZHJtRWIzZjM2QU5jQnhuTXNzNm1jZXBIU21PY0FjTkJDRXlkV1R0WlBDRUtfQXBkc1FNZEszdFd5aW1UeUMxWGxNV3lrdXEtZ3UxRFo?oc=5",
+      "relevant": true,
+      "sentiment": 1.0,
+      "material": 0.9,
+      "scorer": "openai/gpt-oss-120b",
+      "event": "deal"
+    },
+    {
+      "title": "BAT sells remaining 6.28% stake in ITC Hotels via block trade for \u20b92,340 crore",
+      "source": "TradingView",
+      "published_utc": "2026-11-30T09:51:24+00:00",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNWFpscWF3WkpyX042SjRpZmVYaGNuaVhveGVGMzd0OVdUR0JmQlFlUFB2UVQ1aURhQjU3SmxfTjJUZkNmX1NSVUxiazFob0ZFSUUyNk90SXYydXAwRmJ4cTl6ajZPaVJCWWFqUURaSzNBYTdUU2pTZ2hrelFnUkRJYWcwQlNZeExYWG1qYlhSSm83ZUhuWkxjZEVEWXBORlZKSWxPQUY1TmE1bHI1UkRnUmlVNWt3T1VaZGxyYmdIUmJ2M3FtNVdjaHJOR191dw?oc=5",
+      "relevant": true,
+      "sentiment": 1.0,
+      "material": 0.9,
+      "scorer": "openai/gpt-oss-120b",
+      "event": "deal"
+    },
+    {
+      "title": "BAT exits ITC Hotels, raising \u20b96,187 crore to cut debt",
+      "source": "Dealroom",
+      "published_utc": "2026-11-30T08:30:25+00:00",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNS1ptYnR1c1FXZDExeV9QelM4UDIxcHZCWktvOVp6XzZ0SlJKbGl0QjRzOWhldnBIZENtWXc1ck55U0FydWVCWHNMSVN3QlNZWERON2gtTThQdENZX09yaXJnTEc1WG1wZmdlWllqekJpeHNLanM4NDE4Z0RnazdPYjZGY2xzdEo1V1Ayd2RmYw?oc=5",
+      "relevant": true,
+      "sentiment": 1.0,
+      "material": 0.9,
+      "scorer": "openai/gpt-oss-120b",
+      "event": "other"
+    },
+    {
+      "title": "British American Tobacco Completes Exit from ITC Hotels, Raises \u20b96,187 Crore Through Stake Sales",
+      "source": "Hotelier Buzz",
+      "published_utc": "2026-11-30T08:10:48+00:00",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNS0FlcmpnZ3JiUzFVeENFQkQ2TGUyQ1p0ME1vZEtmQWw3MVVIRUNZZGVsT3pnb1M5X3o2WkhoYzhYZDQ1eWVKbmh2X2NPeXFWdjh2Ql8taU14YUh2MU9Rd1h6bXF3dXcyWS16ZXlPMXFuajFtQmRKTkthZFhSNjFyOElxaw?oc=5",
+      "relevant": true,
+      "sentiment": 1.0,
+      "material": 0.9,
+      "scorer": "openai/gpt-oss-120b",
+      "event": "deal"
+    },
+    {
+      "title": "ITC Hotels shares jump over 9% after $256 million block deal",
+      "source": "PRESS Insider",
+      "published_utc": "2026-11-30T08:10:42+00:00",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQR1FCb1VyNkp0QVJmVWpmNDd1TzBwTzd0djdoclJJbFlvZU1ETFl6NE1mQjgta2ZXbGRsSUJEdUJsTm1hbmgwRVkyemZ2ZU56cE5pSm9TU2RHenFVRGdkYTgwQXFsaXBnQzJ3cHdLR3RvS3hDMkpib2l2YVlkaWhwUWR0R1h0WmpJTzJpTlVuNmdqU2EwVmx5YQ?oc=5",
+      "relevant": true,
+      "sentiment": 1.0,
+      "material": 0.3,
+      "scorer": "openai/gpt-oss-120b",
+      "event": "deal"
+    },
+    {
+      "title": "ITC Hotels Loses Major Shareholder as BAT Sells Remaining Stake",
+      "source": "Asian Hospitality",
+      "published_utc": "2026-11-30T08:00:00+00:00",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQQ2NzTUM3anJYamtZdnNPelZDMVNkVURnYkpYSVRYQ1hJeXlsVm1IRXltNV9yWFRYNjREaVRfZ0RWa2dhVkZ3eTNjbkkyc1VMbk8xbWQ1SzAwRDV5WmVFWmdSZEczaHNWbE5GYU55Z0hZQ25Tak1HVFlDeGJLX21yRw?oc=5",
+      "relevant": true,
+      "sentiment": 1.0,
+      "material": 0.8,
+      "scorer": "openai/gpt-oss-120b",
+      "event": "deal"
+    },
+    {
+      "title": "BAT completes exit from ITC Hotels: Debt reduction, deal value explained",
+      "source": "Business Standard",
+      "published_utc": "2026-11-30T07:06:10+00:00",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQN214QTVYcUMzaldHeW1zdTJLOHRkRzZIV2V4amlNZ2ZFdHAxaTVXN1hDRVRUaTN6SndWeW9XamJ0RlMzNUtzYU5uTkNyRFhVcHhjdDN5TkNFRThJODhIMUVpVE9IcmgweVRhdUs5Sm9LSDN5UEhBV2dGVUNRODNvazhCOWxOcS1mclljNDlocjNDel9fZDA0SUctWDY0a0lwTlVCWEhfdzhPbkRCeEFfV0xpNDNzdVpEd3p1dnprNU1DSGJULW13TkpCYU9UZzhSbjN4MnFB0gHbAUFVX3lxTE9FUzNENk40M05qajJ2Q2EtUVA2bHZCRUE5SkJ6ODB6V3hybFYwZEVXSU9SWWpJdjU4dzIxenhyRlJtM3VrS3VhcXFya25vMEl4UXh2ZGVKaHdUMENNRWtuV0VaLVQ1RmFvNDVOR19CVkJuYnB4YndaOE8xSVIzWUtkV3pCNU9IQmg5d3BqQUppX0FDUXJYTDJ5RjI2RlhTRDFGYlBmbm9hSjRFZTRBLTBfT2g4M1JmWmpzMGhaT2RaWXY4aHFJSFdGS3d2ZS1lSWhVbHRlaFVlOHl3MA?oc=5",
+      "relevant": true,
+      "sentiment": 1.0,
+      "material": 0.9,
+      "scorer": "openai/gpt-oss-120b",
+      "event": "deal"
+    },
+    {
+      "title": "ITC shares jump 6.5% after \u20b92,367-cr block deal, BAT likely exits stake",
+      "source": "FlipItMoney",
+      "published_utc": "2026-11-30T05:29:50+00:00",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNbzY5d1hvejhwbVQ1WDNzQXZkUHEwZHRESUEwUWlDazRPbFplQ2hXZUFtRE1BQlV5VGpRMGxCOHJYWEZmZ1FCZWJnTkpXZWZqbkxOMHppNVg4b0F6UDVrc21Cc1hNTXN3eTRFNWZaWk9iT0MtUy1HUkhNVXFVTzZsRVpVaXRvdVo1c3NnUXFpamJsbHAzbGFqdDN6Yw?oc=5",
+      "relevant": true,
+      "sentiment": 1.0,
+      "material": 0.3,
+      "scorer": "openai/gpt-oss-120b",
+      "event": "deal"
+    },
+    {
+      "title": "ITC Hotels shares jumps 8% after BAT\u2019s \u20b92,367 cr block deal exit",
+      "source": "TradingView",
+      "published_utc": "2026-11-30T05:20:00+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRnpvX05teWVNbDBpTXQ3aDQ5eUVhNlJUSW1oQ1NjalBEXzhFbWg0UlFZV2JXN3o0dUIyTE1mbjBjallhcF90WkQtTXZZWmFWem1za0lXcURzZHF4ZzZhTWhWbnVjUXNWNlNMSHVKaGU5NWd0RVVwbXRzNTlsTjJQNWJraDlGU2tVeGF4U1lMUHUxWVBkQXZ4MHRrRGp5WkJubGRwM0xkZ2tKS0NpekV4ZmhZNlZrdllXNnVr?oc=5",
+      "relevant": true,
+      "sentiment": 1.0,
+      "material": 0.3,
+      "scorer": "openai/gpt-oss-120b",
+      "event": "deal"
+    },
+    {
+      "title": "BAT to Offload Remaining 6.28% ITC Hotels Stake in $247 Million Block Deal",
+      "source": "BigGo Finance",
+      "published_utc": "2026-11-30T05:05:00+00:00",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1zdzdJcWtRWWZMM0FWRWpsLXFFcjB3V19sZzVWaDVsa1o0NGN2Tkt4blJoX0tOempLaWpFRWRiMVpGQ05ZY1Y4S3lLZ1BSMm1IckhaaXVsYlJRWEIxV0h2aFE4aHM5dnVwQmFTdTZuS0JPSXU0TVE?oc=5",
+      "relevant": true,
+      "sentiment": 1.0,
+      "material": 0.8,
+      "scorer": "openai/gpt-oss-120b",
+      "event": "deal"
+    },
+    {
+      "title": "Smarter sourcing, cost efficiencies in focus as ITC eyes inflation before fresh price moves",
+      "source": "ET BrandEquity",
+      "published_utc": "2026-11-30T04:51:19+00:00",
+      "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPM3dzRjB5ZVBCMDVFQlpUN05zTzI4VnBOYVlueXo2d3FqUk5tVm90OUZOY0o5aGdJYlpsN0oxSTVoZ1hRSEl5TVBVaGJkbVp5czZhM0RQNXVqTmhXSUVYX0RvT052SFV6VFlQS2wzeW5UWWxwd0l6M0JhbnNhTlZoNjNfS3N6bGdBVnJuVkozcGtzd2dUZ0hxNkFGdGhXUnJxcGM4dWRwa3V3UDg1aVVna1Voc0M3NzBzUmh4RTBpalJLS2pjYWs0QVQ1SzVxTTE2WGhSZ3QyQ0lpVjRTWDN4ZVBQeDlHUFAzbW5OUnpTYVhCZ3AzRWJKdlVKbVN3ajFrcEtV0gGIAkFVX3lxTE1uUHZyMmplaHVjU3k0WFhlYWktbDVQNWlDcVF2Z094b3dnS1p5RTlRYVhVekRteS1mYVFrRUptbmpNbUlJZUlBczduYTNaLV9ZSVR4V01TX2hKbTM5ZjRfSFJxZm53LVFyUlBKeGhucXh2bktUNDJqTVl5Nk1EYzZWTlNtWHhEUzRjZ2c5LW5DTURoT3FkVWlJeU5qMGZrN0VjcEFIQnhqLVpQMnhfOWdkLWVYU3Bqc1N4TFI2NWJrVDdsZGM3QzRTYWhUMTZUTDkyeW03bmU2TUJqRXNOaWxERTBXMWEwY0Itb2Q1aC1HVVRqUU50RF9KaGxyMkZ6TDJSWFR3a2FjdQ?oc=5",
+      "relevant": true,
+      "sentiment": 1.0,
+      "material": 0.6,
+      "scorer": "openai/gpt-oss-120b",
+      "event": "other"
+    },
+    {
+      "title": "British American Tobacco to exit ITC Hotels, launches block deal for 6.28% stake",
+      "source": "Storyboard18",
+      "published_utc": "2026-11-30T04:51:02+00:00",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPUFFfOWVUNklCcGd6b3R5dEVBVFpON3diUGFlQjQ0Qm9DaEFfamNpLTZGU2tGaDA2bzhMb21PbWFRbXpOeTdUczhMOS13MXVzaEFLallqYjhocjJ5Y0dOT3pqbmlGWWtXbXZnQ3o3cHBqd0NRX0dDYVl4TEN5dW12TzBmZDJFSVJud05pU3k3QktaSWdpMmJTc2xlQ1JZVkRvQ2N1Wk52Q1FGRjdZb3dPSmtvR09ZVUhObTZ5amM3dEpMb0xaT29COEkyT2N6YWfSAdQBQVVfeXFMTzJmQ3IyZHcyUE0tNFRkNGZYRUZpMjM2OEZVZmdQOUQxOGlHdVZOQnZjMmRRYnlyLXVVYTN1NUxoNzhBUG1sMXNHTUFoOVpQMFhaSlFSazFFS01QWlAydFZ6cGdzOGlvN2huejBsMjYtWktfelVHTjFQSGJVTlF2VEdCS3UwdXhHclhaRkdtV19yY1ktdTVSUnFpcFliUXNMa3VaWUlGQW5Mc1JUWDlJSlRKU2hJeHhGbDE0RDdaaExsZkx4Q1lDN2ZfV3NWMS1YWXM5eWs?oc=5",
+      "relevant": true,
+      "sentiment": 1.0,
+      "material": 0.8,
+      "scorer": "openai/gpt-oss-120b",
+      "event": "deal"
+    },
+    {
+      "title": "ITC Hotels shares jump 7.2% on block deal; BAT to sellout 6.3% stake",
+      "source": "ET Now",
+      "published_utc": "2026-11-30T04:44:20+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWEN4bXY0MHAycE54LUZac0k2VEg2Qi10WHRlLXdJeGZQbWltLUZ0em4xSzhRQVgzZzdSdlR1dEItQjFObHFMQjQ2UUpScS00ay1oTUJ6bUJkYnphYU1LUUc5RXpXcGd1SWY4ZDBiVXlFTmFqemZQVUtXX1RwNVd0RVVDSUFjM1BUU1JJOENRWjNxNmR2LVUxOXptbFBLNE5iOG96TWlYTUxMOWZqckxwY2E1REJXNVdr0gG-AUFVX3lxTE1aSDVjb0Z5NFlabGZXNDh5UU5sV0RPQXlXcjJLSGhabnZuS0txR3JKNVdmTVlCSUpRTHBMcXEtOFNQZ1VQMUFqLVFtLVNIR05acnhKRldLWlZ4elNWeXR5RUotRkh6Q3ZDUERBUlZIOXF5c213dVRUZFFnZFB2d1g2VlJ2TEtRSWNQSlhRRFJTaG11VGRPNjBFeW1ZNk5xNlI3dUY0OGhqQjM4dHRNR3prS3RHckpUTnlZcEljMUE?oc=5",
+      "relevant": true,
+      "sentiment": 1.0,
+      "material": 0.3,
+      "scorer": "openai/gpt-oss-120b",
+      "event": "deal"
+    },
+    {
+      "title": "ITC Hotels shares rise over 9%, approach 52-week high; here's why",
+      "source": "Business Today",
+      "published_utc": "2026-11-30T04:38:53+00:00",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQa3dFUlZwX1gzSHl1SUlCdFFEWTM0YXgxRy1lN3ZWN25oYmxBdVRSdGw2UTZfM2JvWWxTNHEwcUI5dWl1OEZOMlpQa2xrTWJVNjdxdnJ6Y3Zyc2xPMHpMWkhvbHdqelI5T1A0LTJncHpPcUZBVkpGMkRyMGJ4TkFybFh6NmFybS1aN0lHdE1LWm5OX2duaG9CUUpEYWIxMVNpNmRaX21pNUZzUllPWHlxWW52bEc2N0s4Y1gxbTlBR2QxM3hYVWhFMDZzbmdNQWRZaVNOTEkxTdIB3AFBVV95cUxOWnQtaGlvODA4TVllQjctVFhLeENJSEcwRnpQczRZUEZOYnZPOUc5a2F5Zjd6SHRQSTc5bTdIaVlJaTFLX0h5XzFRSkszNXFqUzE0LThhbk96VW9JdlpDaU5EYS1Ba3E1YUlSWm1uTkFSWUFLczd3OHhkeER3dkp3RHpBdkRVV0U1ZmhGTjUtMkx1SEdTdnppb2JkQlNnMkNrcHlGTHJBdDVfaUZfajhOQkoxLXNMdTNrY2hDOUZmTFlZWWxUWXJPM3N5XzFpWlF4bEhzVUN3U2ZrUVNV?oc=5",
+      "relevant": true,
+      "sentiment": 1.0,
+      "material": 0.3,
+      "scorer": "openai/gpt-oss-120b",
+      "event": "other"
+    },
+    {
+      "title": "BAT All Set to Exit ITC Hotels in $246m Block Deal Today",
+      "source": "TradingView",
+      "published_utc": "2026-11-30T04:11:00+00:00",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNbExhdExTX0dSeVpoZjJQa1YybmlmcWJEeVJCYWU0VjBIekNsNHBCeGJIV3dIbHJ4U1ZEXzVKb3FDckRpeUpmOTFJUDRZdWRLRTRWMng4UE9jZGpweXg5N21wYWd1UVNBQTQxb3RxX0RoTEs4V3kwLWJnRjEtNmJPWUU2eVVXR1NPUmNFWllGbHAybGJ3eFBodk9jbGkwTnVUMS0tNEE4MjZtTHk4cUFreXh3?oc=5",
+      "relevant": true,
+      "sentiment": 1.0,
+      "material": 0.8,
+      "scorer": "openai/gpt-oss-120b",
+      "event": "deal"
+    },
+    {
+      "title": "ITC Hotels shares surge 6.5% after Rs 2,367-crore block deal; BAT likely exits, ITC gains",
+      "source": "TradingView",
+      "published_utc": "2026-11-30T03:52:31+00:00",
+      "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNZWVLLUZRX1Zlb3ZXVUFLRWRKRGxJaWhBSFpTTzBsVzBXU1liUWNnWWIxNjU1ZGU4NGJxb00yVTU4ZmxYOUphcGJCNTBIMWtsVENMVVMzWDVic09xSk5fakZCbmQ4MWRMNWNSOEhnSnVkSWFDVWM4TWZQeU45ajNuQVFVVVJ1cWllOHpSXzNwanlIZW0tQ3hwV0JwV0RBS0JySHFKNjY5RkFjd3FJQXhkcWd6YnNYTjZrQXVzbThRcWNtcDRtZzdVbUM4emtiUkY4QmE1b3ZfSkhBZHVRUzFqUXBKOThTbktRZEZvaGhuTkxjQmJJamIwSGt4NWs?oc=5",
+      "relevant": true,
+      "sentiment": 1.0,
+      "material": 0.3,
+      "scorer": "openai/gpt-oss-120b",
+      "event": "deal"
+    },
+    {
+      "title": "ITC Hotels Share Price Jumps Over 7% Amid Block Deal Buzz. BAT Likely Sells Balance 6.28% Stake",
+      "source": "NDTV Profit",
+      "published_utc": "2026-11-30T03:50:54+00:00",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQVGJxaXNkU3pKaXlHWmh2cTJjNF9UbUdMdW9VbzlEMG5wSl9nbHBYZGNOMDc0YXFrVkc2Qkc3R050X1dRd0hLeEJteUx1V0xReVFvUnY2Vkg4cDg1ZVpqNVRpTlgzWmtuVWtnYk5aMWRkaFAzV0FrRl9yZ3R3b0tsUlhEMlhHUm1xRnh4RHlrLW1vOVNMaW45aFFhS2JZVzFlankyb0U4c3JMQ21IYnV2VWNkZXhuWV9RSWJ6R3M5YkFLcm1wekZPM053TXd5ZGExa3fSAdoBQVVfeXFMT1o5cXRySHNiTUpIQXJiX01mUVFQaUVLdWJEblB4akYtc3FWM244aDQ3ejVfOXc2QUFlblZNaGxRemNXMUs4R1VaeWJ4NXBiamVMYV9wYnJKc2N4THF5SXJYWHE2WUoxV2ZKNkNyeEpuZ1hjQ3lfU2dLUzQtTEFYTm16SmRYZWd2aC1SSUlkaHZnQlZTVnUzbEJVSG9ObU0xSlFqWnI4VWhUTE56MGdVQVVUQ2g3UWRZdmlUTFp3cVJ1d1FyWDZYeE1UanlFUU93dDBMdWVoUm43OUE?oc=5",
+      "relevant": true,
+      "sentiment": 1.0,
+      "material": 0.3,
+      "scorer": "openai/gpt-oss-120b",
+      "event": "deal"
+    },
+    {
+      "title": "BAT ITC Hotels Exit: BAT Launches $247 Million Block Deal to Sell 6.28% Stake",
+      "source": "theopenpress.in",
+      "published_utc": "2026-11-29T14:12:00+00:00",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBMcUNDV0puR01mR3hEd3ZrZEFLTnhqZmhfZi1EWWNYRHQxYUwyeFgxWVd1SnZDOE9iMFROS253czBYNEY5OE9FRFpvNFJwRXNPb0RvcFhWUnJzd0hYZDdwUV9LaE9POUt2M3ZGcDE3Q09zT0VqTndZRWk2VTlTbVE?oc=5",
+      "relevant": true,
+      "sentiment": 1.0,
+      "material": 0.8,
+      "scorer": "openai/gpt-oss-120b",
+      "event": "deal"
+    },
+    {
+      "title": "BAT to exit ITC Hotels in a $246 mn deal",
+      "source": "The Economic Times",
+      "published_utc": "2026-11-29T11:12:44+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPNUxnSUFkUVlYc0tSeFNqenNfeGM3end1VnNRdDdIbVQ1SWNqLUhxM1BSSnNkbEJSc3NqbzNBYzljMmhCVHA4cHc3UXppQ1lGUDNyTEV0Mm5ST0RpalZRcnA0eE94c0J4MVFvYnAxX0cyZ1RtSU90bXVPQVNyS3l4NjM1dUd4R2Yxd284eUdvWW5GN29PbXNGeGRfWEFJTWdpY2Y0M0JKWngyd3FNZ1N3d1NWWm9pbWEwUWhYektKeXR0QdIBxwFBVV95cUxPM0YtV3Z2UTFTZUNhaElkQkpjUHFkb1gyQi13SUpuRE9ldE5vd2oxUHdBa3ZPbnZSUFJIVVFnSmFfS1ZZTUd6UW1JRmZGVVFVTDYtNTNxVU94SGJSaFVPNVhvMHk2aG9VZXVWR3ZkZ2s3Zzhqb1JLRHFyTVlsVUJ6ZUhjSWh1YVFIdnlhN19sQ3ZXa3NfRmIwWHQ1MkRtazhNcHdRb3hxTGowa0hNUWNscTNMOHpjRWlhdTRNWU02WEdiYlVBTlE0?oc=5",
+      "relevant": true,
+      "sentiment": 1.0,
+      "material": 0.8,
+      "scorer": "openai/gpt-oss-120b",
+      "event": "deal"
+    },
+    {
+      "title": "BAT eyes exit from ITC Hotels; launches around $247 million block deal",
+      "source": "Moneycontrol.com",
+      "published_utc": "2026-11-29T08:01:58+00:00",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQOWJtQlhKMkdLNkpESGNVY0diSWl2cmNLVWpyTzBlZWtxZVcwUXQ2RFg5b04zdUJ1dkQyWDhOS0VoMTdvOGxWcGNRS1pMR3otVkdnbnRTeU5wZkVsa3loazVIbHBOWEhRc01wbWxNeVdSc2ZCemdOQjBrakNZSld2V0JNaGtPMzA5R19obGpLMUdhNm4xMThwN2J4OVcxei1vZ0tYZnhILThITEdNdkM3eFZGd1hORzBhVUR2dkRzZWpFY2ptMVBtWFgyeEMwOGxy?oc=5",
+      "relevant": true,
+      "sentiment": 1.0,
+      "material": 0.7,
+      "scorer": "openai/gpt-oss-120b",
+      "event": "deal"
+    }
+  ],
+  "signal": {
+    "score": 0.973,
+    "strength": 1.0,
+    "material_count": 4,
+    "view": 0.973
+  },
+  "scorer": "openai/gpt-oss-120b",
+  "fetched_utc": "2026-12-02T03:22:02.266112+00:00"
+}
