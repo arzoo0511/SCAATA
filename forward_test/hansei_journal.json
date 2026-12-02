@@ -12783,5 +12783,341 @@
         ]
       }
     }
+  },
+  {
+    "session": "2026-12-02",
+    "ran_utc": "2026-12-02T13:12:50.712678+00:00",
+    "equity": 10885.62,
+    "benchmark_equity": 11518.21,
+    "filled": [
+      {
+        "date": "2026-12-02",
+        "symbol": "IOC.NS",
+        "action": "SELL",
+        "qty": 11,
+        "price": 143.0500030517578,
+        "cost": 2.54,
+        "reason": "Trimming IOC: 93% -> 21% of its share; news against (-0.63, trusted 33%); momentum against (-0.53, trusted 28%); material news overrode the waiting period",
+        "cash_after": 3286.5
+      }
+    ],
+    "decisions": [
+      {
+        "symbol": "HDFCBANK.NS",
+        "score": -0.137,
+        "target_exposure": 0.726,
+        "current_exposure": 0.788,
+        "action": "HOLD",
+        "reasons": [
+          "Holding at 79%: no strong reason to change",
+          "trend supportive (+0.89, trusted 15%)",
+          "news against (-0.29, trusted 35%)"
+        ],
+        "views": {
+          "trend": 0.888,
+          "volatility": -0.361,
+          "momentum": -0.332,
+          "news": -0.293
+        },
+        "shadow": {
+          "relstr": -0.246,
+          "rebound": 0.0
+        },
+        "value": 1716.3
+      },
+      {
+        "symbol": "ICICIBANK.NS",
+        "score": 0.128,
+        "target_exposure": 1.0,
+        "current_exposure": 0.758,
+        "action": "REBALANCE",
+        "reasons": [
+          "Rebalancing ICICIBANK: underweight at 15% of the book vs 20% target",
+          "volatility against (-0.96, trusted 22%)",
+          "momentum supportive (+0.72, trusted 27%)"
+        ],
+        "views": {
+          "trend": 0.988,
+          "volatility": -0.956,
+          "momentum": 0.723,
+          "news": -0.044
+        },
+        "shadow": {
+          "relstr": 0.765,
+          "rebound": 0.0
+        },
+        "value": 1650.0
+      },
+      {
+        "symbol": "PETRONET.NS",
+        "score": 0.328,
+        "target_exposure": 1.0,
+        "current_exposure": 0.913,
+        "action": "HOLD",
+        "reasons": [
+          "Holding at 91%: no strong reason to change",
+          "trend supportive (+0.98, trusted 15%)",
+          "momentum supportive (+0.50, trusted 27%)"
+        ],
+        "views": {
+          "trend": 0.981,
+          "volatility": -0.0,
+          "momentum": 0.502,
+          "news": 0.111
+        },
+        "shadow": {
+          "relstr": 0.569,
+          "rebound": 0.0
+        },
+        "value": 1988.4
+      },
+      {
+        "symbol": "IOC.NS",
+        "score": -0.146,
+        "target_exposure": 0.709,
+        "current_exposure": 0.194,
+        "action": "HOLD",
+        "reasons": [
+          "Would move to 71% but traded 0 session(s) ago -- waiting",
+          "momentum against (-0.34, trusted 27%)"
+        ],
+        "views": {
+          "trend": -0.117,
+          "volatility": -0.076,
+          "momentum": -0.345,
+          "news": -0.046
+        },
+        "shadow": {
+          "relstr": -0.26,
+          "rebound": 0.5
+        },
+        "value": 423.42
+      },
+      {
+        "symbol": "ITC.NS",
+        "score": 0.307,
+        "target_exposure": 1.0,
+        "current_exposure": 0.836,
+        "action": "HOLD",
+        "reasons": [
+          "Holding at 84%: no strong reason to change",
+          "news supportive (+0.87, trusted 35%)",
+          "trend supportive (+0.66, trusted 15%)"
+        ],
+        "views": {
+          "trend": 0.658,
+          "volatility": -0.06,
+          "momentum": -0.323,
+          "news": 0.868
+        },
+        "shadow": {
+          "relstr": -0.236,
+          "rebound": 0.0
+        },
+        "value": 1821.0
+      }
+    ],
+    "weights": {
+      "trend": 0.1536,
+      "volatility": 0.2168,
+      "momentum": 0.2748,
+      "news": 0.3548
+    },
+    "lessons_learned": 2,
+    "news": {
+      "HDFCBANK.NS": {
+        "signal": {
+          "score": -0.293,
+          "strength": 1.0,
+          "material_count": 4,
+          "view": -0.293
+        },
+        "top": [
+          {
+            "title": "HDFC Bank CFO Srinivasan Vaidyanathan Retires; Puneet Sharma Takes Charge",
+            "source": "TradingView",
+            "event": "other",
+            "sentiment": -0.022,
+            "material": 0.8,
+            "published_utc": "2026-12-01T14:39:12+00:00",
+            "count": 9
+          },
+          {
+            "title": "ICICI Bank to Kotak, HDFC Bank: Goldman Sachs sees up to 32% upside in 6 bank stocks",
+            "source": "The Financial Express",
+            "event": "other",
+            "sentiment": 1.0,
+            "material": 0.6,
+            "published_utc": "2026-12-01T06:57:06+00:00",
+            "count": 1
+          },
+          {
+            "title": "FY2027 Earnings Estimate for HDFC Bank Issued By Dbs Bank",
+            "source": "MarketBeat",
+            "event": "results",
+            "sentiment": 0.0,
+            "material": 0.5,
+            "published_utc": "2026-12-01T12:32:47+00:00",
+            "count": 1
+          },
+          {
+            "title": "Fire breaks out at HDFC bank in Tarn Taran\u2019s Patti, ATM gutted; \u20b91.5 lakh cash destroyed",
+            "source": "Punjab Newsline",
+            "event": "other",
+            "sentiment": -1.0,
+            "material": 0.5,
+            "published_utc": "2026-12-01T05:52:38+00:00",
+            "count": 2
+          }
+        ]
+      },
+      "ICICIBANK.NS": {
+        "signal": {
+          "score": -0.044,
+          "strength": 1.0,
+          "material_count": 5,
+          "view": -0.044
+        },
+        "top": [
+          {
+            "title": "$1.35M ICICI Funds Frozen in Telugu NRI Case",
+            "source": "GreatAndhra",
+            "event": "other",
+            "sentiment": -0.5,
+            "material": 0.7,
+            "published_utc": "2026-11-30T18:33:45+00:00",
+            "count": 1
+          },
+          {
+            "title": "ICICI Bank to Kotak, HDFC Bank: Goldman Sachs sees up to 32% upside in 6 bank stocks",
+            "source": "The Financial Express",
+            "event": "other",
+            "sentiment": 0.3,
+            "material": 0.6,
+            "published_utc": "2026-12-01T06:57:06+00:00",
+            "count": 1
+          },
+          {
+            "title": "ICICI Bank Forecasts India GDP Growth to Moderate to 7.4 Percent",
+            "source": "Asianet Newsable",
+            "event": "other",
+            "sentiment": 0.2,
+            "material": 0.5,
+            "published_utc": "2026-12-01T08:00:07+00:00",
+            "count": 1
+          },
+          {
+            "title": "ICICI Bank Allots 5.74 Lakh Shares Under ESOP Scheme on December 1, 2026",
+            "source": "PSU Connect",
+            "event": "other",
+            "sentiment": 0.2,
+            "material": 0.5,
+            "published_utc": "2026-12-01T06:21:00+00:00",
+            "count": 1
+          }
+        ]
+      },
+      "PETRONET.NS": {
+        "signal": {
+          "score": 0.726,
+          "strength": 0.153,
+          "material_count": 0,
+          "view": 0.111
+        },
+        "top": []
+      },
+      "IOC.NS": {
+        "signal": {
+          "score": -0.046,
+          "strength": 1.0,
+          "material_count": 7,
+          "view": -0.046
+        },
+        "top": [
+          {
+            "title": "Indian Oil shareholders pass all resolutions at 67th AGM",
+            "source": "scanx.trade",
+            "event": "other",
+            "sentiment": 0.4,
+            "material": 0.8,
+            "published_utc": "2026-11-30T23:59:00+00:00",
+            "count": 1
+          },
+          {
+            "title": "Delhi High Court Asks Indian Oil Adani Gas Executive To Explain How It Secured An Affidavit Before Court",
+            "source": "LiveLawBiz",
+            "event": "legal",
+            "sentiment": -0.7,
+            "material": 0.7,
+            "published_utc": "2026-12-01T13:43:50+00:00",
+            "count": 5
+          },
+          {
+            "title": "Indian Oil Corporation: 21% upside - From refiners to hotels: 7 offbeat stocks Jefferies says buy for up to 28% returns",
+            "source": "The Economic Times",
+            "event": "other",
+            "sentiment": 0.6,
+            "material": 0.7,
+            "published_utc": "2026-11-29T07:18:34+00:00",
+            "count": 1
+          },
+          {
+            "title": "Govt May Mandate 10% Green Hydrogen Use By Oil PSUs",
+            "source": "Sarkaritel.com",
+            "event": "other",
+            "sentiment": 0.5,
+            "material": 0.6,
+            "published_utc": "2026-12-02T01:05:55+00:00",
+            "count": 4
+          }
+        ]
+      },
+      "ITC.NS": {
+        "signal": {
+          "score": 0.973,
+          "strength": 0.893,
+          "material_count": 4,
+          "view": 0.868
+        },
+        "top": [
+          {
+            "title": "ITC Hotels Block Deal: BAT Exit Lifts Stock 6.5 Percent",
+            "source": "theopenpress.in",
+            "event": "deal",
+            "sentiment": 1.0,
+            "material": 0.9,
+            "published_utc": "2026-12-01T02:55:13+00:00",
+            "count": 21
+          },
+          {
+            "title": "BAT exits ITC Hotels, raising \u20b96,187 crore to cut debt",
+            "source": "Dealroom",
+            "event": "other",
+            "sentiment": 1.0,
+            "material": 0.9,
+            "published_utc": "2026-11-30T08:30:25+00:00",
+            "count": 1
+          },
+          {
+            "title": "Smarter sourcing, cost efficiencies in focus as ITC eyes inflation before fresh price moves",
+            "source": "ET BrandEquity",
+            "event": "other",
+            "sentiment": 1.0,
+            "material": 0.6,
+            "published_utc": "2026-11-30T04:51:19+00:00",
+            "count": 1
+          },
+          {
+            "title": "ITC, Coforge: Kotak Neo's Shrikant Chouhan sees value in two stocks",
+            "source": "Business Standard",
+            "event": "other",
+            "sentiment": 1.0,
+            "material": 0.5,
+            "published_utc": "2026-12-01T02:22:35+00:00",
+            "count": 1
+          }
+        ]
+      }
+    }
   }
 ]

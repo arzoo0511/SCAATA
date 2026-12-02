@@ -9,7 +9,7 @@
     "ITC.NS"
   ],
   "sleeve": 2000.0,
-  "cash": 1715.2684848069698,
+  "cash": 3286.499024077849,
   "positions": {
     "ICICIBANK.NS": {
       "qty": 1,
@@ -20,7 +20,7 @@
       "avg_price": 285.3500061035156
     },
     "IOC.NS": {
-      "qty": 14,
+      "qty": 3,
       "avg_price": 139.45714133126395
     },
     "ITC.NS": {
@@ -34,18 +34,11 @@
   },
   "pending": [
     {
-      "symbol": "IOC.NS",
-      "action": "TARGET",
-      "target_value": 459.24,
-      "reason": "Trimming IOC: 93% -> 21% of its share; news against (-0.63, trusted 33%); momentum against (-0.53, trusted 28%); material news overrode the waiting period",
-      "queued_on": "2026-11-30"
-    },
-    {
       "symbol": "ICICIBANK.NS",
       "action": "TARGET",
-      "target_value": 2178.73,
-      "reason": "Rebalancing ICICIBANK: underweight at 15% of the book vs 20% target; volatility against (-0.96, trusted 22%); momentum supportive (+0.64, trusted 27%)",
-      "queued_on": "2026-12-01"
+      "target_value": 2177.12,
+      "reason": "Rebalancing ICICIBANK: underweight at 15% of the book vs 20% target; volatility against (-0.96, trusted 22%); momentum supportive (+0.72, trusted 27%)",
+      "queued_on": "2026-12-02"
     }
   ],
   "trades": [
@@ -168,6 +161,16 @@
       "cost": 1.0,
       "reason": "Adding to ITC: 58% -> 100% of its share; news supportive (+0.70, trusted 33%); momentum against (-0.63, trusted 28%)",
       "cash_after": 1715.27
+    },
+    {
+      "date": "2026-12-02",
+      "symbol": "IOC.NS",
+      "action": "SELL",
+      "qty": 11,
+      "price": 143.0500030517578,
+      "cost": 2.54,
+      "reason": "Trimming IOC: 93% -> 21% of its share; news against (-0.63, trusted 33%); momentum against (-0.53, trusted 28%); material news overrode the waiting period",
+      "cash_after": 3286.5
     }
   ],
   "equity_history": [
@@ -485,10 +488,17 @@
       "benchmark_equity": 11505.29,
       "cash": 1715.27,
       "holdings": 5
+    },
+    {
+      "date": "2026-12-02",
+      "equity": 10885.62,
+      "benchmark_equity": 11518.21,
+      "cash": 3286.5,
+      "holdings": 5
     }
   ],
   "benchmark": {
-    "cash": 81.63940861370304,
+    "cash": 81.64968216646834,
     "positions": {
       "HDFCBANK.NS": {
         "qty": 2,
@@ -514,7 +524,7 @@
     "started": true,
     "started_on": "2026-09-24"
   },
-  "cash_accrued_through": "2026-12-01",
-  "last_session": "2026-12-01",
-  "last_run_utc": "2026-12-02T03:22:02.269051+00:00"
+  "cash_accrued_through": "2026-12-02",
+  "last_session": "2026-12-02",
+  "last_run_utc": "2026-12-02T13:12:50.712678+00:00"
 }
