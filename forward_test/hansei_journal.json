@@ -13119,5 +13119,267 @@
         ]
       }
     }
+  },
+  {
+    "session": "2026-12-03",
+    "ran_utc": "2026-12-03T12:55:12.317082+00:00",
+    "equity": 10876.29,
+    "benchmark_equity": 11508.35,
+    "filled": [],
+    "decisions": [
+      {
+        "symbol": "HDFCBANK.NS",
+        "score": 0.015,
+        "target_exposure": 1.0,
+        "current_exposure": 0.793,
+        "action": "REBALANCE",
+        "reasons": [
+          "Rebalancing HDFCBANK: underweight at 16% of the book vs 20% target",
+          "trend supportive (+0.90, trusted 15%)",
+          "momentum against (-0.32, trusted 27%)"
+        ],
+        "views": {
+          "trend": 0.902,
+          "volatility": -0.229,
+          "momentum": -0.316,
+          "news": 0.032
+        },
+        "shadow": {
+          "relstr": -0.305,
+          "rebound": 0.0
+        },
+        "value": 1724.0
+      },
+      {
+        "symbol": "ICICIBANK.NS",
+        "score": 0.093,
+        "target_exposure": 1.0,
+        "current_exposure": 0.755,
+        "action": "REBALANCE",
+        "reasons": [
+          "Rebalancing ICICIBANK: underweight at 15% of the book vs 20% target",
+          "volatility against (-0.95, trusted 21%)",
+          "momentum supportive (+0.73, trusted 27%)"
+        ],
+        "views": {
+          "trend": 0.987,
+          "volatility": -0.951,
+          "momentum": 0.734,
+          "news": -0.143
+        },
+        "shadow": {
+          "relstr": 0.74,
+          "rebound": 0.0
+        },
+        "value": 1643.0
+      },
+      {
+        "symbol": "PETRONET.NS",
+        "score": 0.357,
+        "target_exposure": 1.0,
+        "current_exposure": 0.921,
+        "action": "HOLD",
+        "reasons": [
+          "Holding at 92%: no strong reason to change",
+          "momentum supportive (+0.70, trusted 27%)",
+          "trend supportive (+0.98, trusted 15%)"
+        ],
+        "views": {
+          "trend": 0.984,
+          "volatility": -0.0,
+          "momentum": 0.705,
+          "news": 0.047
+        },
+        "shadow": {
+          "relstr": 0.711,
+          "rebound": 0.0
+        },
+        "value": 2002.5
+      },
+      {
+        "symbol": "IOC.NS",
+        "score": -0.063,
+        "target_exposure": 0.874,
+        "current_exposure": 0.196,
+        "action": "HOLD",
+        "reasons": [
+          "Would move to 87% but traded 1 session(s) ago -- waiting",
+          "momentum against (-0.14, trusted 27%)"
+        ],
+        "views": {
+          "trend": -0.032,
+          "volatility": -0.0,
+          "momentum": -0.145,
+          "news": -0.053
+        },
+        "shadow": {
+          "relstr": -0.133,
+          "rebound": 0.5
+        },
+        "value": 425.88
+      },
+      {
+        "symbol": "ITC.NS",
+        "score": 0.249,
+        "target_exposure": 1.0,
+        "current_exposure": 0.825,
+        "action": "HOLD",
+        "reasons": [
+          "Holding at 82%: no strong reason to change",
+          "news supportive (+0.75, trusted 36%)",
+          "momentum against (-0.38, trusted 27%)"
+        ],
+        "views": {
+          "trend": 0.534,
+          "volatility": -0.028,
+          "momentum": -0.377,
+          "news": 0.754
+        },
+        "shadow": {
+          "relstr": -0.367,
+          "rebound": 0.0
+        },
+        "value": 1794.0
+      }
+    ],
+    "weights": {
+      "trend": 0.1527,
+      "volatility": 0.2138,
+      "momentum": 0.2689,
+      "news": 0.3646
+    },
+    "lessons_learned": 1,
+    "news": {
+      "HDFCBANK.NS": {
+        "signal": {
+          "score": 0.032,
+          "strength": 1.0,
+          "material_count": 2,
+          "view": 0.032
+        },
+        "top": [
+          {
+            "title": "HDFC Bank appoints Puneet Sharma as Chief Financial Officer.",
+            "source": "CXO Digitalpulse",
+            "event": "management",
+            "sentiment": 0.7,
+            "material": 0.6,
+            "published_utc": "2026-12-03T08:44:07+00:00",
+            "count": 1
+          },
+          {
+            "title": "HDFC Bank shares fall 2%, trade near day\u2019s low; CFO change, RBI policy in focus",
+            "source": "BusinessLine",
+            "event": "regulation",
+            "sentiment": -0.5,
+            "material": 0.5,
+            "published_utc": "2026-12-02T05:31:29+00:00",
+            "count": 1
+          }
+        ]
+      },
+      "ICICIBANK.NS": {
+        "signal": {
+          "score": -0.143,
+          "strength": 1.0,
+          "material_count": 1,
+          "view": -0.143
+        },
+        "top": [
+          {
+            "title": "Telugu NRI Fraud: ICICI Bank Fights Million-Dollar Judgment Across US",
+            "source": "M9.news",
+            "event": "legal",
+            "sentiment": -0.7,
+            "material": 0.5,
+            "published_utc": "2026-12-02T13:48:47+00:00",
+            "count": 1
+          }
+        ]
+      },
+      "PETRONET.NS": {
+        "signal": {
+          "score": 0.296,
+          "strength": 0.159,
+          "material_count": 0,
+          "view": 0.047
+        },
+        "top": []
+      },
+      "IOC.NS": {
+        "signal": {
+          "score": -0.053,
+          "strength": 1.0,
+          "material_count": 8,
+          "view": -0.053
+        },
+        "top": [
+          {
+            "title": "India weighs 10% green hydrogen mandate for state-run oil companies to curb fossil fuel imports",
+            "source": "Down To Earth",
+            "event": "other",
+            "sentiment": 0.0,
+            "material": 0.6,
+            "published_utc": "2026-12-03T09:31:14+00:00",
+            "count": 5
+          },
+          {
+            "title": "Sujata Sharma Leaves Indian Oil Board, Ministry Deputation Ends",
+            "source": "Free Press Journal",
+            "event": "regulation",
+            "sentiment": 0.0,
+            "material": 0.5,
+            "published_utc": "2026-12-03T06:45:50+00:00",
+            "count": 4
+          },
+          {
+            "title": "Hardeep Singh Puri Visits Mauritius; India, Mauritius Sign Oil and Gas Cooperation Pact",
+            "source": "DD News",
+            "event": "deal",
+            "sentiment": 1.0,
+            "material": 0.5,
+            "published_utc": "2026-12-03T06:27:28+00:00",
+            "count": 1
+          },
+          {
+            "title": "2026 LiveLaw (SC) 1241 | M/s Indian Oil Corporation Limited Versus The State of Karnataka (with connected ...",
+            "source": "Live Law",
+            "event": "other",
+            "sentiment": -1.0,
+            "material": 0.5,
+            "published_utc": "2026-12-02T15:02:28+00:00",
+            "count": 1
+          }
+        ]
+      },
+      "ITC.NS": {
+        "signal": {
+          "score": 0.754,
+          "strength": 1.0,
+          "material_count": 2,
+          "view": 0.754
+        },
+        "top": [
+          {
+            "title": "Happiest Minds Rallies 12% As CCI Approves ITC Infotech Merger",
+            "source": "TradingView",
+            "event": "deal",
+            "sentiment": 1.0,
+            "material": 0.9,
+            "published_utc": "2026-12-03T08:39:09+00:00",
+            "count": 5
+          },
+          {
+            "title": "ITC Hotels Block Deal: BAT Exit Lifts Stock 6.5 Percent",
+            "source": "theopenpress.in",
+            "event": "deal",
+            "sentiment": 1.0,
+            "material": 0.7,
+            "published_utc": "2026-12-01T02:55:13+00:00",
+            "count": 4
+          }
+        ]
+      }
+    }
   }
 ]
