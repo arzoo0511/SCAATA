@@ -9,7 +9,7 @@
     "ITC.NS"
   ],
   "sleeve": 2000.0,
-  "cash": 3286.912599111161,
+  "cash": 3287.3262261890063,
   "positions": {
     "ICICIBANK.NS": {
       "qty": 1,
@@ -36,16 +36,16 @@
     {
       "symbol": "HDFCBANK.NS",
       "action": "TARGET",
-      "target_value": 2175.26,
-      "reason": "Rebalancing HDFCBANK: underweight at 16% of the book vs 20% target; trend supportive (+0.90, trusted 15%); momentum against (-0.32, trusted 27%)",
-      "queued_on": "2026-12-03"
+      "target_value": 2198.07,
+      "reason": "Rebalancing HDFCBANK: underweight at 16% of the book vs 20% target; trend supportive (+0.90, trusted 16%); news supportive (+0.13, trusted 37%)",
+      "queued_on": "2026-12-04"
     },
     {
       "symbol": "ICICIBANK.NS",
       "action": "TARGET",
-      "target_value": 2175.26,
-      "reason": "Rebalancing ICICIBANK: underweight at 15% of the book vs 20% target; volatility against (-0.95, trusted 21%); momentum supportive (+0.73, trusted 27%)",
-      "queued_on": "2026-12-03"
+      "target_value": 2198.07,
+      "reason": "Rebalancing ICICIBANK: underweight at 15% of the book vs 20% target; momentum supportive (+0.78, trusted 26%); volatility against (-0.95, trusted 21%)",
+      "queued_on": "2026-12-04"
     }
   ],
   "trades": [
@@ -509,10 +509,17 @@
       "benchmark_equity": 11508.35,
       "cash": 3286.91,
       "holdings": 5
+    },
+    {
+      "date": "2026-12-04",
+      "equity": 10990.36,
+      "benchmark_equity": 11682.26,
+      "cash": 3287.33,
+      "holdings": 5
     }
   ],
   "benchmark": {
-    "cash": 81.65995701206376,
+    "cash": 81.67023315065198,
     "positions": {
       "HDFCBANK.NS": {
         "qty": 2,
@@ -538,7 +545,7 @@
     "started": true,
     "started_on": "2026-09-24"
   },
-  "cash_accrued_through": "2026-12-03",
-  "last_session": "2026-12-03",
-  "last_run_utc": "2026-12-03T12:55:12.317082+00:00"
+  "cash_accrued_through": "2026-12-04",
+  "last_session": "2026-12-04",
+  "last_run_utc": "2026-12-04T15:14:56.791041+00:00"
 }

@@ -13381,5 +13381,278 @@
         ]
       }
     }
+  },
+  {
+    "session": "2026-12-04",
+    "ran_utc": "2026-12-04T15:14:56.791041+00:00",
+    "equity": 10990.36,
+    "benchmark_equity": 11682.26,
+    "filled": [],
+    "decisions": [
+      {
+        "symbol": "HDFCBANK.NS",
+        "score": 0.105,
+        "target_exposure": 1.0,
+        "current_exposure": 0.784,
+        "action": "REBALANCE",
+        "reasons": [
+          "Rebalancing HDFCBANK: underweight at 16% of the book vs 20% target",
+          "trend supportive (+0.90, trusted 16%)",
+          "news supportive (+0.13, trusted 37%)"
+        ],
+        "views": {
+          "trend": 0.903,
+          "volatility": -0.22,
+          "momentum": -0.142,
+          "news": 0.126
+        },
+        "shadow": {
+          "relstr": -0.253,
+          "rebound": 0.0
+        },
+        "value": 1724.2
+      },
+      {
+        "symbol": "ICICIBANK.NS",
+        "score": 0.196,
+        "target_exposure": 1.0,
+        "current_exposure": 0.757,
+        "action": "REBALANCE",
+        "reasons": [
+          "Rebalancing ICICIBANK: underweight at 15% of the book vs 20% target",
+          "momentum supportive (+0.78, trusted 26%)",
+          "volatility against (-0.95, trusted 21%)"
+        ],
+        "views": {
+          "trend": 0.99,
+          "volatility": -0.949,
+          "momentum": 0.779,
+          "news": 0.089
+        },
+        "shadow": {
+          "relstr": 0.73,
+          "rebound": 0.0
+        },
+        "value": 1663.0
+      },
+      {
+        "symbol": "PETRONET.NS",
+        "score": 0.511,
+        "target_exposure": 1.0,
+        "current_exposure": 0.942,
+        "action": "HOLD",
+        "reasons": [
+          "Holding at 94%: no strong reason to change",
+          "momentum supportive (+0.72, trusted 26%)",
+          "news supportive (+0.45, trusted 37%)"
+        ],
+        "views": {
+          "trend": 0.994,
+          "volatility": -0.0,
+          "momentum": 0.718,
+          "news": 0.447
+        },
+        "shadow": {
+          "relstr": 0.657,
+          "rebound": 0.0
+        },
+        "value": 2070.0
+      },
+      {
+        "symbol": "IOC.NS",
+        "score": 0.062,
+        "target_exposure": 1.0,
+        "current_exposure": 0.197,
+        "action": "HOLD",
+        "reasons": [
+          "Would move to 100% but traded 2 session(s) ago -- waiting",
+          "momentum supportive (+0.12, trusted 26%)",
+          "trend supportive (+0.18, trusted 16%)"
+        ],
+        "views": {
+          "trend": 0.185,
+          "volatility": -0.0,
+          "momentum": 0.122,
+          "news": 0.002
+        },
+        "shadow": {
+          "relstr": 0.007,
+          "rebound": 0.0
+        },
+        "value": 432.93
+      },
+      {
+        "symbol": "ITC.NS",
+        "score": 0.13,
+        "target_exposure": 1.0,
+        "current_exposure": 0.825,
+        "action": "HOLD",
+        "reasons": [
+          "Holding at 82%: no strong reason to change",
+          "trend supportive (+0.63, trusted 16%)",
+          "news supportive (+0.14, trusted 37%)"
+        ],
+        "views": {
+          "trend": 0.627,
+          "volatility": -0.0,
+          "momentum": -0.074,
+          "news": 0.139
+        },
+        "shadow": {
+          "relstr": -0.188,
+          "rebound": 0.0
+        },
+        "value": 1812.9
+      }
+    ],
+    "weights": {
+      "trend": 0.1567,
+      "volatility": 0.2083,
+      "momentum": 0.2638,
+      "news": 0.3712
+    },
+    "lessons_learned": 1,
+    "news": {
+      "HDFCBANK.NS": {
+        "signal": {
+          "score": 0.126,
+          "strength": 1.0,
+          "material_count": 2,
+          "view": 0.126
+        },
+        "top": [
+          {
+            "title": "Rajiv Kumar Named Part Time Chairman Of HDFC Bank",
+            "source": "https://www.fintechbiznews.com/",
+            "event": "management",
+            "sentiment": 0.5,
+            "material": 0.6,
+            "published_utc": "2026-12-03T11:23:24+00:00",
+            "count": 1
+          },
+          {
+            "title": "HDFC Bank to Kotak: Bernstein names 6 bank stocks with up to 33% upside",
+            "source": "The Financial Express",
+            "event": "other",
+            "sentiment": 0.5,
+            "material": 0.5,
+            "published_utc": "2026-12-04T07:58:47+00:00",
+            "count": 1
+          }
+        ]
+      },
+      "ICICIBANK.NS": {
+        "signal": {
+          "score": 0.089,
+          "strength": 1.0,
+          "material_count": 1,
+          "view": 0.089
+        },
+        "top": [
+          {
+            "title": "Chanda Kochhar appears before Enforcement Directorate in ICICI-Videocon bank loan case",
+            "source": "Mumbai Mirror",
+            "event": "other",
+            "sentiment": -1.0,
+            "material": 0.7,
+            "published_utc": "2026-12-03T03:21:07+00:00",
+            "count": 1
+          }
+        ]
+      },
+      "PETRONET.NS": {
+        "signal": {
+          "score": 0.945,
+          "strength": 0.473,
+          "material_count": 2,
+          "view": 0.447
+        },
+        "top": [
+          {
+            "title": "Petronet to acquire 10 per cent stake in Dahej project",
+            "source": "Projects Today",
+            "event": "deal",
+            "sentiment": 1.0,
+            "material": 0.8,
+            "published_utc": "2026-12-03T00:49:05+00:00",
+            "count": 1
+          },
+          {
+            "title": "Cochin Port signs pact with Petronet for LNG terminal",
+            "source": "Projects Today",
+            "event": "deal",
+            "sentiment": 1.0,
+            "material": 0.7,
+            "published_utc": "2026-12-03T14:19:33+00:00",
+            "count": 1
+          }
+        ]
+      },
+      "IOC.NS": {
+        "signal": {
+          "score": 0.002,
+          "strength": 1.0,
+          "material_count": 7,
+          "view": 0.002
+        },
+        "top": [
+          {
+            "title": "RBI Scales Back Dollar Support For State-Run Oil Companies As Rupee Recovers",
+            "source": "TradingView",
+            "event": "regulation",
+            "sentiment": -1.0,
+            "material": 0.6,
+            "published_utc": "2026-12-04T14:04:33+00:00",
+            "count": 1
+          },
+          {
+            "title": "RBI announces partial withdrawal of special USD window for state-run OMCs",
+            "source": "ET EnergyWorld",
+            "event": "regulation",
+            "sentiment": -1.0,
+            "material": 0.6,
+            "published_utc": "2026-12-04T10:24:00+00:00",
+            "count": 1
+          },
+          {
+            "title": "Rupee Falls Past 93 As RBI Eases Oil Firms\u2019 Dollar Buying Curbs",
+            "source": "TradingView",
+            "event": "regulation",
+            "sentiment": 1.0,
+            "material": 0.6,
+            "published_utc": "2026-12-02T13:29:14+00:00",
+            "count": 1
+          },
+          {
+            "title": "RBI allows oil refiners to buy half their dollar needs from market as rupee touches 8-month high: Report",
+            "source": "ET EnergyWorld",
+            "event": "regulation",
+            "sentiment": 1.0,
+            "material": 0.6,
+            "published_utc": "2026-12-02T11:19:36+00:00",
+            "count": 1
+          }
+        ]
+      },
+      "ITC.NS": {
+        "signal": {
+          "score": 0.309,
+          "strength": 0.451,
+          "material_count": 1,
+          "view": 0.139
+        },
+        "top": [
+          {
+            "title": "CCI Clears ITC Infotech-Happiest Minds Deal, Paving Way For Merger",
+            "source": "NDTV Profit",
+            "event": "deal",
+            "sentiment": 0.5,
+            "material": 0.6,
+            "published_utc": "2026-12-03T08:39:09+00:00",
+            "count": 5
+          }
+        ]
+      }
+    }
   }
 ]
