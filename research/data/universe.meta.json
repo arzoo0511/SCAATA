@@ -1,9 +1,9 @@
 {
   "source": "Yahoo Finance via yfinance (adjusted closes; non-positive prints and one-day reversing spikes removed)",
-  "retrieved_utc": "2026-11-18T08:18:48+00:00",
+  "retrieved_utc": "2026-12-05T13:17:06+00:00",
   "first": "2006-01-02",
-  "last": "2026-11-18",
-  "sessions": 5151,
+  "last": "2026-12-04",
+  "sessions": 5162,
   "stocks": 207,
   "requested": 209,
   "missing": [
@@ -73,6 +73,6 @@
     "UBL.NS": "2008-07-28",
     "VBL.NS": "2016-11-08"
   },
-  "sha256": "0aac42a99e09cd74295415d9681257f5f16b4e3e186fff437b160e81b0465fb2",
+  "sha256": "246c770f4ab732d4258acf91e1825d35628245ff52b9a4cf1761ec64bcff1a5f",
   "bias": "Today's large and mid caps only: stocks that left the index or were delisted are missing."
 }
