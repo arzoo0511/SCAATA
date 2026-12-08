@@ -1,0 +1,124 @@
+{
+  "symbol": "ITC.NS",
+  "date": "2026-12-08",
+  "headlines": [
+    {
+      "title": "ITC Targets 20% Higher Output from Rs 3,500-Crore Century Pulp Acquisition",
+      "source": "Dainik Jagran MP CG",
+      "published_utc": "2026-12-07T11:23:21+00:00",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNWUtRN2ZqelpDVnQ2RHBDN0tmOWs0X0paMjh5dk54NHlteGx6MTVOMW93WE8yQ19feFhiNXNVcVJ2d3lZeUtHMzBoX0RkMDlOVUFmellFMTNBRUxYOF9JWEp5RFlJa1JvV3BhWnc4bElpR0M5RHgwd1RjRGpYeWVnZ2tPaTcxemVzWklESkhIVmpzcmVXY09aMHJzYkZfeEEtdTRGUGI1ejUtNHpnaWw1VEZ1ZGk5R3B6MFlSRg?oc=5",
+      "relevant": true,
+      "sentiment": 1.0,
+      "material": 0.8,
+      "scorer": "openai/gpt-oss-120b",
+      "event": "deal"
+    },
+    {
+      "title": "Top 20 Shares For Long-Term Investment In India For December 2026",
+      "source": "Samco",
+      "published_utc": "2026-12-06T06:51:20+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOa19lTDRSSlBMY0kzOUhFc2JXTGxaaE9FWld6VlNwMVZ6N3BENjZRa1FZdFFJbjdDQ1MwMHZ5eHFheS1abWJBZGRJMFJZM3h5OVNxYW04eE1WUjhLN0VBT0ktMDA1c21NMUc2TkJIb3ZpTUFXOFdYWUlWWDd5QlJtalRacl91WlVDOGgzUkxtUXNzUEd6WVB1NVZsZEtJZnpxZjBKbjBHN1F1ajZ1Sk9EZlpEX0JYYWNi?oc=5",
+      "relevant": false,
+      "sentiment": 0.0,
+      "material": 0.0,
+      "scorer": "openai/gpt-oss-120b",
+      "event": "business"
+    },
+    {
+      "title": "Belding India Ltd secures LOI for BESS project",
+      "source": "EquityBulls",
+      "published_utc": "2026-12-05T17:18:47+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOMloyZUkxdEFCX0Z2YzFtalpSN1dRTEpoeXVLZGUwZkpydFA2bk1VWWJ3akcweElJb29TZVMzMzR0c2lfakZaSmg3UkxjamZRSVdNY2JlZ3FOUHhCV2FfS0MyN0xHSWZyNjYxNjh4dlhHVENCX1JxaGZkdENtUDlCM1BoRGJFRVVBZWc?oc=5",
+      "relevant": false,
+      "sentiment": 0.0,
+      "material": 0.0,
+      "scorer": "openai/gpt-oss-120b",
+      "event": "business"
+    },
+    {
+      "title": "Crompton Greaves Consumer Electricals Ltd receives empanelment letter",
+      "source": "EquityBulls",
+      "published_utc": "2026-12-05T17:12:24+00:00",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOd0VTeWxaNnhneFB4SF94VTM3VTlFMEtWUmtISi1ab19WWS1IdWVBbnA3Vjc2bzBKaGh5YmRxUzVLUmRET0xfOE1QOFRvaFVsVFN2WUJsQ2dMUjFoTnZQYkxoQjFXSDh1TGtnbVM3bmpEV0dGWkVEaHQwT0R4ZmhNcWNyNFFvWHl5Q3NQUTFzcFc1eERN?oc=5",
+      "relevant": false,
+      "sentiment": 0.0,
+      "material": 0.0,
+      "scorer": "openai/gpt-oss-120b",
+      "event": "other"
+    },
+    {
+      "title": "JK Cement Ltd commissions 0.10 MTPA cement grinding unit",
+      "source": "EquityBulls",
+      "published_utc": "2026-12-05T17:10:21+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOcksyWnhXMF8zYnAzS2R2QWQ3b1dfV3pLaDJhTm9ucXRJT2RWS3FJbGZ4aVFjZkEtMzAwbzZDNldPM1BmTmRvQWcybDh0ckoxdVlKaGo4UjFoR2hwVS1ycG9CVVVmRFpZbXVqRnc4dzF5cnZ6QkRtc2lXVW1HODBRSXNtODJrS0IzNHc?oc=5",
+      "relevant": false,
+      "sentiment": 0.0,
+      "material": 0.0,
+      "scorer": "openai/gpt-oss-120b",
+      "event": "other"
+    },
+    {
+      "title": "Resourceful Automobile Ltd opens new 2-wheeler showroom for Revolt Electric Motorcycles",
+      "source": "EquityBulls",
+      "published_utc": "2026-12-05T17:08:25+00:00",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNN0tZVlZPcm9VaXVScFprbDNOWVJlLXF3N0p1eWZFZlI2R2xqNGZycTJQZ2hEXy1sRnJvN1k5M3JmekV6UEhyNm9VUml1dGlpS2RNZEVFajJzZGQ2ZHF5N04wMUduM2xuY19yVlRhODhqYXFfdlFUTExpWUp5ckZERTNCOEVUVHZxaWlYb1g5SGt5VkxGelVuWWFMQQ?oc=5",
+      "relevant": false,
+      "sentiment": 0.0,
+      "material": 0.0,
+      "scorer": "openai/gpt-oss-120b",
+      "event": "business"
+    },
+    {
+      "title": "H G Infra Engineering Ltd declared L1 by REC Power Development and Consultancy Ltd",
+      "source": "EquityBulls",
+      "published_utc": "2026-12-05T16:56:56+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNeGIxdFZYT2U5YnBzNF91YzhhOTVncnEwYzZlXzlfeFZqdkxZaDlmRDFjSDloVmtMNkwtNjA4NFFZR2VCeHg0SmlTNXJDSnhKTjFjMzlQcDdjUVN5czY5cldHX0dSZGZoSmYzS1QwTmJ2R0o4VkpNMTJjdUxDcjU3MVN2WFVXWGVp?oc=5",
+      "relevant": false,
+      "sentiment": 0.0,
+      "material": 0.0,
+      "scorer": "openai/gpt-oss-120b",
+      "event": "other"
+    },
+    {
+      "title": "ITC plans to unlock more value from \u20b93,500 cr CPP acquisition",
+      "source": "The Hindu",
+      "published_utc": "2026-12-05T15:08:37+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNaFNUQlo1c2JGZXdHV2stRTdDYlJad3c1R3hwRU90ZmpLOWstUFNuNlZSLXFQVXBfWHFhT0hIUXFpUHAyZzhwTEhrNVdVOS1qTTZmRllVRXJyLWJOQ0xnRjFEODVMVVJnVnRxSjJQVUU5eXR2SlYzNFNxX3BzN2hHVWpFUXFndV9pMTJzc0NjZno2R0dXcjQzNlJZcU5NRWg0YWJoRzh2am1YZldfcmszMC1DY3FjSWxhR1dGMWtZQUbSAccBQVVfeXFMTnN1bFlSSTdHRVUzRV9vNExKaXF3Sk52a1pCYkY2a1FzaGNkazd2TXN6azVrQWV2ZFd6RnRNX1RPcFQ0TE5ZbWc3RmpDMGl5NWUtT1JHSjZjNDQ1SW4yX1NUQ3Eydjdxd2lGMEdsOG9KNHA1ak50TGNiM0ZkZUJGX1VPVFJodVROUGlnQmp2dkJOVVpCbC0xd0lJcDRWWWFPSUtPV296VjZGaWhlZE05aExRVC1OYlJ6TUF4TG1xR3A4b3NGN3NpUQ?oc=5",
+      "relevant": true,
+      "sentiment": 1.0,
+      "material": 0.8,
+      "scorer": "openai/gpt-oss-120b",
+      "event": "deal"
+    },
+    {
+      "title": "In Images: Vidushi Subhra Guha receives ITC Sangeet Samman 2026",
+      "source": "Indiablooms",
+      "published_utc": "2026-12-05T10:22:10+00:00",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNbEc1R3p0dkMwdWc2SmZOSDlqUlJDRTVCQUlqVnJhUUNObWNfWkRKMEpvbm55UkVMTWFaQmtFa2xBaG4tcnZxUlp5djVJMUw3anRjTngxcVk5WFBvbmVxUTM4QTlOLXNyVnVZamwxbE85WFVZVjIxZjc2V0Q5Ry1LVFlXY2dXS1J1aVE3S191SzhfWklNVHBjcWRYVXNnSTBzNC1wQTI3ajczYXpkNTNOamZ3?oc=5",
+      "relevant": true,
+      "sentiment": 0.2,
+      "material": 0.1,
+      "scorer": "openai/gpt-oss-120b",
+      "event": "other"
+    },
+    {
+      "title": "ITC Ltd. is Rated Hold by MarketsMOJO",
+      "source": "MarketsMojo",
+      "published_utc": "2026-12-05T04:46:13+00:00",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPdnl2UE5jcE8tbXRFME1idWl2UHpHa2tybXRzVDIxTFd3aW12amZmQTI4X0UxTEUybU94VC1iNDd3VFBldjA1d1NzRUhRcVp0d2ttOGFiNVhKaTdjblIzcC1LNUpvRWcwOC10U1lGdGt5emswY3VNd29IRlNfVzJiOGZEYjVfN05iT1JqbTJGbTg0VEMtZDkyWEZVX3ppLW8?oc=5",
+      "relevant": true,
+      "sentiment": 0.0,
+      "material": 0.4,
+      "scorer": "openai/gpt-oss-120b",
+      "event": "other"
+    }
+  ],
+  "signal": {
+    "score": 0.871,
+    "strength": 0.474,
+    "material_count": 2,
+    "view": 0.413
+  },
+  "scorer": "openai/gpt-oss-120b",
+  "fetched_utc": "2026-12-08T04:34:13.774569+00:00"
+}

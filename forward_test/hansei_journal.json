@@ -13654,5 +13654,259 @@
         ]
       }
     }
+  },
+  {
+    "session": "2026-12-07",
+    "ran_utc": "2026-12-08T04:34:13.777189+00:00",
+    "equity": 10652.87,
+    "benchmark_equity": 11280.6,
+    "filled": [],
+    "decisions": [
+      {
+        "symbol": "HDFCBANK.NS",
+        "score": 0.139,
+        "target_exposure": 1.0,
+        "current_exposure": 0.816,
+        "action": "HOLD",
+        "reasons": [
+          "Holding at 82%: no strong reason to change",
+          "trend supportive (+0.92, trusted 16%)",
+          "news supportive (+0.06, trusted 38%)"
+        ],
+        "views": {
+          "trend": 0.922,
+          "volatility": -0.085,
+          "momentum": -0.047,
+          "news": 0.055
+        },
+        "shadow": {
+          "relstr": -0.199,
+          "rebound": 0.0
+        },
+        "value": 1738.0
+      },
+      {
+        "symbol": "ICICIBANK.NS",
+        "score": 0.184,
+        "target_exposure": 1.0,
+        "current_exposure": 0.775,
+        "action": "REBALANCE",
+        "reasons": [
+          "Rebalancing ICICIBANK: underweight at 16% of the book vs 20% target",
+          "momentum supportive (+0.75, trusted 26%)",
+          "volatility against (-0.89, trusted 20%)"
+        ],
+        "views": {
+          "trend": 0.988,
+          "volatility": -0.886,
+          "momentum": 0.754,
+          "news": 0.027
+        },
+        "shadow": {
+          "relstr": 0.679,
+          "rebound": 0.0
+        },
+        "value": 1652.2
+      },
+      {
+        "symbol": "PETRONET.NS",
+        "score": 0.432,
+        "target_exposure": 1.0,
+        "current_exposure": 0.0,
+        "action": "BUY",
+        "reasons": [
+          "Buying PETRONET: 0% -> 100% of its share",
+          "momentum supportive (+0.72, trusted 26%)",
+          "trend supportive (+0.99, trusted 16%)"
+        ],
+        "views": {
+          "trend": 0.994,
+          "volatility": -0.0,
+          "momentum": 0.718,
+          "news": 0.23
+        },
+        "shadow": {
+          "relstr": 0.657,
+          "rebound": 0.0
+        },
+        "value": 0.0
+      },
+      {
+        "symbol": "IOC.NS",
+        "score": 0.226,
+        "target_exposure": 1.0,
+        "current_exposure": 0.204,
+        "action": "HOLD",
+        "reasons": [
+          "Would move to 100% but traded 3 session(s) ago -- waiting",
+          "news supportive (+0.35, trusted 38%)",
+          "momentum supportive (+0.21, trusted 26%)"
+        ],
+        "views": {
+          "trend": 0.257,
+          "volatility": -0.0,
+          "momentum": 0.206,
+          "news": 0.347
+        },
+        "shadow": {
+          "relstr": 0.054,
+          "rebound": 0.0
+        },
+        "value": 435.0
+      },
+      {
+        "symbol": "ITC.NS",
+        "score": 0.267,
+        "target_exposure": 1.0,
+        "current_exposure": 0.858,
+        "action": "HOLD",
+        "reasons": [
+          "Holding at 86%: no strong reason to change",
+          "news supportive (+0.42, trusted 38%)",
+          "trend supportive (+0.69, trusted 16%)"
+        ],
+        "views": {
+          "trend": 0.686,
+          "volatility": -0.0,
+          "momentum": -0.007,
+          "news": 0.419
+        },
+        "shadow": {
+          "relstr": -0.161,
+          "rebound": 0.0
+        },
+        "value": 1827.0
+      }
+    ],
+    "weights": {
+      "trend": 0.1606,
+      "volatility": 0.2028,
+      "momentum": 0.2587,
+      "news": 0.378
+    },
+    "lessons_learned": 1,
+    "news": {
+      "HDFCBANK.NS": {
+        "signal": {
+          "score": 0.055,
+          "strength": 1.0,
+          "material_count": 3,
+          "view": 0.055
+        },
+        "top": [
+          {
+            "title": "HDFC Bank Limited Announces Resignation of Rakesh Singh as Senior Management, Effective February 28, 2027",
+            "source": "www.marketscreener.com",
+            "event": "management",
+            "sentiment": -1.0,
+            "material": 0.7,
+            "published_utc": "2026-12-07T21:23:27+00:00",
+            "count": 3
+          },
+          {
+            "title": "Gaudium IVF Executes Sanction Letter for \u20b920 Crore HDFC Bank Facilities",
+            "source": "TipRanks",
+            "event": "other",
+            "sentiment": 1.0,
+            "material": 0.5,
+            "published_utc": "2026-12-07T17:28:59+00:00",
+            "count": 1
+          },
+          {
+            "title": "RBI Repo Hike Impact: HDFC Bank, UCO Bank Revise MCLR; BoB, PNB, IOB, Others Change EBLR",
+            "source": "Outlook Money",
+            "event": "rates",
+            "sentiment": -0.5,
+            "material": 0.5,
+            "published_utc": "2026-12-07T12:06:47+00:00",
+            "count": 1
+          }
+        ]
+      },
+      "ICICIBANK.NS": {
+        "signal": {
+          "score": 0.027,
+          "strength": 1.0,
+          "material_count": 1,
+          "view": 0.027
+        },
+        "top": [
+          {
+            "title": "India a standout investment opportunity for 2027; Varun Beverages, ICICI Bank, Eternal among top picks: CLSA",
+            "source": "IndiaIPO",
+            "event": "business",
+            "sentiment": 0.4,
+            "material": 0.5,
+            "published_utc": "2026-12-07T07:03:03+00:00",
+            "count": 1
+          }
+        ]
+      },
+      "PETRONET.NS": {
+        "signal": {
+          "score": 1.0,
+          "strength": 0.23,
+          "material_count": 0,
+          "view": 0.23
+        },
+        "top": []
+      },
+      "IOC.NS": {
+        "signal": {
+          "score": 0.347,
+          "strength": 1.0,
+          "material_count": 2,
+          "view": 0.347
+        },
+        "top": [
+          {
+            "title": "Indian Oil Approves Green Ammonia Project and New Petrochemical Units",
+            "source": "energynews.pro",
+            "event": "business",
+            "sentiment": 1.0,
+            "material": 0.9,
+            "published_utc": "2026-12-07T19:02:14+00:00",
+            "count": 23
+          },
+          {
+            "title": "RBI Partially Withdraws Special Dollar Window for State-Run Oil Firms",
+            "source": "Construction World",
+            "event": "regulation",
+            "sentiment": -1.0,
+            "material": 0.7,
+            "published_utc": "2026-12-07T11:32:07+00:00",
+            "count": 1
+          }
+        ]
+      },
+      "ITC.NS": {
+        "signal": {
+          "score": 0.871,
+          "strength": 0.482,
+          "material_count": 2,
+          "view": 0.419
+        },
+        "top": [
+          {
+            "title": "ITC Targets 20% Higher Output from Rs 3,500-Crore Century Pulp Acquisition",
+            "source": "Dainik Jagran MP CG",
+            "event": "deal",
+            "sentiment": 1.0,
+            "material": 0.8,
+            "published_utc": "2026-12-07T11:23:21+00:00",
+            "count": 1
+          },
+          {
+            "title": "ITC plans to unlock more value from \u20b93,500 cr CPP acquisition",
+            "source": "The Hindu",
+            "event": "deal",
+            "sentiment": 1.0,
+            "material": 0.8,
+            "published_utc": "2026-12-05T15:08:37+00:00",
+            "count": 1
+          }
+        ]
+      }
+    }
   }
 ]
