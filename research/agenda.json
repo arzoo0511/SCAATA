@@ -17,7 +17,7 @@
   },
   {
     "question": "Is HANSEI's caution worth what it costs in a rally?",
-    "trigger": "Live, -5.49% of the -6.28% gap to holding comes from being on average 55% invested; stock choice moved it -0.79%.",
+    "trigger": "Live, -7.01% of the -7.25% gap to holding comes from being on average 55% invested; stock choice moved it -0.25%.",
     "experiment": "edge-by-market-condition",
     "status": "answered",
     "verdict": "not_supported",
@@ -25,7 +25,7 @@
   },
   {
     "question": "Is trend earning its place?",
-    "trigger": "Live, it was right 44% of the time over 142 judged opinions (20 sessions ahead): worse than a coin flip.",
+    "trigger": "Live, it was right 45% of the time over 147 judged opinions (20 sessions ahead): worse than a coin flip.",
     "experiment": "without-trend",
     "status": "answered",
     "verdict": "not_supported",
@@ -33,7 +33,7 @@
   },
   {
     "question": "Is the volatility brake earning its place?",
-    "trigger": "Live, it was right 11% of the time over 53 judged opinions (20 sessions ahead): worse than a coin flip.",
+    "trigger": "Live, it was right 11% of the time over 56 judged opinions (20 sessions ahead): worse than a coin flip.",
     "experiment": "without-volatility",
     "status": "proposed",
     "verdict": null,
@@ -41,7 +41,7 @@
   },
   {
     "question": "Is momentum earning its place?",
-    "trigger": "Live, it was right 48% of the time over 143 judged opinions (20 sessions ahead): worse than a coin flip.",
+    "trigger": "Live, it was right 47% of the time over 148 judged opinions (20 sessions ahead): worse than a coin flip.",
     "experiment": "without-momentum",
     "status": "answered",
     "verdict": "not_supported",
@@ -49,7 +49,7 @@
   },
   {
     "question": "Does learning which advisors to trust actually help?",
-    "trigger": "Live, trust has moved from equal to news 38% and trend 16%.",
+    "trigger": "Live, trust has moved from equal to news 38% and trend 17%.",
     "experiment": "learning-switched-off",
     "status": "answered",
     "verdict": "not_supported",

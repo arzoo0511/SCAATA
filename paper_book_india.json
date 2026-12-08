@@ -9,7 +9,7 @@
     "ITC.NS"
   ],
   "sleeve": 2000.0,
-  "cash": 3288.5674197552394,
+  "cash": 3288.9812550767197,
   "positions": {
     "ICICIBANK.NS": {
       "qty": 1,
@@ -34,18 +34,18 @@
   },
   "pending": [
     {
-      "symbol": "ICICIBANK.NS",
+      "symbol": "HDFCBANK.NS",
       "action": "TARGET",
-      "target_value": 2130.57,
-      "reason": "Rebalancing ICICIBANK: underweight at 16% of the book vs 20% target; momentum supportive (+0.75, trusted 26%); volatility against (-0.89, trusted 20%)",
-      "queued_on": "2026-12-07"
+      "target_value": 2197.76,
+      "reason": "Rebalancing HDFCBANK: underweight at 16% of the book vs 20% target; trend supportive (+0.93, trusted 17%); momentum supportive (+0.22, trusted 26%)",
+      "queued_on": "2026-12-08"
     },
     {
-      "symbol": "PETRONET.NS",
+      "symbol": "ICICIBANK.NS",
       "action": "TARGET",
-      "target_value": 2130.57,
-      "reason": "Buying PETRONET: 0% -> 100% of its share; momentum supportive (+0.72, trusted 26%); trend supportive (+0.99, trusted 16%)",
-      "queued_on": "2026-12-07"
+      "target_value": 2197.76,
+      "reason": "Rebalancing ICICIBANK: underweight at 15% of the book vs 20% target; momentum supportive (+0.87, trusted 26%); trend supportive (+0.99, trusted 17%)",
+      "queued_on": "2026-12-08"
     }
   ],
   "trades": [
@@ -526,10 +526,17 @@
       "cash": 3288.57,
       "holdings": 5,
       "repriced": true
+    },
+    {
+      "date": "2026-12-08",
+      "equity": 10988.78,
+      "benchmark_equity": 11714.11,
+      "cash": 3288.98,
+      "holdings": 5
     }
   ],
   "benchmark": {
-    "cash": 81.70106932600073,
+    "cash": 81.71135063818753,
     "positions": {
       "HDFCBANK.NS": {
         "qty": 2,
@@ -555,7 +562,7 @@
     "started": true,
     "started_on": "2026-09-24"
   },
-  "cash_accrued_through": "2026-12-07",
-  "last_session": "2026-12-07",
-  "last_run_utc": "2026-12-08T04:34:13.777189+00:00"
+  "cash_accrued_through": "2026-12-08",
+  "last_session": "2026-12-08",
+  "last_run_utc": "2026-12-08T13:29:59.260400+00:00"
 }
