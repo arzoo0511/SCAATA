@@ -484,17 +484,19 @@
     },
     {
       "date": "2026-11-30",
-      "equity": 10725.82,
-      "benchmark_equity": 11370.02,
+      "equity": 11023.72,
+      "benchmark_equity": 11720.02,
       "cash": 2337.08,
-      "holdings": 5
+      "holdings": 5,
+      "repriced": true
     },
     {
       "date": "2026-12-01",
-      "equity": 10893.67,
-      "benchmark_equity": 11505.29,
+      "equity": 10951.53,
+      "benchmark_equity": 11604.55,
       "cash": 1715.27,
-      "holdings": 5
+      "holdings": 5,
+      "repriced": true
     },
     {
       "date": "2026-12-02",
@@ -519,10 +521,11 @@
     },
     {
       "date": "2026-12-07",
-      "equity": 10652.87,
-      "benchmark_equity": 11280.6,
+      "equity": 10962.17,
+      "benchmark_equity": 11643.9,
       "cash": 3288.57,
-      "holdings": 5
+      "holdings": 5,
+      "repriced": true
     }
   ],
   "benchmark": {

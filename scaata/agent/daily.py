@@ -150,7 +150,13 @@ def run_day(today: date | None = None, prices: pd.DataFrame | None = None, news_
 
     # 1-2: yesterday's decisions fill at today's open; mark to today's close
     today_opens = {s: float(opens.loc[session, s]) for s in INDIA_TICKERS if pd.notna(opens.loc[session].get(s))}
-    today_closes = {s: float(closes.loc[session, s]) for s in INDIA_TICKERS if pd.notna(closes.loc[session].get(s))}
+    # Yahoo sometimes has no bar for one stock when the run happens. It is still held: value it at its last
+    # known close, never at its purchase price or at nothing. Opens get no such fallback, so nothing fills.
+    last_known = closes.ffill().loc[session]
+    today_closes = {s: float(last_known[s]) for s in INDIA_TICKERS if pd.notna(last_known.get(s))}
+    for symbol in today_closes:
+        if pd.isna(closes.loc[session, symbol]):
+            print(f"{symbol}: no close for {session_day}; valued at its last known close")
     accrue_cash_yield(book, session_day)
     filled = execute_pending(book, today_opens, session_day)
     start_benchmark(book, today_opens, session_day)

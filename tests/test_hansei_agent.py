@@ -344,3 +344,28 @@ def test_a_run_that_finds_several_new_sessions_processes_each_in_order(paths):
     assert len(sessions) == 4 and sessions == sorted(sessions)
     assert len(result["caught_up"]) == 2
     assert len(result["filled"]) == 0          # the first-day buys filled at the first caught-up open
+
+
+def test_a_stock_with_no_close_keeps_its_last_value_and_still_counts_as_held(paths):
+    from scaata.live.paper_book import load_book
+
+    full = _prices(302)
+    days = full.index.unique().sort_values()
+    for day in days[-3:-1]:                    # decide, then fill: now every stock is held
+        run_day(date(2026, 1, 1), prices=full.loc[full.index <= day], news_fn=_quiet_news, **paths)
+    qty = load_book(paths["book_path"])["positions"]["ITC.NS"]["qty"]
+    last_close = full.loc[(full.index == days[-2]) & (full["Ticker"] == "ITC.NS"), "Close"].iloc[0]
+
+    missing = full.loc[~((full.index == days[-1]) & (full["Ticker"] == "ITC.NS"))]
+    result = run_day(date(2026, 1, 1), prices=missing, news_fn=_quiet_news, **paths)
+
+    itc = next(d for d in result["decisions"] if d["symbol"] == "ITC.NS")
+    assert itc["value"] == pytest.approx(qty * last_close, abs=0.01)
+    assert itc["current_exposure"] > 0.5
+    assert itc["action"] != "BUY"
+    book = load_book(paths["book_path"])
+    closes = full.loc[full.index == days[-1]].set_index("Ticker")["Close"].to_dict()
+    closes["ITC.NS"] = last_close
+    for leg, key in ((book, "equity"), (book["benchmark"], "benchmark_equity")):
+        expected = leg["cash"] + sum(p["qty"] * closes[s] for s, p in leg["positions"].items())
+        assert result["marked"][key] == pytest.approx(expected, abs=0.01)
