@@ -14162,5 +14162,314 @@
         ]
       }
     }
+  },
+  {
+    "session": "2026-12-09",
+    "ran_utc": "2026-12-09T15:11:11.945827+00:00",
+    "equity": 11016.88,
+    "benchmark_equity": 11758.01,
+    "filled": [],
+    "decisions": [
+      {
+        "symbol": "HDFCBANK.NS",
+        "score": 0.251,
+        "target_exposure": 1.0,
+        "current_exposure": 0.787,
+        "action": "REBALANCE",
+        "reasons": [
+          "Rebalancing HDFCBANK: underweight at 16% of the book vs 20% target",
+          "trend supportive (+0.92, trusted 18%)",
+          "momentum supportive (+0.51, trusted 25%)"
+        ],
+        "views": {
+          "trend": 0.917,
+          "volatility": -0.0,
+          "momentum": 0.512,
+          "news": -0.096
+        },
+        "shadow": {
+          "relstr": 0.015,
+          "rebound": 0.0
+        },
+        "value": 1733.0
+      },
+      {
+        "symbol": "ICICIBANK.NS",
+        "score": 0.372,
+        "target_exposure": 1.0,
+        "current_exposure": 0.756,
+        "action": "REBALANCE",
+        "reasons": [
+          "Rebalancing ICICIBANK: underweight at 15% of the book vs 20% target",
+          "momentum supportive (+0.94, trusted 25%)",
+          "trend supportive (+0.99, trusted 18%)"
+        ],
+        "views": {
+          "trend": 0.99,
+          "volatility": -0.747,
+          "momentum": 0.945,
+          "news": 0.277
+        },
+        "shadow": {
+          "relstr": 0.843,
+          "rebound": 0.0
+        },
+        "value": 1665.3
+      },
+      {
+        "symbol": "PETRONET.NS",
+        "score": 0.4,
+        "target_exposure": 1.0,
+        "current_exposure": 0.944,
+        "action": "HOLD",
+        "reasons": [
+          "Holding at 94%: no strong reason to change",
+          "momentum supportive (+0.91, trusted 25%)",
+          "trend supportive (+0.99, trusted 18%)"
+        ],
+        "views": {
+          "trend": 0.994,
+          "volatility": -0.0,
+          "momentum": 0.907,
+          "news": 0.0
+        },
+        "shadow": {
+          "relstr": 0.744,
+          "rebound": 0.0
+        },
+        "value": 2079.9
+      },
+      {
+        "symbol": "IOC.NS",
+        "score": 0.328,
+        "target_exposure": 1.0,
+        "current_exposure": 0.203,
+        "action": "HOLD",
+        "reasons": [
+          "Would move to 100% but traded 5 session(s) ago -- waiting",
+          "momentum supportive (+0.53, trusted 25%)",
+          "news supportive (+0.26, trusted 38%)"
+        ],
+        "views": {
+          "trend": 0.549,
+          "volatility": -0.0,
+          "momentum": 0.528,
+          "news": 0.261
+        },
+        "shadow": {
+          "relstr": 0.038,
+          "rebound": 0.0
+        },
+        "value": 446.28
+      },
+      {
+        "symbol": "ITC.NS",
+        "score": 0.263,
+        "target_exposure": 1.0,
+        "current_exposure": 0.818,
+        "action": "HOLD",
+        "reasons": [
+          "Holding at 82%: no strong reason to change",
+          "news supportive (+0.36, trusted 38%)",
+          "trend supportive (+0.58, trusted 18%)"
+        ],
+        "views": {
+          "trend": 0.584,
+          "volatility": -0.0,
+          "momentum": 0.088,
+          "news": 0.36
+        },
+        "shadow": {
+          "relstr": -0.431,
+          "rebound": 0.0
+        },
+        "value": 1803.0
+      }
+    ],
+    "weights": {
+      "trend": 0.1753,
+      "volatility": 0.1914,
+      "momentum": 0.2492,
+      "news": 0.384
+    },
+    "lessons_learned": 1,
+    "news": {
+      "HDFCBANK.NS": {
+        "signal": {
+          "score": -0.096,
+          "strength": 1.0,
+          "material_count": 5,
+          "view": -0.096
+        },
+        "top": [
+          {
+            "title": "HDFC Bank Stock Price Slips as Senior Executive Rakesh Singh Resigns After 15 Years Amid Leadership Changes",
+            "source": "Kotak Neo",
+            "event": "management",
+            "sentiment": -1.0,
+            "material": 0.7,
+            "published_utc": "2026-12-09T05:12:35+00:00",
+            "count": 10
+          },
+          {
+            "title": "A member of senior management at HDFC Bank (HDB) has tendered his resignation, effective Feb. 28, 2027.",
+            "source": "Stock Titan",
+            "event": "management",
+            "sentiment": -1.0,
+            "material": 0.7,
+            "published_utc": "2026-12-08T11:06:26+00:00",
+            "count": 1
+          },
+          {
+            "title": "Sunil Singhania-backed Abakkus Small Cap Fund increases stake in HDFC Bank and 37 more, exits Urban Compan",
+            "source": "The Economic Times",
+            "event": "deal",
+            "sentiment": 0.7,
+            "material": 0.6,
+            "published_utc": "2026-12-09T09:44:26+00:00",
+            "count": 1
+          },
+          {
+            "title": "Rategain Travel promoter pledges 33% equity to HDFC Bank as lenders agent",
+            "source": "scanx.trade",
+            "event": "other",
+            "sentiment": 0.6,
+            "material": 0.5,
+            "published_utc": "2026-12-08T11:29:00+00:00",
+            "count": 1
+          }
+        ]
+      },
+      "ICICIBANK.NS": {
+        "signal": {
+          "score": 0.277,
+          "strength": 1.0,
+          "material_count": 2,
+          "view": 0.277
+        },
+        "top": [
+          {
+            "title": "ICICI Bank Ltd. is Rated Strong Buy",
+            "source": "MarketsMojo",
+            "event": "other",
+            "sentiment": 1.0,
+            "material": 0.7,
+            "published_utc": "2026-12-09T10:46:17+00:00",
+            "count": 1
+          },
+          {
+            "title": "ICICI Bank revises FD rates: Check latest interest rates for senior citizens, general depositors - CNBC TV18",
+            "source": "LinkedIn",
+            "event": "rates",
+            "sentiment": 0.086,
+            "material": 0.5,
+            "published_utc": "2026-12-09T11:34:41+00:00",
+            "count": 3
+          }
+        ]
+      },
+      "PETRONET.NS": {
+        "signal": {
+          "score": 0.0,
+          "strength": 0.565,
+          "material_count": 2,
+          "view": 0.0
+        },
+        "top": [
+          {
+            "title": "ONGC nominates Sunil Kumar to Petronet LNG board",
+            "source": "NewsIP",
+            "event": "other",
+            "sentiment": 0.0,
+            "material": 0.6,
+            "published_utc": "2026-12-09T11:23:23+00:00",
+            "count": 3
+          },
+          {
+            "title": "Petronet LNG announces change in director following ONGC nomination",
+            "source": "Business Upturn",
+            "event": "management",
+            "sentiment": 0.0,
+            "material": 0.6,
+            "published_utc": "2026-12-08T10:56:28+00:00",
+            "count": 1
+          }
+        ]
+      },
+      "IOC.NS": {
+        "signal": {
+          "score": 0.261,
+          "strength": 1.0,
+          "material_count": 11,
+          "view": 0.261
+        },
+        "top": [
+          {
+            "title": "Guruvayur Blast: Indian Oil Adani Gas Facility in Thrissur Suspended Over Safety Violations",
+            "source": "Deccan Chronicle",
+            "event": "other",
+            "sentiment": -1.0,
+            "material": 0.9,
+            "published_utc": "2026-12-09T15:06:11+00:00",
+            "count": 4
+          },
+          {
+            "title": "IndianOil Moves to Secure Overseas Buyers for \u20b910,071-Crore Green Ammonia Project; Japan, Europe in Focus",
+            "source": "Indian PSU",
+            "event": "business",
+            "sentiment": 1.0,
+            "material": 0.8,
+            "published_utc": "2026-12-09T06:35:45+00:00",
+            "count": 2
+          },
+          {
+            "title": "Indian Oil Shelves Grassroots Refinery, Pivots to Green Ammonia",
+            "source": "Energy Intelligence",
+            "event": "crude",
+            "sentiment": 0.0,
+            "material": 0.8,
+            "published_utc": "2026-12-08T18:30:35+00:00",
+            "count": 1
+          },
+          {
+            "title": "India's IOC buys Basra Heavy crude for December-January delivery, sources say",
+            "source": "Reuters",
+            "event": "crude",
+            "sentiment": 1.0,
+            "material": 0.7,
+            "published_utc": "2026-12-09T12:15:37+00:00",
+            "count": 4
+          }
+        ]
+      },
+      "ITC.NS": {
+        "signal": {
+          "score": 0.758,
+          "strength": 0.475,
+          "material_count": 2,
+          "view": 0.36
+        },
+        "top": [
+          {
+            "title": "ITC Targets 20% Higher Output from Rs 3,500-Crore Century Pulp Acquisition",
+            "source": "Dainik Jagran MP CG",
+            "event": "deal",
+            "sentiment": 1.0,
+            "material": 0.8,
+            "published_utc": "2026-12-07T11:23:21+00:00",
+            "count": 1
+          },
+          {
+            "title": "ITC focuses on wider consumption ocassions, doubles down on innovation, distribution for frozen foods biz",
+            "source": "BusinessLine",
+            "event": "other",
+            "sentiment": 1.0,
+            "material": 0.6,
+            "published_utc": "2026-12-09T09:42:16+00:00",
+            "count": 1
+          }
+        ]
+      }
+    }
   }
 ]
