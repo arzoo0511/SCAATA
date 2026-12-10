@@ -14471,5 +14471,258 @@
         ]
       }
     }
+  },
+  {
+    "session": "2026-12-10",
+    "ran_utc": "2026-12-10T17:02:56.830139+00:00",
+    "equity": 10975.02,
+    "benchmark_equity": 11678.11,
+    "filled": [],
+    "decisions": [
+      {
+        "symbol": "HDFCBANK.NS",
+        "score": 0.375,
+        "target_exposure": 1.0,
+        "current_exposure": 0.778,
+        "action": "REBALANCE",
+        "reasons": [
+          "Rebalancing HDFCBANK: underweight at 16% of the book vs 20% target",
+          "trend supportive (+0.88, trusted 18%)",
+          "momentum supportive (+0.58, trusted 25%)"
+        ],
+        "views": {
+          "trend": 0.879,
+          "volatility": -0.0,
+          "momentum": 0.578,
+          "news": 0.19
+        },
+        "shadow": {
+          "relstr": 0.141,
+          "rebound": 0.0
+        },
+        "value": 1708.0
+      },
+      {
+        "symbol": "ICICIBANK.NS",
+        "score": 0.441,
+        "target_exposure": 1.0,
+        "current_exposure": 0.756,
+        "action": "REBALANCE",
+        "reasons": [
+          "Rebalancing ICICIBANK: underweight at 15% of the book vs 20% target",
+          "momentum supportive (+0.94, trusted 25%)",
+          "trend supportive (+0.99, trusted 18%)"
+        ],
+        "views": {
+          "trend": 0.989,
+          "volatility": -0.729,
+          "momentum": 0.937,
+          "news": 0.434
+        },
+        "shadow": {
+          "relstr": 0.832,
+          "rebound": 0.0
+        },
+        "value": 1660.0
+      },
+      {
+        "symbol": "PETRONET.NS",
+        "score": 0.249,
+        "target_exposure": 1.0,
+        "current_exposure": 0.944,
+        "action": "HOLD",
+        "reasons": [
+          "Holding at 94%: no strong reason to change",
+          "momentum supportive (+0.91, trusted 25%)",
+          "trend supportive (+0.99, trusted 18%)"
+        ],
+        "views": {
+          "trend": 0.994,
+          "volatility": -0.0,
+          "momentum": 0.914,
+          "news": -0.412
+        },
+        "shadow": {
+          "relstr": 0.777,
+          "rebound": 0.0
+        },
+        "value": 2073.0
+      },
+      {
+        "symbol": "IOC.NS",
+        "score": 0.241,
+        "target_exposure": 1.0,
+        "current_exposure": 0.199,
+        "action": "HOLD",
+        "reasons": [
+          "Would move to 100% but traded 6 session(s) ago -- waiting",
+          "momentum supportive (+0.45, trusted 25%)",
+          "news supportive (+0.17, trusted 38%)"
+        ],
+        "views": {
+          "trend": 0.357,
+          "volatility": -0.0,
+          "momentum": 0.449,
+          "news": 0.17
+        },
+        "shadow": {
+          "relstr": -0.033,
+          "rebound": 0.0
+        },
+        "value": 437.61
+      },
+      {
+        "symbol": "ITC.NS",
+        "score": 0.139,
+        "target_exposure": 1.0,
+        "current_exposure": 0.823,
+        "action": "HOLD",
+        "reasons": [
+          "Holding at 82%: no strong reason to change",
+          "trend supportive (+0.60, trusted 18%)",
+          "news supportive (+0.10, trusted 38%)"
+        ],
+        "views": {
+          "trend": 0.602,
+          "volatility": -0.0,
+          "momentum": -0.029,
+          "news": 0.097
+        },
+        "shadow": {
+          "relstr": -0.497,
+          "rebound": 0.0
+        },
+        "value": 1806.6
+      }
+    ],
+    "weights": {
+      "trend": 0.181,
+      "volatility": 0.1879,
+      "momentum": 0.2485,
+      "news": 0.3826
+    },
+    "lessons_learned": 1,
+    "news": {
+      "HDFCBANK.NS": {
+        "signal": {
+          "score": 0.19,
+          "strength": 1.0,
+          "material_count": 0,
+          "view": 0.19
+        },
+        "top": []
+      },
+      "ICICIBANK.NS": {
+        "signal": {
+          "score": 0.434,
+          "strength": 1.0,
+          "material_count": 1,
+          "view": 0.434
+        },
+        "top": [
+          {
+            "title": "ICICI Bank Priced $60 Million Senior Unsecured Floating Rate Notes Under $7.5 Billion Global Medium Term Note Programme Of Bank",
+            "source": "TradingView",
+            "event": "other",
+            "sentiment": 0.7,
+            "material": 0.7,
+            "published_utc": "2026-12-10T13:51:58+00:00",
+            "count": 3
+          }
+        ]
+      },
+      "PETRONET.NS": {
+        "signal": {
+          "score": -0.59,
+          "strength": 0.698,
+          "material_count": 3,
+          "view": -0.412
+        },
+        "top": [
+          {
+            "title": "Petronet LNG pays Rs 5,42,800 penalty for non-compliance with SEBI regulations",
+            "source": "Business Upturn",
+            "event": "regulation",
+            "sentiment": -1.0,
+            "material": 0.7,
+            "published_utc": "2026-12-10T08:03:29+00:00",
+            "count": 3
+          },
+          {
+            "title": "ONGC nominates Sunil Kumar to Petronet LNG board",
+            "source": "NewsIP",
+            "event": "other",
+            "sentiment": 0.0,
+            "material": 0.5,
+            "published_utc": "2026-12-09T11:22:45+00:00",
+            "count": 3
+          },
+          {
+            "title": "Petronet LNG announces change in director following ONGC nomination",
+            "source": "Business Upturn",
+            "event": "management",
+            "sentiment": 0.0,
+            "material": 0.5,
+            "published_utc": "2026-12-08T10:56:28+00:00",
+            "count": 1
+          }
+        ]
+      },
+      "IOC.NS": {
+        "signal": {
+          "score": 0.17,
+          "strength": 1.0,
+          "material_count": 6,
+          "view": 0.17
+        },
+        "top": [
+          {
+            "title": "Six arrested over Guruvayur home blast that killed three, Indian Oil-Adani Gas district head among accused",
+            "source": "Dailyhunt",
+            "event": "legal",
+            "sentiment": -0.6,
+            "material": 0.8,
+            "published_utc": "2026-12-09T18:41:27+00:00",
+            "count": 5
+          },
+          {
+            "title": "Indian Oil approves $1.8bn projects in India, led by green ammonia plant",
+            "source": "TradingView",
+            "event": "business",
+            "sentiment": 0.6,
+            "material": 0.7,
+            "published_utc": "2026-12-10T07:19:00+00:00",
+            "count": 1
+          },
+          {
+            "title": "Indian Oil approves additional petrochemical integration projects for refineries",
+            "source": "Oil & Gas Journal",
+            "event": "other",
+            "sentiment": 0.5,
+            "material": 0.6,
+            "published_utc": "2026-12-09T20:53:57+00:00",
+            "count": 1
+          },
+          {
+            "title": "IndianOil Moves to Secure Overseas Buyers for \u20b910,071-Crore Green Ammonia Project; Japan, Europe in Focus",
+            "source": "Indian PSU",
+            "event": "business",
+            "sentiment": 0.5,
+            "material": 0.6,
+            "published_utc": "2026-12-09T06:35:45+00:00",
+            "count": 2
+          }
+        ]
+      },
+      "ITC.NS": {
+        "signal": {
+          "score": 0.314,
+          "strength": 0.31,
+          "material_count": 0,
+          "view": 0.097
+        },
+        "top": []
+      }
+    }
   }
 ]

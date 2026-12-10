@@ -9,7 +9,7 @@
     "ITC.NS"
   ],
   "sleeve": 2000.0,
-  "cash": 3289.3951424754882,
+  "cash": 3289.8090819580984,
   "positions": {
     "ICICIBANK.NS": {
       "qty": 1,
@@ -36,16 +36,16 @@
     {
       "symbol": "HDFCBANK.NS",
       "action": "TARGET",
-      "target_value": 2203.38,
-      "reason": "Rebalancing HDFCBANK: underweight at 16% of the book vs 20% target; trend supportive (+0.92, trusted 18%); momentum supportive (+0.51, trusted 25%)",
-      "queued_on": "2026-12-09"
+      "target_value": 2195.0,
+      "reason": "Rebalancing HDFCBANK: underweight at 16% of the book vs 20% target; trend supportive (+0.88, trusted 18%); momentum supportive (+0.58, trusted 25%)",
+      "queued_on": "2026-12-10"
     },
     {
       "symbol": "ICICIBANK.NS",
       "action": "TARGET",
-      "target_value": 2203.38,
+      "target_value": 2195.0,
       "reason": "Rebalancing ICICIBANK: underweight at 15% of the book vs 20% target; momentum supportive (+0.94, trusted 25%); trend supportive (+0.99, trusted 18%)",
-      "queued_on": "2026-12-09"
+      "queued_on": "2026-12-10"
     }
   ],
   "trades": [
@@ -540,10 +540,17 @@
       "benchmark_equity": 11758.01,
       "cash": 3289.4,
       "holdings": 5
+    },
+    {
+      "date": "2026-12-10",
+      "equity": 10975.02,
+      "benchmark_equity": 11678.11,
+      "cash": 3289.81,
+      "holdings": 5
     }
   ],
   "benchmark": {
-    "cash": 81.72163324418088,
+    "cash": 81.73191714414362,
     "positions": {
       "HDFCBANK.NS": {
         "qty": 2,
@@ -569,7 +576,7 @@
     "started": true,
     "started_on": "2026-09-24"
   },
-  "cash_accrued_through": "2026-12-09",
-  "last_session": "2026-12-09",
-  "last_run_utc": "2026-12-09T15:11:11.945827+00:00"
+  "cash_accrued_through": "2026-12-10",
+  "last_session": "2026-12-10",
+  "last_run_utc": "2026-12-10T17:02:56.830139+00:00"
 }
