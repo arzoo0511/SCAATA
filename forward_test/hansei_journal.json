@@ -14724,5 +14724,287 @@
         "top": []
       }
     }
+  },
+  {
+    "session": "2026-12-11",
+    "ran_utc": "2026-12-11T18:28:01.144771+00:00",
+    "equity": 11043.13,
+    "benchmark_equity": 11774.72,
+    "filled": [],
+    "decisions": [
+      {
+        "symbol": "HDFCBANK.NS",
+        "score": 0.249,
+        "target_exposure": 1.0,
+        "current_exposure": 0.786,
+        "action": "REBALANCE",
+        "reasons": [
+          "Rebalancing HDFCBANK: underweight at 16% of the book vs 20% target",
+          "trend supportive (+0.92, trusted 19%)",
+          "momentum supportive (+0.57, trusted 25%)"
+        ],
+        "views": {
+          "trend": 0.921,
+          "volatility": -0.0,
+          "momentum": 0.573,
+          "news": -0.165
+        },
+        "shadow": {
+          "relstr": 0.066,
+          "rebound": 0.0
+        },
+        "value": 1735.3
+      },
+      {
+        "symbol": "ICICIBANK.NS",
+        "score": 0.338,
+        "target_exposure": 1.0,
+        "current_exposure": 0.758,
+        "action": "REBALANCE",
+        "reasons": [
+          "Rebalancing ICICIBANK: underweight at 15% of the book vs 20% target",
+          "momentum supportive (+0.91, trusted 25%)",
+          "trend supportive (+0.99, trusted 19%)"
+        ],
+        "views": {
+          "trend": 0.991,
+          "volatility": -0.72,
+          "momentum": 0.906,
+          "news": 0.165
+        },
+        "shadow": {
+          "relstr": 0.724,
+          "rebound": 0.0
+        },
+        "value": 1674.0
+      },
+      {
+        "symbol": "PETRONET.NS",
+        "score": 0.361,
+        "target_exposure": 1.0,
+        "current_exposure": 0.937,
+        "action": "HOLD",
+        "reasons": [
+          "Holding at 94%: no strong reason to change",
+          "momentum supportive (+0.95, trusted 25%)",
+          "trend supportive (+0.99, trusted 19%)"
+        ],
+        "views": {
+          "trend": 0.993,
+          "volatility": -0.0,
+          "momentum": 0.948,
+          "news": -0.148
+        },
+        "shadow": {
+          "relstr": 0.841,
+          "rebound": 0.0
+        },
+        "value": 2070.0
+      },
+      {
+        "symbol": "IOC.NS",
+        "score": 0.215,
+        "target_exposure": 1.0,
+        "current_exposure": 0.199,
+        "action": "HOLD",
+        "reasons": [
+          "Would move to 100% but traded 7 session(s) ago -- waiting",
+          "momentum supportive (+0.55, trusted 25%)",
+          "trend supportive (+0.44, trusted 19%)"
+        ],
+        "views": {
+          "trend": 0.441,
+          "volatility": -0.0,
+          "momentum": 0.554,
+          "news": -0.007
+        },
+        "shadow": {
+          "relstr": 0.039,
+          "rebound": 0.0
+        },
+        "value": 440.61
+      },
+      {
+        "symbol": "ITC.NS",
+        "score": 0.275,
+        "target_exposure": 1.0,
+        "current_exposure": 0.83,
+        "action": "HOLD",
+        "reasons": [
+          "Holding at 83%: no strong reason to change",
+          "news supportive (+0.35, trusted 38%)",
+          "trend supportive (+0.71, trusted 19%)"
+        ],
+        "views": {
+          "trend": 0.712,
+          "volatility": -0.0,
+          "momentum": 0.032,
+          "news": 0.35
+        },
+        "shadow": {
+          "relstr": -0.504,
+          "rebound": 0.0
+        },
+        "value": 1833.0
+      }
+    ],
+    "weights": {
+      "trend": 0.1866,
+      "volatility": 0.1843,
+      "momentum": 0.2451,
+      "news": 0.384
+    },
+    "lessons_learned": 1,
+    "news": {
+      "HDFCBANK.NS": {
+        "signal": {
+          "score": -0.165,
+          "strength": 1.0,
+          "material_count": 8,
+          "view": -0.165
+        },
+        "top": [
+          {
+            "title": "Bombay High Court Dismisses HDFC Bank\u2019s Writ Petition Against CESTAT Order on Service Tax; Holds No Judicial Indiscipline or Exceptional Ground for Writ Intervention",
+            "source": "TaxCorp AI",
+            "event": "legal",
+            "sentiment": -1.0,
+            "material": 0.7,
+            "published_utc": "2026-12-11T13:31:06+00:00",
+            "count": 1
+          },
+          {
+            "title": "HDFC Bank stock targets 16-18 lakh new credit cards over four months",
+            "source": "ad-hoc-news.de",
+            "event": "other",
+            "sentiment": 1.0,
+            "material": 0.6,
+            "published_utc": "2026-12-11T14:30:26+00:00",
+            "count": 3
+          },
+          {
+            "title": "HDFC Bank postpones Apple Pay partnership as customers prefer cards",
+            "source": "NewsBytes",
+            "event": "deal",
+            "sentiment": -1.0,
+            "material": 0.6,
+            "published_utc": "2026-12-10T19:27:29+00:00",
+            "count": 1
+          },
+          {
+            "title": "Mutual funds trim stakes in Bharti Airtel, HDFC & ICICI Bank in Nov",
+            "source": "Inshorts",
+            "event": "other",
+            "sentiment": -1.0,
+            "material": 0.5,
+            "published_utc": "2026-12-11T09:20:53+00:00",
+            "count": 1
+          }
+        ]
+      },
+      "ICICIBANK.NS": {
+        "signal": {
+          "score": 0.165,
+          "strength": 1.0,
+          "material_count": 1,
+          "view": 0.165
+        },
+        "top": [
+          {
+            "title": "Moody's Ratings Affirms Icici Bank's Baa3 Ratings, Outlook Stable",
+            "source": "TradingView",
+            "event": "other",
+            "sentiment": 0.4,
+            "material": 0.5,
+            "published_utc": "2026-12-11T12:21:31+00:00",
+            "count": 1
+          }
+        ]
+      },
+      "PETRONET.NS": {
+        "signal": {
+          "score": -0.371,
+          "strength": 0.4,
+          "material_count": 1,
+          "view": -0.148
+        },
+        "top": [
+          {
+            "title": "Petronet LNG pays Rs 5,42,800 penalty for non-compliance with SEBI regulations",
+            "source": "Business Upturn",
+            "event": "regulation",
+            "sentiment": -0.5,
+            "material": 0.7,
+            "published_utc": "2026-12-10T08:03:29+00:00",
+            "count": 3
+          }
+        ]
+      },
+      "IOC.NS": {
+        "signal": {
+          "score": -0.007,
+          "strength": 1.0,
+          "material_count": 3,
+          "view": -0.007
+        },
+        "top": [
+          {
+            "title": "Indian Oil stock wins INR 946.87 crore expressway contract",
+            "source": "ad-hoc-news.de",
+            "event": "deal",
+            "sentiment": 0.5,
+            "material": 0.7,
+            "published_utc": "2026-12-11T01:16:20+00:00",
+            "count": 1
+          },
+          {
+            "title": "Indian Oil approves additional petrochemical integration projects for refineries",
+            "source": "Oil & Gas Journal",
+            "event": "other",
+            "sentiment": -0.5,
+            "material": 0.7,
+            "published_utc": "2026-12-09T20:53:57+00:00",
+            "count": 1
+          },
+          {
+            "title": "Indian refiner Indian Oil Corporation buys 2 million barrels of oil from Iraq \u2014 OilPrice",
+            "source": "UA.NEWS",
+            "event": "other",
+            "sentiment": -0.5,
+            "material": 0.7,
+            "published_utc": "2026-12-09T12:03:26+00:00",
+            "count": 1
+          }
+        ]
+      },
+      "ITC.NS": {
+        "signal": {
+          "score": 1.0,
+          "strength": 0.35,
+          "material_count": 2,
+          "view": 0.35
+        },
+        "top": [
+          {
+            "title": "ITC steps up frozen foods push with wider reach and new launches",
+            "source": "food.economictimes.indiatimes.com",
+            "event": "business",
+            "sentiment": 1.0,
+            "material": 0.6,
+            "published_utc": "2026-12-09T14:36:18+00:00",
+            "count": 1
+          },
+          {
+            "title": "ITC focuses on wider consumption ocassions, doubles down on innovation, distribution for frozen foods biz",
+            "source": "BusinessLine",
+            "event": "other",
+            "sentiment": 1.0,
+            "material": 0.6,
+            "published_utc": "2026-12-09T09:42:16+00:00",
+            "count": 1
+          }
+        ]
+      }
+    }
   }
 ]
