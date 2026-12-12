@@ -1,0 +1,172 @@
+{
+ "generated_utc": "2026-12-12T14:04:40+00:00",
+ "prices_sha256": "e1fbd971cbc435bec4111b58cc03ed92670d0ef7c30c9cf3cd30d8f56ef0e980",
+ "prices_through": "2026-12-04",
+ "payoff_means": "mean over days of the average over the five stocks of (sign of the combined view x the stock's next-20-session return against cash)",
+ "advisors": [
+  "trend",
+  "volatility",
+  "momentum"
+ ],
+ "mixes_searched": 630,
+ "random_mixes": 2000,
+ "slid_trials": 200,
+ "min_shift_sessions": 260,
+ "tune_pick": {
+  "weights": {
+   "trend": 0.425,
+   "volatility": 0.05,
+   "momentum": 0.525
+  },
+  "holdout_minus_equal": {
+   "mean": -5.0289421778870746e-05,
+   "low": -0.0011296136333839967,
+   "high": 0.0009073815817828267,
+   "p": 0.5315
+  },
+  "holdout_payoff": 0.002137106144800782,
+  "equal_holdout_payoff": 0.0021873952355235815
+ },
+ "spans": {
+  "all": {
+   "days": 4887,
+   "equal": {
+    "payoff": 0.0032910876907408237,
+    "brier": 0.26116387261711926
+   },
+   "live": {
+    "payoff": 0.002679967088624835,
+    "brier": 0.2652123794909299
+   },
+   "random_mixes": {
+    "payoff_median": 0.0034011141397058964,
+    "payoff_5th": 0.0010982684325426817,
+    "payoff_95th": 0.004089177120476961,
+    "equal_beats": 0.3905,
+    "live_beats": 0.2645
+   },
+   "single_advisors": {
+    "payoff": {
+     "trend": 0.003448035102337599,
+     "volatility": -0.003031244268640876,
+     "momentum": 0.004652134142816067
+    },
+    "average": 0.0016896416588375966,
+    "best": "momentum",
+    "best_payoff": 0.004652134142816067
+   },
+   "best_mix_in_hindsight": {
+    "weights": {
+     "trend": 0.05,
+     "volatility": 0.05,
+     "momentum": 0.9
+    },
+    "payoff": 0.004526772536337376,
+    "headroom_over_equal": 0.001235684845596552,
+    "luck_headroom_median": 0.0010241758427582681,
+    "luck_headroom_95th": 0.0022572094807401287,
+    "p_against_luck": 0.3681592039800995
+   },
+   "live_minus_equal": {
+    "mean": -0.0006111192633397877,
+    "low": -0.0015748003643238917,
+    "high": 0.0003573130248696539,
+    "p": 0.8915
+   }
+  },
+  "tune": {
+   "days": 3194,
+   "equal": {
+    "payoff": 0.003876103786751628,
+    "brier": 0.25976357359306523
+   },
+   "live": {
+    "payoff": 0.003404064103960991,
+    "brier": 0.26467898869607415
+   },
+   "random_mixes": {
+    "payoff_median": 0.004041500389575958,
+    "payoff_5th": 0.001999062951654196,
+    "payoff_95th": 0.004905418958514929,
+    "equal_beats": 0.4185,
+    "live_beats": 0.306
+   },
+   "single_advisors": {
+    "payoff": {
+     "trend": 0.004598494619131088,
+     "volatility": -0.0033273377921432257,
+     "momentum": 0.00455559091642499
+    },
+    "average": 0.001942249247804284,
+    "best": "trend",
+    "best_payoff": 0.004598494619131088
+   },
+   "best_mix_in_hindsight": {
+    "weights": {
+     "trend": 0.425,
+     "volatility": 0.05,
+     "momentum": 0.525
+    },
+    "payoff": 0.005265062674880028,
+    "headroom_over_equal": 0.0013889588881283998,
+    "luck_headroom_median": 0.0011490682372823358,
+    "luck_headroom_95th": 0.0029217849369160827,
+    "p_against_luck": 0.3781094527363184
+   },
+   "live_minus_equal": {
+    "mean": -0.00047204119618982077,
+    "low": -0.0017921515740454198,
+    "high": 0.0007960140035720528,
+    "p": 0.749
+   }
+  },
+  "holdout": {
+   "days": 1693,
+   "equal": {
+    "payoff": 0.002187395002692938,
+    "brier": 0.26380566534176686
+   },
+   "live": {
+    "payoff": 0.0013138923095539212,
+    "brier": 0.2662186702167239
+   },
+   "random_mixes": {
+    "payoff_median": 0.001879356917925179,
+    "payoff_5th": -0.0008242485928349197,
+    "payoff_95th": 0.003566311439499259,
+    "equal_beats": 0.6475,
+    "live_beats": 0.2345
+   },
+   "single_advisors": {
+    "payoff": {
+     "trend": 0.0012775795767083764,
+     "volatility": -0.002472642110660672,
+     "momentum": 0.004834282211959362
+    },
+    "average": 0.0012130732260023553,
+    "best": "momentum",
+    "best_payoff": 0.004834282211959362
+   },
+   "best_mix_in_hindsight": {
+    "weights": {
+     "trend": 0.05,
+     "volatility": 0.05,
+     "momentum": 0.9
+    },
+    "payoff": 0.004503163043409586,
+    "headroom_over_equal": 0.002315768040716648,
+    "luck_headroom_median": 0.001738338207360357,
+    "luck_headroom_95th": 0.004183041630312798,
+    "p_against_luck": 0.3582089552238806
+   },
+   "live_minus_equal": {
+    "mean": -0.0008735027513466775,
+    "low": -0.0023354360018856823,
+    "high": 0.00044171771223773233,
+    "p": 0.8965
+   }
+  }
+ },
+ "sentence": "The best fixed mix in hindsight beats equal trust by 0.12 points per 20 sessions, no more than luck (luck alone finds 0.10); a mix chosen on the tuning years did not beat equal trust on the later years.",
+ "runtime_seconds": 31.3
+}

@@ -1,0 +1,207 @@
+{
+ "generated_utc": "2026-12-12T14:04:55+00:00",
+ "prices_sha256": "e1fbd971cbc435bec4111b58cc03ed92670d0ef7c30c9cf3cd30d8f56ef0e980",
+ "prices_through": "2026-12-04",
+ "labels": {
+  "hansei": "HANSEI (the live rule)",
+  "holding": "Holding the five stocks",
+  "constant_mix": "Holding + liquid fund at HANSEI's average exposure",
+  "volatility_matched_mix": "Holding + liquid fund with HANSEI's day-to-day swings",
+  "same_exposure_path": "Holding + liquid fund at HANSEI's exposure on each day"
+ },
+ "spans": {
+  "tune": {
+   "start": "2007-01-02",
+   "end": "2019-12-31",
+   "sessions": 3194,
+   "average_exposure": 0.8229282963767872,
+   "matched_exposure": 0.8021376854658799,
+   "lines": {
+    "hansei": {
+     "cagr": 0.17005676526742275,
+     "sharpe": 0.9814559317600096,
+     "max_drawdown": -0.37974164711983804,
+     "final": 76960.86682879618
+    },
+    "holding": {
+     "cagr": 0.1721316399157875,
+     "sharpe": 0.8356288685914286,
+     "max_drawdown": -0.5825309870526447,
+     "final": 78753.18991629101
+    },
+    "constant_mix": {
+     "cagr": 0.15426175503919204,
+     "sharpe": 0.8862140109016166,
+     "max_drawdown": -0.5028187661961749,
+     "final": 64501.85055947599
+    },
+    "volatility_matched_mix": {
+     "cagr": 0.1520640047157127,
+     "sharpe": 0.8936179165341135,
+     "max_drawdown": -0.4926971151736132,
+     "final": 62924.126236413205
+    },
+    "same_exposure_path": {
+     "cagr": 0.16896827106762946,
+     "sharpe": 0.9831271435494139,
+     "max_drawdown": -0.4126470565369083,
+     "final": 76035.7314889816
+    }
+   },
+   "split": {
+    "max_drawdown": {
+     "edge_over_holding": 0.20278933993280668,
+     "from_exposure_alone": 0.07971222085646978,
+     "left_for_hansei": 0.1230771190763369
+    },
+    "sharpe": {
+     "edge_over_holding": 0.14582706316858096,
+     "from_exposure_alone": 0.05058514231018796,
+     "left_for_hansei": 0.095241920858393
+    },
+    "cagr": {
+     "edge_over_holding": -0.002074874648364755,
+     "from_exposure_alone": -0.017869884876595465,
+     "left_for_hansei": 0.01579501022823071
+    }
+   },
+   "prob_hansei_sharpe_better": {
+    "holding": 0.866,
+    "constant_mix": 0.746,
+    "volatility_matched_mix": 0.7275,
+    "same_exposure_path": 0.5185
+   },
+   "cost_free_mix": "The mixes pay no trading costs, which flatters them; a leftover edge is understated.",
+   "verdict": "HANSEI's worst fall is 20.3 points shallower than holding's; a constant mix at the same average exposure (82%) gets 8.0 of those points, leaving 12.3 points (61%) for the advisors."
+  },
+  "holdout": {
+   "start": "2020-01-01",
+   "end": "2026-12-04",
+   "sessions": 1713,
+   "average_exposure": 0.786714838862334,
+   "matched_exposure": 0.7140940352727738,
+   "lines": {
+    "hansei": {
+     "cagr": 0.1129344901583873,
+     "sharpe": 0.8755954820530277,
+     "max_drawdown": -0.2708736543929333,
+     "final": 20977.641830177196
+    },
+    "holding": {
+     "cagr": 0.11973678694733536,
+     "sharpe": 0.7050344341493487,
+     "max_drawdown": -0.38810273206447243,
+     "final": 21881.647785251782
+    },
+    "constant_mix": {
+     "cagr": 0.10668639759100862,
+     "sharpe": 0.7695205366555283,
+     "max_drawdown": -0.31722485075621376,
+     "final": 20175.63541863276
+    },
+    "volatility_matched_mix": {
+     "cagr": 0.10186700894264655,
+     "sharpe": 0.8002673663380783,
+     "max_drawdown": -0.29159968121902324,
+     "final": 19575.077068872513
+    },
+    "same_exposure_path": {
+     "cagr": 0.1039694581490509,
+     "sharpe": 0.8144845598567406,
+     "max_drawdown": -0.24707898104652024,
+     "final": 19835.16110186085
+    }
+   },
+   "split": {
+    "max_drawdown": {
+     "edge_over_holding": 0.11722907767153912,
+     "from_exposure_alone": 0.07087788130825867,
+     "left_for_hansei": 0.046351196363280445
+    },
+    "sharpe": {
+     "edge_over_holding": 0.170561047903679,
+     "from_exposure_alone": 0.06448610250617959,
+     "left_for_hansei": 0.1060749453974994
+    },
+    "cagr": {
+     "edge_over_holding": -0.006802296788948059,
+     "from_exposure_alone": -0.013050389356326741,
+     "left_for_hansei": 0.0062480925673786825
+    }
+   },
+   "prob_hansei_sharpe_better": {
+    "holding": 0.8185,
+    "constant_mix": 0.7085,
+    "volatility_matched_mix": 0.632,
+    "same_exposure_path": 0.7755
+   },
+   "cost_free_mix": "The mixes pay no trading costs, which flatters them; a leftover edge is understated.",
+   "verdict": "HANSEI's worst fall is 11.7 points shallower than holding's; a constant mix at the same average exposure (79%) gets 7.1 of those points, leaving 4.6 points (40%) for the advisors."
+  },
+  "all": {
+   "start": "2007-01-02",
+   "end": "2026-12-04",
+   "sessions": 4907,
+   "average_exposure": 0.8106103782884005,
+   "matched_exposure": 0.7784461496527625,
+   "lines": {
+    "hansei": {
+     "cagr": 0.15238314991435908,
+     "sharpe": 0.9551048136196132,
+     "max_drawdown": -0.37974164711983804,
+     "final": 168673.68693371664
+    },
+    "holding": {
+     "cagr": 0.1451629816196618,
+     "sharpe": 0.7558014180247348,
+     "max_drawdown": -0.5825309870526447,
+     "final": 148823.69601801073
+    },
+    "constant_mix": {
+     "cagr": 0.13044433844455283,
+     "sharpe": 0.8106153280197942,
+     "max_drawdown": -0.49684195640569623,
+     "final": 115015.34896206467
+    },
+    "volatility_matched_mix": {
+     "cagr": 0.1277825633298959,
+     "sharpe": 0.8225731177690534,
+     "max_drawdown": -0.4809599116044641,
+     "final": 109738.98527216073
+    },
+    "same_exposure_path": {
+     "cagr": 0.13712613542816787,
+     "sharpe": 0.8796248171597296,
+     "max_drawdown": -0.4126470565369083,
+     "final": 129342.64893730114
+    }
+   },
+   "split": {
+    "max_drawdown": {
+     "edge_over_holding": 0.20278933993280668,
+     "from_exposure_alone": 0.0856890306469485,
+     "left_for_hansei": 0.11710030928585818
+    },
+    "sharpe": {
+     "edge_over_holding": 0.19930339559487842,
+     "from_exposure_alone": 0.05481390999505942,
+     "left_for_hansei": 0.144489485599819
+    },
+    "cagr": {
+     "edge_over_holding": 0.007220168294697293,
+     "from_exposure_alone": -0.014718643175108959,
+     "left_for_hansei": 0.021938811469806252
+    }
+   },
+   "prob_hansei_sharpe_better": {
+    "holding": 0.9675,
+    "constant_mix": 0.905,
+    "volatility_matched_mix": 0.8865,
+    "same_exposure_path": 0.948
+   },
+   "cost_free_mix": "The mixes pay no trading costs, which flatters them; a leftover edge is understated.",
+   "verdict": "HANSEI's worst fall is 20.3 points shallower than holding's; a constant mix at the same average exposure (81%) gets 8.6 of those points, leaving 11.7 points (58%) for the advisors."
+  }
+ },
+ "runtime_seconds": 152.6
+}

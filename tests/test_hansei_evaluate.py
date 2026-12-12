@@ -1,8 +1,10 @@
 from datetime import date
 
+import numpy as np
 import pytest
 
-from scaata.agent.evaluate import advisor_scorecard, evaluate, health, performance, significance
+from scaata.agent.evaluate import (advisor_scorecard, error_bars, evaluate, health, performance,
+                                   sharpe_with_error, significance)
 
 
 def _book(rows):
@@ -70,3 +72,47 @@ def test_volatility_ratio_compares_daily_swings():
             ("2026-01-07", 100.0, 100.0, 50.0), ("2026-01-08", 101.0, 102.0, 50.0)]
     p = performance(_book(rows))
     assert 0 < p["volatility_ratio"] < 1
+
+
+def test_sharpe_error_follows_the_textbook_formula():
+    """A Sharpe of 1 over exactly one year of daily returns has a standard error of sqrt((248 + 0.5) / 248)."""
+    z = np.random.default_rng(0).normal(size=248)
+    z = (z - z.mean()) / z.std(ddof=1)
+    daily_sd = 0.01
+    sharpe, se = sharpe_with_error(daily_sd / np.sqrt(248) + daily_sd * z)     # mean chosen so the annual Sharpe is 1
+    assert sharpe == pytest.approx(1.0, abs=1e-9)
+    assert se == pytest.approx(np.sqrt((248 + 0.5) / 248))
+    assert sharpe_with_error(np.array([0.01, 0.01, 0.01]))[1] == float("inf")      # no swings, no estimate
+
+
+def test_the_error_is_larger_with_less_data():
+    rng = np.random.default_rng(1)
+    short, long = rng.normal(0.0005, 0.01, 50), rng.normal(0.0005, 0.01, 1000)
+    assert sharpe_with_error(short)[1] > 3 * sharpe_with_error(long)[1]
+
+
+def test_the_gap_to_holding_gets_a_range_and_a_t_value():
+    rng = np.random.default_rng(2)
+    equity = list(100 * np.cumprod(1 + rng.normal(0.0004, 0.01, 200)))
+    held = list(100 * np.cumprod(1 + rng.normal(0.0003, 0.01, 200)))
+    gaps = np.diff(np.log(equity)) - np.diff(np.log(held))
+    out = error_bars(equity, held, gaps)
+    assert out["gap_per_year_low"] < out["gap_per_year"] < out["gap_per_year_high"]
+    assert out["gap_t"] == pytest.approx(out["gap_per_year"] / out["gap_per_year_se"])
+    assert out["days_observed"] == 199
+
+
+def test_a_book_that_just_sits_half_in_cash_has_the_same_fall_as_the_constant_mix():
+    """Less invested means a shallower fall by arithmetic; the report must show the yardstick that says so."""
+    rows = [("2026-01-05", 100.0, 100.0, 50.0), ("2026-01-06", 95.0, 90.0, 50.0), ("2026-01-07", 95.0, 90.0, 50.0)]
+    p = performance(_book(rows))
+    assert p["hansei_max_drawdown"] == pytest.approx(-0.05, abs=1e-3)
+    assert p["constant_mix_max_drawdown"] == pytest.approx(p["hansei_max_drawdown"], abs=2e-3)
+    assert p["hold_max_drawdown"] == pytest.approx(-0.10)
+
+
+def test_a_fully_invested_book_has_a_constant_mix_equal_to_holding():
+    rows = [("2026-01-05", 100.0, 100.0, 0.0), ("2026-01-06", 90.0, 90.0, 0.0), ("2026-01-07", 99.0, 99.0, 0.0)]
+    p = performance(_book(rows))
+    assert p["constant_mix_max_drawdown"] == pytest.approx(p["hold_max_drawdown"])
+    assert p["constant_mix_return"] == pytest.approx(p["hold_return"])

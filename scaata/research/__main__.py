@@ -12,6 +12,9 @@
     python -m scaata.research generate         the system's own batch of experiments, judged as a family (~15 min)
     python -m scaata.research race             the promotion race: frozen baseline, live rule and challengers
     python -m scaata.research phase-a          skill ledger, calibration, learners and the poison test
+    python -m scaata.research headroom         how much a learner could win at all, and where the live one sits
+    python -m scaata.research mix-control      is the smaller fall more than being less invested?
+    python -m scaata.research live-replay      do the live journal's views survive having the future deleted?
 
 An experiment is registered (criteria and all) before it runs, then run on
 the frozen snapshot, then reviewed. Nothing here touches the live paper
@@ -132,6 +135,39 @@ def main(argv: list[str]) -> None:
                   f"[{h['low']:+.5f}, {h['high']:+.5f}]  corrected p {h['p_corrected']}")
         for kind, test in study["poison"].items():
             print(f"  poison ({kind}): " + ", ".join(f"{k} {v:.0%}" for k, v in test["rates"].items()))
+    elif command == "headroom":
+        from scaata.research import headroom
+
+        out = headroom.run()
+        print(out["sentence"])
+        for name, row in out["spans"].items():
+            h, r = row["best_mix_in_hindsight"], row["random_mixes"]
+            print(f"  {name:<8} equal {row['equal']['payoff']:+.4f}  live {row['live']['payoff']:+.4f} "
+                  f"(beats {r['live_beats']:.0%} of random mixes)  one advisor at random {row['single_advisors']['average']:+.4f}  "
+                  f"best advisor {row['single_advisors']['best']} {row['single_advisors']['best_payoff']:+.4f}  "
+                  f"best mix {h['payoff']:+.4f} (headroom {h['headroom_over_equal']:+.4f}, luck {h['luck_headroom_median']:+.4f}, "
+                  f"p {h['p_against_luck']:.3f})")
+        t = out["tune_pick"]
+        print(f"  mix chosen on the tuning years {t['weights']}: later years {t['holdout_payoff']:+.4f} vs equal "
+              f"{t['equal_holdout_payoff']:+.4f} (difference {t['holdout_minus_equal']['mean']:+.4f}, "
+              f"95% [{t['holdout_minus_equal']['low']:+.4f}, {t['holdout_minus_equal']['high']:+.4f}])")
+    elif command == "mix-control":
+        from scaata.research import mix_control
+
+        out = mix_control.run()
+        for span, r in out["spans"].items():
+            print(f"{span} {r['start']} to {r['end']}: {r['verdict']}")
+            for line, s in r["lines"].items():
+                print(f"   {mix_control.LABELS[line]:<56} return {s['cagr']:+.1%}/yr  Sharpe {s['sharpe']:.2f}  worst fall {s['max_drawdown']:.1%}")
+            print("   chance HANSEI's Sharpe beats: " + ", ".join(f"{k.replace('_', ' ')} {v:.0%}"
+                                                                for k, v in r["prob_hansei_sharpe_better"].items()))
+    elif command == "live-replay":
+        from scaata.research import live_replay
+
+        out = live_replay.run()
+        print(out["verdict"])
+        for m in out["mismatches"][:8]:
+            print(f"   {m['session']} {m['symbol']:<13} {m['advisor']:<11} live {m['live']:+.3f}  replayed {m['replayed']:+.3f}")
     elif command == "contribution":
         from scaata.research import contribution
 

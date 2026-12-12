@@ -127,6 +127,7 @@ def simulate(opens: pd.DataFrame, closes: pd.DataFrame, views_by_day: dict, star
     last_trade: dict[str, int | None] = {s: None for s in INDIA_TICKERS}
     pending: dict[str, float] = {}
     curve, bh_curve, bh_value = [], [], None
+    invested = []           # share of the book in stocks at each day's close (read by the Lab's controls; changes nothing)
 
     for i, t in enumerate(days):
         if i > 0:
@@ -169,6 +170,7 @@ def simulate(opens: pd.DataFrame, closes: pd.DataFrame, views_by_day: dict, star
                 bh_value = {s: bh_value[s] * closes.at[t, s] / closes.at[prev, s] for s in INDIA_TICKERS}
         equity = cash + sum(value.values())
         curve.append(equity)
+        invested.append(sum(value.values()) / equity if equity > 0 else 0.0)
         bh_curve.append(sum(bh_value.values()) if bh_value else START_CASH)
 
         if learning_rate > 0:
@@ -184,7 +186,8 @@ def simulate(opens: pd.DataFrame, closes: pd.DataFrame, views_by_day: dict, star
                 pending[s] = decision.target_exposure
 
     return {"days": days, "curve": np.array(curve), "bh_curve": np.array(bh_curve), "trades": trades,
-            "costs": costs, "weights": memory["weights"], "weight_history": memory["weight_history"]}
+            "costs": costs, "weights": memory["weights"], "weight_history": memory["weight_history"],
+            "invested": np.array(invested)}
 
 
 def _stats(curve: np.ndarray, days: list[pd.Timestamp]) -> dict:

@@ -1,0 +1,309 @@
+{
+ "generated_utc": "2026-12-12T14:02:38+00:00",
+ "prices_sha256": "e1fbd971cbc435bec4111b58cc03ed92670d0ef7c30c9cf3cd30d8f56ef0e980",
+ "prices_through": "2026-12-04",
+ "sessions_checked": 48,
+ "sessions_not_in_prices": [
+  "2026-12-07",
+  "2026-12-08",
+  "2026-12-09",
+  "2026-12-10",
+  "2026-12-11"
+ ],
+ "views_compared": 720,
+ "exact": 645,
+ "within_tolerance": 674,
+ "tolerance": 0.02,
+ "largest_gap": 0.4129999999999999,
+ "mean_gap": 0.00836388888888889,
+ "mismatches": [
+  {
+   "session": "2026-09-24",
+   "symbol": "HDFCBANK.NS",
+   "advisor": "volatility",
+   "live": -0.003,
+   "replayed": -0.28,
+   "gap": 0.277
+  },
+  {
+   "session": "2026-09-24",
+   "symbol": "HDFCBANK.NS",
+   "advisor": "momentum",
+   "live": -0.149,
+   "replayed": -0.336,
+   "gap": 0.187
+  },
+  {
+   "session": "2026-09-24",
+   "symbol": "ICICIBANK.NS",
+   "advisor": "momentum",
+   "live": 0.809,
+   "replayed": 0.767,
+   "gap": 0.042
+  },
+  {
+   "session": "2026-09-24",
+   "symbol": "PETRONET.NS",
+   "advisor": "momentum",
+   "live": 0.848,
+   "replayed": 0.757,
+   "gap": 0.091
+  },
+  {
+   "session": "2026-09-24",
+   "symbol": "IOC.NS",
+   "advisor": "momentum",
+   "live": 0.142,
+   "replayed": -0.198,
+   "gap": 0.34
+  },
+  {
+   "session": "2026-09-24",
+   "symbol": "ITC.NS",
+   "advisor": "trend",
+   "live": -0.859,
+   "replayed": -0.88,
+   "gap": 0.021
+  },
+  {
+   "session": "2026-09-24",
+   "symbol": "ITC.NS",
+   "advisor": "momentum",
+   "live": -0.368,
+   "replayed": -0.438,
+   "gap": 0.07
+  },
+  {
+   "session": "2026-09-25",
+   "symbol": "HDFCBANK.NS",
+   "advisor": "trend",
+   "live": -0.81,
+   "replayed": -0.833,
+   "gap": 0.023
+  },
+  {
+   "session": "2026-09-25",
+   "symbol": "HDFCBANK.NS",
+   "advisor": "volatility",
+   "live": -0.0,
+   "replayed": -0.089,
+   "gap": 0.089
+  },
+  {
+   "session": "2026-09-25",
+   "symbol": "HDFCBANK.NS",
+   "advisor": "momentum",
+   "live": -0.08,
+   "replayed": -0.044,
+   "gap": 0.036
+  },
+  {
+   "session": "2026-09-25",
+   "symbol": "ICICIBANK.NS",
+   "advisor": "momentum",
+   "live": 0.881,
+   "replayed": 0.832,
+   "gap": 0.049
+  },
+  {
+   "session": "2026-09-25",
+   "symbol": "PETRONET.NS",
+   "advisor": "momentum",
+   "live": 0.843,
+   "replayed": 0.909,
+   "gap": 0.066
+  },
+  {
+   "session": "2026-09-25",
+   "symbol": "IOC.NS",
+   "advisor": "momentum",
+   "live": 0.166,
+   "replayed": 0.125,
+   "gap": 0.041
+  },
+  {
+   "session": "2026-09-25",
+   "symbol": "ITC.NS",
+   "advisor": "trend",
+   "live": -0.841,
+   "replayed": -0.865,
+   "gap": 0.024
+  },
+  {
+   "session": "2026-09-25",
+   "symbol": "ITC.NS",
+   "advisor": "volatility",
+   "live": -0.524,
+   "replayed": -0.549,
+   "gap": 0.025
+  },
+  {
+   "session": "2026-09-25",
+   "symbol": "ITC.NS",
+   "advisor": "momentum",
+   "live": -0.258,
+   "replayed": -0.286,
+   "gap": 0.028
+  },
+  {
+   "session": "2026-09-28",
+   "symbol": "HDFCBANK.NS",
+   "advisor": "volatility",
+   "live": -0.05,
+   "replayed": -0.203,
+   "gap": 0.153
+  },
+  {
+   "session": "2026-09-28",
+   "symbol": "HDFCBANK.NS",
+   "advisor": "momentum",
+   "live": -0.09,
+   "replayed": -0.352,
+   "gap": 0.262
+  },
+  {
+   "session": "2026-09-28",
+   "symbol": "ICICIBANK.NS",
+   "advisor": "momentum",
+   "live": 0.84,
+   "replayed": 0.796,
+   "gap": 0.044
+  },
+  {
+   "session": "2026-09-28",
+   "symbol": "PETRONET.NS",
+   "advisor": "momentum",
+   "live": 0.748,
+   "replayed": 0.895,
+   "gap": 0.147
+  },
+  {
+   "session": "2026-09-28",
+   "symbol": "IOC.NS",
+   "advisor": "momentum",
+   "live": 0.127,
+   "replayed": 0.005,
+   "gap": 0.122
+  },
+  {
+   "session": "2026-09-28",
+   "symbol": "ITC.NS",
+   "advisor": "volatility",
+   "live": -0.15,
+   "replayed": -0.563,
+   "gap": 0.413
+  },
+  {
+   "session": "2026-09-28",
+   "symbol": "ITC.NS",
+   "advisor": "momentum",
+   "live": -0.398,
+   "replayed": -0.329,
+   "gap": 0.069
+  },
+  {
+   "session": "2026-09-29",
+   "symbol": "HDFCBANK.NS",
+   "advisor": "volatility",
+   "live": -0.034,
+   "replayed": -0.099,
+   "gap": 0.065
+  },
+  {
+   "session": "2026-09-29",
+   "symbol": "HDFCBANK.NS",
+   "advisor": "momentum",
+   "live": -0.262,
+   "replayed": -0.403,
+   "gap": 0.141
+  }
+ ],
+ "mismatch_count": 46,
+ "opinion_flips": [
+  {
+   "session": "2026-09-24",
+   "symbol": "HDFCBANK.NS",
+   "advisor": "volatility",
+   "live": -0.003,
+   "replayed": -0.28,
+   "gap": 0.277
+  },
+  {
+   "session": "2026-09-24",
+   "symbol": "IOC.NS",
+   "advisor": "momentum",
+   "live": 0.142,
+   "replayed": -0.198,
+   "gap": 0.34
+  },
+  {
+   "session": "2026-09-25",
+   "symbol": "HDFCBANK.NS",
+   "advisor": "volatility",
+   "live": -0.0,
+   "replayed": -0.089,
+   "gap": 0.089
+  },
+  {
+   "session": "2026-09-25",
+   "symbol": "HDFCBANK.NS",
+   "advisor": "momentum",
+   "live": -0.08,
+   "replayed": -0.044,
+   "gap": 0.036
+  },
+  {
+   "session": "2026-09-28",
+   "symbol": "IOC.NS",
+   "advisor": "momentum",
+   "live": 0.127,
+   "replayed": 0.005,
+   "gap": 0.122
+  },
+  {
+   "session": "2026-09-29",
+   "symbol": "HDFCBANK.NS",
+   "advisor": "volatility",
+   "live": -0.034,
+   "replayed": -0.099,
+   "gap": 0.065
+  },
+  {
+   "session": "2026-09-29",
+   "symbol": "IOC.NS",
+   "advisor": "momentum",
+   "live": 0.301,
+   "replayed": -0.104,
+   "gap": 0.405
+  },
+  {
+   "session": "2026-09-29",
+   "symbol": "ITC.NS",
+   "advisor": "volatility",
+   "live": -0.0,
+   "replayed": -0.139,
+   "gap": 0.139
+  },
+  {
+   "session": "2026-12-01",
+   "symbol": "IOC.NS",
+   "advisor": "trend",
+   "live": 0.012,
+   "replayed": 0.084,
+   "gap": 0.072
+  }
+ ],
+ "opinion_flip_count": 9,
+ "scores": {
+  "checked": 240,
+  "reproduced": 240,
+  "targets_follow": 240,
+  "failures": []
+ },
+ "prices": {
+  "compared": 240,
+  "largest_relative_gap": 0.02258084570085117,
+  "beyond_tolerance": 29
+ },
+ "verdict": "645 of 720 recorded views are reproduced exactly from prices cut off at their own session (largest gap 0.413); 46 differ by more than 0.02, of which 9 change what the advisor said (silent versus speaking, or the sign); 29 recorded closes differ from the price file by more than 0.5% (largest 2.3%): prices were revised since."
+}

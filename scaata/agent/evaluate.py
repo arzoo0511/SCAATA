@@ -45,6 +45,36 @@ def _max_drawdown(values: list[float]) -> float:
     return float((curve / np.maximum.accumulate(curve) - 1).min()) if len(curve) else 0.0
 
 
+def sharpe_with_error(returns: np.ndarray) -> tuple[float, float]:
+    """Annualised Sharpe ratio of daily returns and its standard error, sqrt((N + Sharpe^2 / 2) / T) with N sessions
+    a year and T days observed (Lo 2002). With a few months of data the error is several times the Sharpe itself,
+    so a Sharpe printed without it says almost nothing."""
+    returns = np.asarray(returns, dtype=float)
+    sd = returns.std(ddof=1) if len(returns) > 1 else 0.0
+    if sd <= 0:
+        return 0.0, float("inf")
+    sharpe = float(returns.mean() / sd * np.sqrt(TRADING_DAYS))
+    return sharpe, float(np.sqrt((TRADING_DAYS + sharpe ** 2 / 2) / len(returns)))
+
+
+def error_bars(equity: list[float], held: list[float], gaps: np.ndarray) -> dict:
+    """Standard errors for the two things the report card is read for: the Sharpe ratios and the gap to holding.
+    The gap's error is smaller than either Sharpe's because the same five stocks drive both books, so it is the
+    better guide to how long the wait is. Days are treated as independent (they are close to it for daily returns)."""
+    own = np.diff(equity) / np.asarray(equity[:-1], dtype=float)
+    hold = np.diff(held) / np.asarray(held[:-1], dtype=float)
+    own_sharpe, own_se = sharpe_with_error(own)
+    hold_sharpe, hold_se = sharpe_with_error(hold)
+    out = {"hansei_sharpe": own_sharpe, "hansei_sharpe_se": own_se, "hold_sharpe": hold_sharpe,
+           "hold_sharpe_se": hold_se, "days_observed": int(len(own))}
+    if len(gaps) > 2 and gaps.std(ddof=1) > 0:
+        per_year = float(gaps.mean() * TRADING_DAYS)
+        se = float(gaps.std(ddof=1) / np.sqrt(len(gaps)) * TRADING_DAYS)
+        out.update({"gap_per_year": per_year, "gap_per_year_se": se, "gap_t": per_year / se,
+                    "gap_per_year_low": per_year - 1.96 * se, "gap_per_year_high": per_year + 1.96 * se})
+    return out
+
+
 def performance(book: dict) -> dict:
     """HANSEI against holding, and the gap split into exposure and selection.
 
@@ -57,12 +87,15 @@ def performance(book: dict) -> dict:
     equity = [h["equity"] for h in history]
     held = [h["benchmark_equity"] for h in history]
     same_exposure, prev = [start], None
+    market_returns, cash_returns = [], []
     for h in history:
         if prev is not None:
             invested = 1 - prev["cash"] / prev["equity"] if prev["equity"] > 0 else 0.0
             days = (date.fromisoformat(h["date"]) - date.fromisoformat(prev["date"])).days
             cash_return = liquid_yield(date.fromisoformat(h["date"]).year) * days / 365
             market_return = h["benchmark_equity"] / prev["benchmark_equity"] - 1
+            market_returns.append(market_return)
+            cash_returns.append(cash_return)
             same_exposure.append(same_exposure[-1] * (1 + invested * market_return + (1 - invested) * cash_return))
         prev = h
     ret = equity[-1] / start - 1 if equity else 0.0
@@ -70,6 +103,12 @@ def performance(book: dict) -> dict:
     same_ret = same_exposure[-1] / start - 1 if history else 0.0
     gaps = np.diff(np.log(equity)) - np.diff(np.log(held)) if len(history) > 1 else np.array([])
     invested = [1 - h["cash"] / h["equity"] for h in history if h["equity"] > 0]
+    # the dull yardstick for the smaller fall: holding and cash at HANSEI's AVERAGE share in stocks, all along
+    average_invested = float(np.mean(invested)) if invested else 0.0
+    constant_mix = [start]
+    for market_return, cash_return in zip(market_returns, cash_returns):
+        constant_mix.append(constant_mix[-1] * (1 + average_invested * market_return
+                                                + (1 - average_invested) * cash_return))
     swings = {}
     if len(history) > 2:   # annualized volatility of daily returns: the edge the backtest says is real
         own, hold = np.diff(np.log(equity)), np.diff(np.log(held))
@@ -77,6 +116,7 @@ def performance(book: dict) -> dict:
                   "hold_volatility": float(hold.std(ddof=1) * np.sqrt(TRADING_DAYS))}
         swings["volatility_ratio"] = (swings["hansei_volatility"] / swings["hold_volatility"]
                                       if swings["hold_volatility"] > 0 else None)
+        swings.update(error_bars(equity, held, gaps))
     return {
         "sessions": len(history),
         "first": history[0]["date"] if history else None,
@@ -87,7 +127,10 @@ def performance(book: dict) -> dict:
         "sessions_ahead": int(sum(e > b for e, b in zip(equity, held))),
         "gap_from_exposure": same_ret - held_ret,
         "gap_from_selection": ret - same_ret,
-        "average_invested": float(np.mean(invested)) if invested else 0.0,
+        "average_invested": average_invested,
+        "same_exposure_max_drawdown": _max_drawdown(same_exposure),
+        "constant_mix_max_drawdown": _max_drawdown(constant_mix),
+        "constant_mix_return": constant_mix[-1] / start - 1 if history else 0.0,
         "daily_gap_volatility": float(gaps.std(ddof=1)) if len(gaps) > 1 else None,
         **swings,
     }
@@ -204,7 +247,16 @@ def main() -> None:
           f"   (ahead on {p['sessions_ahead']}/{p['sessions']} sessions)")
     print(f"  gap from exposure {p['gap_from_exposure']:+.2%}, from selection {p['gap_from_selection']:+.2%}"
           f"   (average invested {p['average_invested']:.0%})")
-    print(f"  max drawdown  HANSEI {p['hansei_max_drawdown']:.2%}   holding {p['hold_max_drawdown']:.2%}")
+    print(f"  max drawdown  HANSEI {p['hansei_max_drawdown']:.2%}   holding {p['hold_max_drawdown']:.2%}"
+          f"   same-exposure mix {p['same_exposure_max_drawdown']:.2%}"
+          f"   constant {p['average_invested']:.0%} mix {p['constant_mix_max_drawdown']:.2%}")
+    if p.get("hansei_sharpe_se") is not None:
+        print(f"  Sharpe  HANSEI {p['hansei_sharpe']:+.2f} +/- {p['hansei_sharpe_se']:.2f}   holding "
+              f"{p['hold_sharpe']:+.2f} +/- {p['hold_sharpe_se']:.2f}   over {p['days_observed']} days "
+              f"(one standard error each: a gap smaller than these says nothing yet)")
+    if p.get("gap_per_year_se") is not None:
+        print(f"  gap to holding  {p['gap_per_year']:+.1%}/yr, 95% range {p['gap_per_year_low']:+.1%} to "
+              f"{p['gap_per_year_high']:+.1%}   (t = {p['gap_t']:+.1f}; 2 would be the first sign of anything)")
     if p.get("volatility_ratio"):
         print(f"  swings  HANSEI {p['hansei_volatility']:.1%}/yr   holding {p['hold_volatility']:.1%}/yr"
               f"   ({p['volatility_ratio'] - 1:+.0%}; the backtest says about -25%)")
