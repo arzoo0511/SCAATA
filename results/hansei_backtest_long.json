@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-05T12:41:46.143790+00:00",
+  "generated_utc": "2026-12-12T18:46:51.060374+00:00",
   "defaults": {
     "act_threshold": 0.3333333333333333,
     "min_hold_days": 10,
@@ -13,21 +13,21 @@
       "start": "2007-01-02",
       "end": "2019-12-31",
       "hansei": {
-        "cagr": 0.17076760973137572,
-        "sharpe": 0.9785738382188554,
-        "max_drawdown": -0.38628045132114125,
-        "final": 77570.6255517005
+        "cagr": 0.17076747177231977,
+        "sharpe": 0.9785730516267145,
+        "max_drawdown": -0.3862804707106456,
+        "final": 77570.5067797165
       },
       "buy_and_hold": {
-        "cagr": 0.17213158534480844,
-        "sharpe": 0.8356287290803648,
-        "max_drawdown": -0.5825303924549594,
-        "final": 78753.1422741909
+        "cagr": 0.17213157285707137,
+        "sharpe": 0.8356286222383934,
+        "max_drawdown": -0.5825304166868003,
+        "final": 78753.13137202588
       },
       "trades": 218,
-      "costs": 856.78,
-      "sharpe_diff": 0.14294510913849057,
-      "cagr_diff": -0.0013639756134327108,
+      "costs": 856.75,
+      "sharpe_diff": 0.14294442938832108,
+      "cagr_diff": -0.001364101084751601,
       "weights": {
         "trend": 0.3354,
         "volatility": 0.1232,
@@ -38,50 +38,50 @@
     },
     "Holdout 2020-": {
       "start": "2020-01-01",
-      "end": "2026-12-04",
+      "end": "2026-12-11",
       "hansei": {
-        "cagr": 0.11260194549480507,
-        "sharpe": 0.873586926124104,
-        "max_drawdown": -0.2708736351994899,
-        "final": 20934.279631111334
+        "cagr": 0.11336887974280785,
+        "sharpe": 0.8791685242437315,
+        "max_drawdown": -0.2708736675462049,
+        "final": 21077.73601988639
       },
       "buy_and_hold": {
-        "cagr": 0.11973676729812932,
-        "sharpe": 0.7050341422743824,
-        "max_drawdown": -0.38810285421098933,
-        "final": 21881.64512656201
+        "cagr": 0.12083888204396964,
+        "sharpe": 0.7107930852974013,
+        "max_drawdown": -0.3881028755920633,
+        "final": 22079.42450177209
       },
-      "trades": 127,
-      "costs": 249.96,
-      "sharpe_diff": 0.1685527838497216,
-      "cagr_diff": -0.007134821803324254,
+      "trades": 129,
+      "costs": 254.55,
+      "sharpe_diff": 0.16837543894633022,
+      "cagr_diff": -0.007470002301161793,
       "weights": {
-        "trend": 0.0937,
-        "volatility": 0.1391,
-        "momentum": 0.5204,
-        "news": 0.2468
+        "trend": 0.1157,
+        "volatility": 0.1334,
+        "momentum": 0.504,
+        "news": 0.2469
       },
-      "prob_sharpe_better": 0.8175
+      "prob_sharpe_better": 0.8135
     },
     "2007-2009": {
       "start": "2007-01-02",
       "end": "2009-12-31",
       "hansei": {
-        "cagr": 0.16657115184110594,
-        "sharpe": 0.7301931987003234,
-        "max_drawdown": -0.38628045132114125,
-        "final": 15864.014931143805
+        "cagr": 0.16657116209074174,
+        "sharpe": 0.7301931736074005,
+        "max_drawdown": -0.3862804707106456,
+        "final": 15864.015348625477
       },
       "buy_and_hold": {
-        "cagr": 0.12270519434944993,
-        "sharpe": 0.5139989982009049,
-        "max_drawdown": -0.5825303924549594,
-        "final": 14143.482609374485
+        "cagr": 0.12270521800033429,
+        "sharpe": 0.5139990510310187,
+        "max_drawdown": -0.5825304166868003,
+        "final": 14143.483501785902
       },
       "trades": 69,
       "costs": 100.63,
-      "sharpe_diff": 0.2161942004994185,
-      "cagr_diff": 0.043865957491656005,
+      "sharpe_diff": 0.21619412257638182,
+      "cagr_diff": 0.04386594409040745,
       "weights": {
         "trend": 0.4406,
         "volatility": 0.1908,
@@ -94,21 +94,21 @@
       "start": "2010-01-04",
       "end": "2012-12-31",
       "hansei": {
-        "cagr": 0.19161152044429786,
-        "sharpe": 1.229857420304777,
-        "max_drawdown": -0.17865571732952715,
-        "final": 16889.71843288337
+        "cagr": 0.19161501362039401,
+        "sharpe": 1.2298887681562243,
+        "max_drawdown": -0.178650593805517,
+        "final": 16889.8664602033
       },
       "buy_and_hold": {
-        "cagr": 0.21706555638189173,
-        "sharpe": 1.207743061587659,
-        "max_drawdown": -0.1937462651709578,
-        "final": 17991.443197676228
+        "cagr": 0.21706553431972164,
+        "sharpe": 1.2077428292704977,
+        "max_drawdown": -0.1937463212826522,
+        "final": 17991.442222613252
       },
       "trades": 45,
-      "costs": 80.78,
-      "sharpe_diff": 0.022114358717117977,
-      "cagr_diff": -0.025454035937593877,
+      "costs": 80.79,
+      "sharpe_diff": 0.02214593888572658,
+      "cagr_diff": -0.025450520699327628,
       "weights": {
         "trend": 0.5106,
         "volatility": 0.1131,
@@ -121,21 +121,21 @@
       "start": "2013-01-01",
       "end": "2015-12-31",
       "hansei": {
-        "cagr": 0.15277072292251526,
-        "sharpe": 1.0201302193436248,
-        "max_drawdown": -0.1455592600173825,
-        "final": 15308.512359321076
+        "cagr": 0.15277070817658922,
+        "sharpe": 1.020130177749631,
+        "max_drawdown": -0.14555915125202798,
+        "final": 15308.511772792475
       },
       "buy_and_hold": {
-        "cagr": 0.139729727457373,
-        "sharpe": 0.8055343032913982,
-        "max_drawdown": -0.22645807274065857,
-        "final": 14795.630500075473
+        "cagr": 0.1397297349451032,
+        "sharpe": 0.8055343960090339,
+        "max_drawdown": -0.2264579763107174,
+        "final": 14795.630791220174
       },
       "trades": 55,
       "costs": 81.68,
-      "sharpe_diff": 0.2145959160522266,
-      "cagr_diff": 0.013040995465142258,
+      "sharpe_diff": 0.21459578174059712,
+      "cagr_diff": 0.013040973231486008,
       "weights": {
         "trend": 0.2292,
         "volatility": 0.1877,
@@ -148,25 +148,25 @@
       "start": "2016-01-01",
       "end": "2019-12-31",
       "hansei": {
-        "cagr": 0.16619928874738754,
-        "sharpe": 1.2099506611475843,
-        "max_drawdown": -0.1438532862959929,
-        "final": 18488.780860086667
+        "cagr": 0.16620196768263407,
+        "sharpe": 1.209954076140624,
+        "max_drawdown": -0.14384966367207963,
+        "final": 18488.95063043717
       },
       "buy_and_hold": {
-        "cagr": 0.17907290157093692,
-        "sharpe": 1.104663061615447,
-        "max_drawdown": -0.15763839989633088,
-        "final": 19318.204761465935
+        "cagr": 0.17907290398351594,
+        "sharpe": 1.1046627890014682,
+        "max_drawdown": -0.15763838679328693,
+        "final": 19318.20491947074
       },
       "trades": 69,
-      "costs": 131.51,
-      "sharpe_diff": 0.1052875995321374,
-      "cagr_diff": -0.012873612823549374,
+      "costs": 131.5,
+      "sharpe_diff": 0.10529128713915581,
+      "cagr_diff": -0.012870936300881874,
       "weights": {
-        "trend": 0.3356,
+        "trend": 0.3357,
         "volatility": 0.1236,
-        "momentum": 0.2973,
+        "momentum": 0.2972,
         "news": 0.2435
       },
       "prob_sharpe_better": 0.726
@@ -175,21 +175,21 @@
       "start": "2020-01-01",
       "end": "2022-12-30",
       "hansei": {
-        "cagr": 0.0889263981920474,
-        "sharpe": 0.6500410344027483,
-        "max_drawdown": -0.2708736351994899,
-        "final": 12906.791965297627
+        "cagr": 0.08892611914639148,
+        "sharpe": 0.6500390660149984,
+        "max_drawdown": -0.2708736675462049,
+        "final": 12906.78205875674
       },
       "buy_and_hold": {
-        "cagr": 0.10368207591333145,
-        "sharpe": 0.5542557682694659,
-        "max_drawdown": -0.38810285421098933,
-        "final": 13437.754201391688
+        "cagr": 0.10368203522729647,
+        "sharpe": 0.5542556388516261,
+        "max_drawdown": -0.3881028755920633,
+        "final": 13437.752717660744
       },
       "trades": 52,
       "costs": 77.47,
-      "sharpe_diff": 0.09578526613328242,
-      "cagr_diff": -0.014755677721284055,
+      "sharpe_diff": 0.09578342716337229,
+      "cagr_diff": -0.014755916080904985,
       "weights": {
         "trend": 0.204,
         "volatility": 0.2334,
@@ -200,30 +200,30 @@
     },
     "2023-": {
       "start": "2023-01-02",
-      "end": "2026-12-04",
+      "end": "2026-12-11",
       "hansei": {
-        "cagr": 0.1464059344275095,
-        "sharpe": 1.1954642231696502,
-        "max_drawdown": -0.1245074537993639,
-        "final": 17086.077395444576
+        "cagr": 0.14777508314522692,
+        "sharpe": 1.206204793609961,
+        "max_drawdown": -0.12450747427595721,
+        "final": 17211.623312156124
       },
       "buy_and_hold": {
-        "cagr": 0.13516893320892542,
-        "sharpe": 0.8830445600746399,
-        "max_drawdown": -0.2148442668338082,
-        "final": 16438.807611886692
+        "cagr": 0.136978745802961,
+        "sharpe": 0.8939599181382842,
+        "max_drawdown": -0.21484426071233714,
+        "final": 16582.548251731718
       },
-      "trades": 78,
-      "costs": 147.18,
-      "sharpe_diff": 0.31241966309501024,
-      "cagr_diff": 0.011237001218584064,
+      "trades": 79,
+      "costs": 148.32,
+      "sharpe_diff": 0.3122448754716767,
+      "cagr_diff": 0.010796337342265927,
       "weights": {
-        "trend": 0.0937,
-        "volatility": 0.1392,
-        "momentum": 0.5202,
+        "trend": 0.1157,
+        "volatility": 0.1334,
+        "momentum": 0.504,
         "news": 0.2469
       },
-      "prob_sharpe_better": 0.975
+      "prob_sharpe_better": 0.977
     }
   },
   "grids": {
@@ -231,166 +231,166 @@
       {
         "act_threshold": 0.25,
         "min_hold_days": 5,
-        "sharpe_diff": 0.08423135332848519,
-        "cagr_diff": -0.013264953961723558,
+        "sharpe_diff": 0.08423130956870961,
+        "cagr_diff": -0.01326496042452252,
         "trades": 384,
-        "max_drawdown": -0.4070305801400491,
-        "hold_max_drawdown": -0.5825303924549594
+        "max_drawdown": -0.40703058165124784,
+        "hold_max_drawdown": -0.5825304166868003
       },
       {
         "act_threshold": 0.25,
         "min_hold_days": 10,
-        "sharpe_diff": 0.12486768919679714,
-        "cagr_diff": -0.008258772003947978,
+        "sharpe_diff": 0.12486766935262861,
+        "cagr_diff": -0.008258771181281377,
         "trades": 320,
-        "max_drawdown": -0.41627041655607033,
-        "hold_max_drawdown": -0.5825303924549594
+        "max_drawdown": -0.41627041061343173,
+        "hold_max_drawdown": -0.5825304166868003
       },
       {
         "act_threshold": 0.25,
         "min_hold_days": 20,
-        "sharpe_diff": 0.12891027359146123,
-        "cagr_diff": -0.0049185164974101525,
+        "sharpe_diff": 0.12890862823061966,
+        "cagr_diff": -0.004918692289562765,
         "trades": 257,
-        "max_drawdown": -0.3732422474465095,
-        "hold_max_drawdown": -0.5825303924549594
+        "max_drawdown": -0.37324223517796634,
+        "hold_max_drawdown": -0.5825304166868003
       },
       {
         "act_threshold": 0.333,
         "min_hold_days": 5,
-        "sharpe_diff": 0.11704895769717161,
-        "cagr_diff": -0.005868648347630012,
+        "sharpe_diff": 0.11704723092672897,
+        "cagr_diff": -0.005869001728892265,
         "trades": 264,
-        "max_drawdown": -0.3875889567190058,
-        "hold_max_drawdown": -0.5825303924549594
+        "max_drawdown": -0.3875889843895231,
+        "hold_max_drawdown": -0.5825304166868003
       },
       {
         "act_threshold": 0.333,
         "min_hold_days": 10,
-        "sharpe_diff": 0.14294510913849057,
-        "cagr_diff": -0.0013639756134327108,
+        "sharpe_diff": 0.14294442938832108,
+        "cagr_diff": -0.001364101084751601,
         "trades": 218,
-        "max_drawdown": -0.38628045132114125,
-        "hold_max_drawdown": -0.5825303924549594
+        "max_drawdown": -0.3862804707106456,
+        "hold_max_drawdown": -0.5825304166868003
       },
       {
         "act_threshold": 0.333,
         "min_hold_days": 20,
-        "sharpe_diff": 0.14043168732411804,
-        "cagr_diff": -0.0019900325423518606,
+        "sharpe_diff": 0.14043188268097428,
+        "cagr_diff": -0.0019899790243036453,
         "trades": 202,
-        "max_drawdown": -0.368434867210496,
-        "hold_max_drawdown": -0.5825303924549594
+        "max_drawdown": -0.368434827222625,
+        "hold_max_drawdown": -0.5825304166868003
       },
       {
         "act_threshold": 0.5,
         "min_hold_days": 5,
-        "sharpe_diff": 0.12315860256107358,
-        "cagr_diff": -0.0030674454079813174,
+        "sharpe_diff": 0.12315857533975516,
+        "cagr_diff": -0.0030674442552003356,
         "trades": 128,
-        "max_drawdown": -0.3915772282267245,
-        "hold_max_drawdown": -0.5825303924549594
+        "max_drawdown": -0.3915771745564649,
+        "hold_max_drawdown": -0.5825304166868003
       },
       {
         "act_threshold": 0.5,
         "min_hold_days": 10,
-        "sharpe_diff": 0.12526255450523693,
-        "cagr_diff": -0.002965970792415895,
+        "sharpe_diff": 0.12526254926814517,
+        "cagr_diff": -0.0029659628581919506,
         "trades": 128,
-        "max_drawdown": -0.39264251327439564,
-        "hold_max_drawdown": -0.5825303924549594
+        "max_drawdown": -0.3926424854252391,
+        "hold_max_drawdown": -0.5825304166868003
       },
       {
         "act_threshold": 0.5,
         "min_hold_days": 20,
-        "sharpe_diff": 0.11383345665509048,
-        "cagr_diff": -0.006590722504275837,
+        "sharpe_diff": 0.11383334500176168,
+        "cagr_diff": -0.006590738464979706,
         "trades": 134,
-        "max_drawdown": -0.3811616027433847,
-        "hold_max_drawdown": -0.5825303924549594
+        "max_drawdown": -0.3811615173062776,
+        "hold_max_drawdown": -0.5825304166868003
       }
     ],
     "Holdout 2020-": [
       {
         "act_threshold": 0.25,
         "min_hold_days": 5,
-        "sharpe_diff": 0.1793844058619417,
-        "cagr_diff": -0.004964490508994723,
-        "trades": 198,
-        "max_drawdown": -0.2844567210953462,
-        "hold_max_drawdown": -0.38810285421098933
+        "sharpe_diff": 0.17954320478883545,
+        "cagr_diff": -0.0052360045816537415,
+        "trades": 201,
+        "max_drawdown": -0.28445674114870806,
+        "hold_max_drawdown": -0.3881028755920633
       },
       {
         "act_threshold": 0.25,
         "min_hold_days": 10,
-        "sharpe_diff": 0.15113222407426463,
-        "cagr_diff": -0.009082619934696279,
-        "trades": 174,
-        "max_drawdown": -0.28591568220439717,
-        "hold_max_drawdown": -0.38810285421098933
+        "sharpe_diff": 0.1513149909151248,
+        "cagr_diff": -0.009365170924255484,
+        "trades": 175,
+        "max_drawdown": -0.2859157572667963,
+        "hold_max_drawdown": -0.3881028755920633
       },
       {
         "act_threshold": 0.25,
         "min_hold_days": 20,
-        "sharpe_diff": 0.22768943510285233,
-        "cagr_diff": 0.004459153621395595,
+        "sharpe_diff": 0.22679623851224107,
+        "cagr_diff": 0.004009195611912819,
         "trades": 132,
-        "max_drawdown": -0.24499066177539844,
-        "hold_max_drawdown": -0.38810285421098933
+        "max_drawdown": -0.24499072455954327,
+        "hold_max_drawdown": -0.3881028755920633
       },
       {
         "act_threshold": 0.333,
         "min_hold_days": 5,
-        "sharpe_diff": 0.23671499768675763,
-        "cagr_diff": 0.004588297932530017,
-        "trades": 140,
-        "max_drawdown": -0.2623879323544843,
-        "hold_max_drawdown": -0.38810285421098933
+        "sharpe_diff": 0.23639748487756618,
+        "cagr_diff": 0.004242749079572894,
+        "trades": 143,
+        "max_drawdown": -0.262387988305485,
+        "hold_max_drawdown": -0.3881028755920633
       },
       {
         "act_threshold": 0.333,
         "min_hold_days": 10,
-        "sharpe_diff": 0.1685527838497216,
-        "cagr_diff": -0.007134821803324254,
-        "trades": 127,
-        "max_drawdown": -0.2708736351994899,
-        "hold_max_drawdown": -0.38810285421098933
+        "sharpe_diff": 0.16837543894633022,
+        "cagr_diff": -0.007470002301161793,
+        "trades": 129,
+        "max_drawdown": -0.2708736675462049,
+        "hold_max_drawdown": -0.3881028755920633
       },
       {
         "act_threshold": 0.333,
         "min_hold_days": 20,
-        "sharpe_diff": 0.2262775770999108,
-        "cagr_diff": 0.0017302990527723328,
+        "sharpe_diff": 0.22631476932698613,
+        "cagr_diff": 0.001408012526503466,
         "trades": 109,
-        "max_drawdown": -0.25410987273166474,
-        "hold_max_drawdown": -0.38810285421098933
+        "max_drawdown": -0.25410989719916854,
+        "hold_max_drawdown": -0.3881028755920633
       },
       {
         "act_threshold": 0.5,
         "min_hold_days": 5,
-        "sharpe_diff": 0.30883700240885936,
-        "cagr_diff": 0.017128313583862242,
-        "trades": 81,
-        "max_drawdown": -0.22809302005221127,
-        "hold_max_drawdown": -0.38810285421098933
+        "sharpe_diff": 0.30984977841361794,
+        "cagr_diff": 0.017002786070748233,
+        "trades": 83,
+        "max_drawdown": -0.22809304767748023,
+        "hold_max_drawdown": -0.3881028755920633
       },
       {
         "act_threshold": 0.5,
         "min_hold_days": 10,
-        "sharpe_diff": 0.29781605118705934,
-        "cagr_diff": 0.013776868887149574,
-        "trades": 76,
-        "max_drawdown": -0.22832174723117477,
-        "hold_max_drawdown": -0.38810285421098933
+        "sharpe_diff": 0.2976179393557149,
+        "cagr_diff": 0.013448252247609593,
+        "trades": 77,
+        "max_drawdown": -0.22832176841130059,
+        "hold_max_drawdown": -0.3881028755920633
       },
       {
         "act_threshold": 0.5,
         "min_hold_days": 20,
-        "sharpe_diff": 0.26717078941159833,
-        "cagr_diff": 0.0076095616434332936,
+        "sharpe_diff": 0.26704435314918706,
+        "cagr_diff": 0.00727184327569419,
         "trades": 70,
-        "max_drawdown": -0.2304947115958637,
-        "hold_max_drawdown": -0.38810285421098933
+        "max_drawdown": -0.23049475947716172,
+        "hold_max_drawdown": -0.3881028755920633
       }
     ]
   }
