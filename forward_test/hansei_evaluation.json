@@ -13,10 +13,23 @@
     "gap_from_exposure": -0.07201468535585542,
     "gap_from_selection": -0.0011443146441445506,
     "average_invested": 0.5593396921144679,
+    "same_exposure_max_drawdown": -0.01698657467093878,
+    "constant_mix_max_drawdown": -0.013831463724385706,
+    "constant_mix_return": 0.10173270846285165,
     "daily_gap_volatility": 0.005153159412808077,
     "hansei_volatility": 0.11809571254559297,
     "hold_volatility": 0.18810361997665526,
-    "volatility_ratio": 0.6278226466893584
+    "volatility_ratio": 0.6278226466893584,
+    "hansei_sharpe": 4.061956618146354,
+    "hansei_sharpe_se": 2.219882818216432,
+    "hold_sharpe": 4.231420830302476,
+    "hold_sharpe_se": 2.222924533830805,
+    "days_observed": 52,
+    "gap_per_year": -0.3070162321794509,
+    "gap_per_year_se": 0.17722442932280066,
+    "gap_t": -1.732358418941468,
+    "gap_per_year_low": -0.6543761136521402,
+    "gap_per_year_high": 0.040343649293238415
   },
   "advisors": {
     "5_sessions": {
