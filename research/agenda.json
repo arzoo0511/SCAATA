@@ -17,7 +17,7 @@
   },
   {
     "question": "Is HANSEI's caution worth what it costs in a rally?",
-    "trigger": "Live, -7.20% of the -7.32% gap to holding comes from being on average 56% invested; stock choice moved it -0.11%.",
+    "trigger": "Live, -7.18% of the -7.23% gap to holding comes from being on average 56% invested; stock choice moved it -0.05%.",
     "experiment": "edge-by-market-condition",
     "status": "answered",
     "verdict": "not_supported",
@@ -25,7 +25,7 @@
   },
   {
     "question": "Is trend earning its place?",
-    "trigger": "Live, it was right 48% of the time over 161 judged opinions (20 sessions ahead): worse than a coin flip.",
+    "trigger": "Live, it was right 49% of the time over 165 judged opinions (20 sessions ahead): worse than a coin flip.",
     "experiment": "without-trend",
     "status": "answered",
     "verdict": "not_supported",
@@ -33,7 +33,7 @@
   },
   {
     "question": "Is the volatility brake earning its place?",
-    "trigger": "Live, it was right 10% of the time over 62 judged opinions (20 sessions ahead): worse than a coin flip.",
+    "trigger": "Live, it was right 9% of the time over 65 judged opinions (20 sessions ahead): worse than a coin flip.",
     "experiment": "without-volatility",
     "status": "answered",
     "verdict": "inconclusive",
@@ -41,7 +41,7 @@
   },
   {
     "question": "Is momentum earning its place?",
-    "trigger": "Live, it was right 47% of the time over 163 judged opinions (20 sessions ahead): worse than a coin flip.",
+    "trigger": "Live, it was right 47% of the time over 168 judged opinions (20 sessions ahead): worse than a coin flip.",
     "experiment": "without-momentum",
     "status": "answered",
     "verdict": "not_supported",

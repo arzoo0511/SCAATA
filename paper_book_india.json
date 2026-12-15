@@ -9,7 +9,7 @@
     "ITC.NS"
   ],
   "sleeve": 2000.0,
-  "cash": 3290.2230735311045,
+  "cash": 3291.4653608580525,
   "positions": {
     "ICICIBANK.NS": {
       "qty": 1,
@@ -36,16 +36,23 @@
     {
       "symbol": "HDFCBANK.NS",
       "action": "TARGET",
-      "target_value": 2208.63,
-      "reason": "Rebalancing HDFCBANK: underweight at 16% of the book vs 20% target; trend supportive (+0.92, trusted 19%); momentum supportive (+0.57, trusted 25%)",
-      "queued_on": "2026-12-11"
+      "target_value": 2209.82,
+      "reason": "Rebalancing HDFCBANK: underweight at 16% of the book vs 20% target; trend supportive (+0.94, trusted 19%); momentum supportive (+0.62, trusted 24%)",
+      "queued_on": "2026-12-14"
     },
     {
       "symbol": "ICICIBANK.NS",
       "action": "TARGET",
-      "target_value": 2208.63,
-      "reason": "Rebalancing ICICIBANK: underweight at 15% of the book vs 20% target; momentum supportive (+0.91, trusted 25%); trend supportive (+0.99, trusted 19%)",
-      "queued_on": "2026-12-11"
+      "target_value": 2209.82,
+      "reason": "Rebalancing ICICIBANK: underweight at 15% of the book vs 20% target; momentum supportive (+0.90, trusted 24%); trend supportive (+0.99, trusted 19%)",
+      "queued_on": "2026-12-14"
+    },
+    {
+      "symbol": "IOC.NS",
+      "action": "TARGET",
+      "target_value": 2209.82,
+      "reason": "Adding to IOC: 20% -> 100% of its share; news supportive (+0.52, trusted 38%); momentum supportive (+0.58, trusted 24%); material news overrode the waiting period",
+      "queued_on": "2026-12-14"
     }
   ],
   "trades": [
@@ -554,10 +561,17 @@
       "benchmark_equity": 11774.72,
       "cash": 3290.22,
       "holdings": 5
+    },
+    {
+      "date": "2026-12-14",
+      "equity": 11049.11,
+      "benchmark_equity": 11772.14,
+      "cash": 3291.47,
+      "holdings": 5
     }
   ],
   "benchmark": {
-    "cash": 81.74220233823858,
+    "cash": 81.7730656869454,
     "positions": {
       "HDFCBANK.NS": {
         "qty": 2,
@@ -583,7 +597,7 @@
     "started": true,
     "started_on": "2026-09-24"
   },
-  "cash_accrued_through": "2026-12-11",
-  "last_session": "2026-12-11",
-  "last_run_utc": "2026-12-11T18:28:01.144771+00:00"
+  "cash_accrued_through": "2026-12-14",
+  "last_session": "2026-12-14",
+  "last_run_utc": "2026-12-15T08:00:10.096825+00:00"
 }

@@ -1,0 +1,69 @@
+{
+  "symbol": "ITC.NS",
+  "date": "2026-12-15",
+  "headlines": [
+    {
+      "title": "ITC Share Price",
+      "source": "Upstox",
+      "published_utc": "2026-12-14T17:11:09+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5IMkRMcVVlTDVzbjFob3JsSlJPSWdHbFpvZjJyLTlwQnY4ejlneWdlUk01d1VMbnE2ejBSeWNvcXZuMnZWbklIeVM4UU5hcmMwendocGU1UmE1UQ?oc=5",
+      "relevant": false,
+      "sentiment": 0.0,
+      "material": 0.0,
+      "scorer": "openai/gpt-oss-20b",
+      "event": "other"
+    },
+    {
+      "title": "ITC Ltd Completes 11% Happiest Minds Stake Acquisition",
+      "source": "Multibagg AI",
+      "published_utc": "2026-12-14T13:36:52+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPd20xTldTOHRVN0VkNFMwdjZ5MWpuQnN4dWJaSExmLUFMMFBKRDVMNlV2RGN2N3BpSl9sU1dmeUJtQkxoWi03NXAwQnBwbnBCaUxrSEQtNFgzWnBvLUxpQWtCM1ozeThTVjlZdnI3dEo5ODMzOVdoSTN5cEtBYkZLRFQxSUNtUkZwQ3JB?oc=5",
+      "relevant": true,
+      "sentiment": 0.5,
+      "material": 0.8,
+      "scorer": "openai/gpt-oss-20b",
+      "event": "deal"
+    },
+    {
+      "title": "Top Gainers & Losers Today, December 14, 2026 at 3:30 PM IST",
+      "source": "HDFC Sky",
+      "published_utc": "2026-12-14T10:55:52+00:00",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBnc3VIZm5BZFRjZHNjS2Y4VGZIRHZvcTNhMWZmajVDWGxzci1KcUVIT1hnUVdMQXJxOHFDSnhCbk9QYnpFeWFPLWFkbkx0bFg3WWRNb3FEWk5kdEQ2VVRpVzE3QlltMHg4VDNyQ3FsMFdnQW9aZmRGUjRDWQ?oc=5",
+      "relevant": false,
+      "sentiment": 0.0,
+      "material": 0.0,
+      "scorer": "openai/gpt-oss-20b",
+      "event": "other"
+    },
+    {
+      "title": "ITCs Dark Fantasy looks beyond metros to fuel growth, as premium biscuit demand rises",
+      "source": "Daily Excelsior",
+      "published_utc": "2026-12-13T08:14:11+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPbDBpdkhyWnNCWC15aHYwd0diMk1uOTVnYUp2WEZodEdLc0hxekxxT2tOcURzaXNFTlVnSjQxSEFDR0R1TUlwb0tSMDZ1SHBLNVRjZUp6U3Q4bkJjUkFuT0d5blpYU09FMVJhZzhqQUlUbmRDa2JmY2dINkJYbklUWF9KSmdYUEpwSE5nWkFfNFhQaDk0X3lHWm8wLUl0WUc4SEtTbHdTa3gzeS1jWGp4OTFUdVE4Y1c2UVRJ0gG7AUFVX3lxTE9sMGl2SHJac0JYLXlodjB3R2IyTW45NWdhSnZYRmh0R0tzSHF6THFPa05xRHNpc0VOVWdKNDFIQUNHRHVNSXBvS1IwNnVIcEs1VGNlSnpTdDhuQmNSQW5PR3luWlhTT0UxUmFnOGpBSVRuZENrYmZjZ0g2QlhuSVRYX0pKZ1hQSnBITmdaQV80WFBoOTRfeUdabzAtSXRZRzhIS1Nsd1NreDN5LWNYang5MVR1UThjVzZRVEk?oc=5",
+      "relevant": true,
+      "sentiment": 0.3,
+      "material": 0.6,
+      "scorer": "openai/gpt-oss-20b",
+      "event": "other"
+    },
+    {
+      "title": "ITC Hotels marks 50 years",
+      "source": "Asian Hospitality",
+      "published_utc": "2026-12-12T08:23:34+00:00",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9scGtFRElEdldwTWJraFUweTd1cGR3VDRjM2JSSjUwWUtZRXN3U1VIX1dCbnI5UHZxdGJrMzdxM3ZrZ1ZycHBGaWxONlVTZ2lYRlJYZnZoMUVaQzJDRUVtMnU4VzVSYzRSc01Z?oc=5",
+      "relevant": true,
+      "sentiment": 0.2,
+      "material": 0.5,
+      "scorer": "openai/gpt-oss-20b",
+      "event": "other"
+    }
+  ],
+  "signal": {
+    "score": 0.408,
+    "strength": 0.463,
+    "material_count": 3,
+    "view": 0.189
+  },
+  "scorer": "openai/gpt-oss-20b",
+  "fetched_utc": "2026-12-15T08:00:10.093840+00:00"
+}
