@@ -17,23 +17,15 @@
   },
   {
     "question": "Is HANSEI's caution worth what it costs in a rally?",
-    "trigger": "Live, -7.18% of the -7.23% gap to holding comes from being on average 56% invested; stock choice moved it -0.05%.",
+    "trigger": "Live, -6.66% of the -6.96% gap to holding comes from being on average 57% invested; stock choice moved it -0.30%.",
     "experiment": "edge-by-market-condition",
     "status": "answered",
     "verdict": "not_supported",
     "note": ""
   },
   {
-    "question": "Is trend earning its place?",
-    "trigger": "Live, it was right 49% of the time over 165 judged opinions (20 sessions ahead): worse than a coin flip.",
-    "experiment": "without-trend",
-    "status": "answered",
-    "verdict": "not_supported",
-    "note": ""
-  },
-  {
     "question": "Is the volatility brake earning its place?",
-    "trigger": "Live, it was right 9% of the time over 65 judged opinions (20 sessions ahead): worse than a coin flip.",
+    "trigger": "Live, it was right 9% of the time over 68 judged opinions (20 sessions ahead): worse than a coin flip.",
     "experiment": "without-volatility",
     "status": "answered",
     "verdict": "inconclusive",
@@ -41,7 +33,7 @@
   },
   {
     "question": "Is momentum earning its place?",
-    "trigger": "Live, it was right 47% of the time over 168 judged opinions (20 sessions ahead): worse than a coin flip.",
+    "trigger": "Live, it was right 47% of the time over 173 judged opinions (20 sessions ahead): worse than a coin flip.",
     "experiment": "without-momentum",
     "status": "answered",
     "verdict": "not_supported",
@@ -57,7 +49,7 @@
   },
   {
     "question": "How much does whole-share rounding cost on a ₹10,000 book?",
-    "trigger": "Live, the brain wanted 74% invested on average and held 55%.",
+    "trigger": "Live, the brain wanted 75% invested on average and held 56%.",
     "experiment": "live-like-book",
     "status": "answered",
     "verdict": "not_supported",

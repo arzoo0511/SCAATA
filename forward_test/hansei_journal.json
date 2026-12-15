@@ -15306,5 +15306,315 @@
         ]
       }
     }
+  },
+  {
+    "session": "2026-12-15",
+    "ran_utc": "2026-12-15T12:08:51.312133+00:00",
+    "equity": 10923.95,
+    "benchmark_equity": 11619.88,
+    "filled": [
+      {
+        "date": "2026-12-15",
+        "symbol": "IOC.NS",
+        "action": "BUY",
+        "qty": 12,
+        "price": 145.97999572753906,
+        "cost": 2.82,
+        "reason": "Adding to IOC: 20% -> 100% of its share; news supportive (+0.52, trusted 38%); momentum supportive (+0.58, trusted 24%); material news overrode the waiting period",
+        "cash_after": 1537.3
+      }
+    ],
+    "decisions": [
+      {
+        "symbol": "HDFCBANK.NS",
+        "score": 0.262,
+        "target_exposure": 1.0,
+        "current_exposure": 0.8,
+        "action": "HOLD",
+        "reasons": [
+          "Holding at 80%: no strong reason to change",
+          "trend supportive (+0.94, trusted 20%)",
+          "momentum supportive (+0.37, trusted 24%)"
+        ],
+        "views": {
+          "trend": 0.937,
+          "volatility": -0.0,
+          "momentum": 0.369,
+          "news": -0.037
+        },
+        "shadow": {
+          "relstr": -0.042,
+          "rebound": 0.0
+        },
+        "value": 1748.4
+      },
+      {
+        "symbol": "ICICIBANK.NS",
+        "score": 0.285,
+        "target_exposure": 1.0,
+        "current_exposure": 0.763,
+        "action": "REBALANCE",
+        "reasons": [
+          "Rebalancing ICICIBANK: underweight at 15% of the book vs 20% target",
+          "momentum supportive (+0.85, trusted 24%)",
+          "trend supportive (+0.99, trusted 20%)"
+        ],
+        "views": {
+          "trend": 0.989,
+          "volatility": -0.716,
+          "momentum": 0.855,
+          "news": 0.021
+        },
+        "shadow": {
+          "relstr": 0.688,
+          "rebound": 0.0
+        },
+        "value": 1667.5
+      },
+      {
+        "symbol": "PETRONET.NS",
+        "score": 0.076,
+        "target_exposure": 1.0,
+        "current_exposure": 0.909,
+        "action": "HOLD",
+        "reasons": [
+          "Holding at 91%: no strong reason to change",
+          "news against (-0.86, trusted 38%)",
+          "momentum supportive (+0.88, trusted 24%)"
+        ],
+        "views": {
+          "trend": 0.975,
+          "volatility": -0.04,
+          "momentum": 0.88,
+          "news": -0.856
+        },
+        "shadow": {
+          "relstr": 0.737,
+          "rebound": 0.0
+        },
+        "value": 1985.4
+      },
+      {
+        "symbol": "IOC.NS",
+        "score": 0.333,
+        "target_exposure": 1.0,
+        "current_exposure": 1.003,
+        "action": "HOLD",
+        "reasons": [
+          "Holding at 100%: no strong reason to change",
+          "news supportive (+0.54, trusted 38%)",
+          "trend supportive (+0.40, trusted 20%)"
+        ],
+        "views": {
+          "trend": 0.402,
+          "volatility": -0.0,
+          "momentum": 0.204,
+          "news": 0.536
+        },
+        "shadow": {
+          "relstr": -0.218,
+          "rebound": 0.0
+        },
+        "value": 2190.75
+      },
+      {
+        "symbol": "ITC.NS",
+        "score": 0.175,
+        "target_exposure": 1.0,
+        "current_exposure": 0.821,
+        "action": "HOLD",
+        "reasons": [
+          "Holding at 82%: no strong reason to change",
+          "trend supportive (+0.55, trusted 20%)",
+          "news supportive (+0.17, trusted 38%)"
+        ],
+        "views": {
+          "trend": 0.552,
+          "volatility": -0.0,
+          "momentum": -0.002,
+          "news": 0.174
+        },
+        "shadow": {
+          "relstr": -0.407,
+          "rebound": 0.0
+        },
+        "value": 1794.6
+      }
+    ],
+    "weights": {
+      "trend": 0.199,
+      "volatility": 0.178,
+      "momentum": 0.2433,
+      "news": 0.3797
+    },
+    "lessons_learned": 1,
+    "news": {
+      "HDFCBANK.NS": {
+        "signal": {
+          "score": -0.037,
+          "strength": 1.0,
+          "material_count": 8,
+          "view": -0.037
+        },
+        "top": [
+          {
+            "title": "HDFC ERGO Fined \u20b92 Crore by IRDAI for Excess Premium Charges, Mis-selling and Improper Payments to HDFC Bank",
+            "source": "Moneylife",
+            "event": "regulation",
+            "sentiment": -0.5,
+            "material": 0.8,
+            "published_utc": "2026-12-14T08:52:29+00:00",
+            "count": 1
+          },
+          {
+            "title": "HDFC Bank Announces Second Major Leadership Change In A Week: What We Know",
+            "source": "Times Now",
+            "event": "other",
+            "sentiment": -0.2,
+            "material": 0.7,
+            "published_utc": "2026-12-15T07:01:44+00:00",
+            "count": 4
+          },
+          {
+            "title": "HDFC Bank: N. Srinivasan to Succeed Gourab Roy on 1 Jan 2027",
+            "source": "PSU Connect",
+            "event": "other",
+            "sentiment": 0.2,
+            "material": 0.7,
+            "published_utc": "2026-12-14T19:23:00+00:00",
+            "count": 1
+          },
+          {
+            "title": "HDFC Bank names N Srinivasan to lead operations, ATMs, administration",
+            "source": "NewsBytes",
+            "event": "other",
+            "sentiment": 0.1,
+            "material": 0.6,
+            "published_utc": "2026-12-15T05:15:36+00:00",
+            "count": 3
+          }
+        ]
+      },
+      "ICICIBANK.NS": {
+        "signal": {
+          "score": 0.023,
+          "strength": 0.922,
+          "material_count": 0,
+          "view": 0.021
+        },
+        "top": []
+      },
+      "PETRONET.NS": {
+        "signal": {
+          "score": -0.856,
+          "strength": 1.0,
+          "material_count": 4,
+          "view": -0.856
+        },
+        "top": [
+          {
+            "title": "QatarEnergy Cuts 2027 LNG Volumes for India and Italy",
+            "source": "Dosya Haber",
+            "event": "other",
+            "sentiment": -1.0,
+            "material": 0.9,
+            "published_utc": "2026-12-15T07:45:52+00:00",
+            "count": 26
+          },
+          {
+            "title": "Petronet LNG extends force majeure amid continuing hostilities, Hormuz blockade",
+            "source": "ETLegalWorld",
+            "event": "other",
+            "sentiment": -1.0,
+            "material": 0.8,
+            "published_utc": "2026-12-14T17:42:29+00:00",
+            "count": 1
+          },
+          {
+            "title": "Petronet LNG shares fall over 4% after continued force majeure situation due to West Asia war",
+            "source": "CNBC TV18",
+            "event": "other",
+            "sentiment": -1.0,
+            "material": 0.7,
+            "published_utc": "2026-12-15T01:27:35+00:00",
+            "count": 1
+          },
+          {
+            "title": "Buzzing Stocks: ixigo, Yatra Online gain 2% each on stake acquisition deal; Petronet LNG shares fall 3%",
+            "source": "Moneycontrol.com",
+            "event": "deal",
+            "sentiment": -1.0,
+            "material": 0.6,
+            "published_utc": "2026-12-15T04:40:07+00:00",
+            "count": 2
+          }
+        ]
+      },
+      "IOC.NS": {
+        "signal": {
+          "score": 0.58,
+          "strength": 0.924,
+          "material_count": 2,
+          "view": 0.536
+        },
+        "top": [
+          {
+            "title": "Indian Oil, Akasa Air Partner for SAF",
+            "source": "ESG News.earth",
+            "event": "other",
+            "sentiment": 1.0,
+            "material": 0.8,
+            "published_utc": "2026-12-15T06:24:10+00:00",
+            "count": 11
+          },
+          {
+            "title": "Delhi HC Questions Indian Oil-Adani Gas Over Unofficial Access to Court Documents",
+            "source": "The 420.in",
+            "event": "legal",
+            "sentiment": -1.0,
+            "material": 0.6,
+            "published_utc": "2026-12-12T18:20:52+00:00",
+            "count": 2
+          }
+        ]
+      },
+      "ITC.NS": {
+        "signal": {
+          "score": 0.408,
+          "strength": 0.428,
+          "material_count": 3,
+          "view": 0.174
+        },
+        "top": [
+          {
+            "title": "ITC Ltd Completes 11% Happiest Minds Stake Acquisition",
+            "source": "Multibagg AI",
+            "event": "deal",
+            "sentiment": 0.5,
+            "material": 0.8,
+            "published_utc": "2026-12-14T13:36:52+00:00",
+            "count": 1
+          },
+          {
+            "title": "ITCs Dark Fantasy looks beyond metros to fuel growth, as premium biscuit demand rises",
+            "source": "Daily Excelsior",
+            "event": "other",
+            "sentiment": 0.3,
+            "material": 0.6,
+            "published_utc": "2026-12-13T08:14:11+00:00",
+            "count": 1
+          },
+          {
+            "title": "ITC Hotels marks 50 years",
+            "source": "Asian Hospitality",
+            "event": "other",
+            "sentiment": 0.2,
+            "material": 0.5,
+            "published_utc": "2026-12-12T08:23:34+00:00",
+            "count": 1
+          }
+        ]
+      }
+    }
   }
 ]
