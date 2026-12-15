@@ -89,3 +89,22 @@ def test_prices_revised_since_are_reported():
     out = R.replay([_entry(closes, 340)], closes, memory)
     assert out["prices"]["compared"] == 2 and out["prices"]["beyond_tolerance"] == 1
     assert "revised" in out["verdict"]
+
+
+def test_views_built_without_that_days_price_are_named_stale_not_leaked():
+    closes = _closes()
+    day = str(closes.index[340].date())
+    stale = _entry(closes, 339)
+    stale["session"] = day                                  # decided on session 340 with prices up to 339
+    out = R.replay([stale], closes)
+    assert out["stale_stock_days"] == 5 and out["unexplained_stock_days"] == 0
+    assert {c["status"] for c in out["cells"]} == {"one_day_old"}
+    assert "had not arrived" in out["verdict"]
+    leaked = R.replay([_entry(closes, 340, leak=15)], closes)
+    assert leaked["unexplained_stock_days"] > 0 and leaked["stale_stock_days"] == 0
+
+
+def test_every_stock_day_gets_one_cell():
+    closes = _closes()
+    out = R.replay([_entry(closes, k) for k in (300, 330)], closes)
+    assert len(out["cells"]) == 10 and {c["status"] for c in out["cells"]} == {"exact"}

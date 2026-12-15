@@ -780,3 +780,92 @@ def promotion_race(block: dict, mode: str = "value") -> go.Figure:
     fig.add_hline(y=1, line=dict(color=T.MUTED, width=1, dash="dot"))
     fig.update_yaxes(type="log", range=[np.log10(0.3), np.log10(40)])
     return _layout(fig, 300)
+
+
+# ------------------------------------------------------- the three checks
+def fall_split(split: dict | None) -> go.Figure:
+    """Worst fall: holding, what holding cash alone buys, what is left, and HANSEI. Bars hang from zero;
+    the two middle bars show how you get from one to the other."""
+    if not split:
+        return empty("Run `python -m scaata.research mix-control` to produce this check.")
+    hold, cash, rest, own = (split[k] * 100 for k in ("holding", "cash", "advisors", "hansei"))
+    bars = [("Just holding", 0.0, hold, T.HOLD, f"{hold:.1f}%"),
+            ("Holding some cash", hold, cash, "#5F7C80", f"{cash:+.1f}"),
+            ("The advisors", hold + cash, rest, T.UP if rest >= 0 else T.DOWN, f"{rest:+.1f}"),
+            ("HANSEI", 0.0, own, T.HANSEI, f"{own:.1f}%")]
+    fig = go.Figure()
+    for name, base, height, colour, label in bars:
+        fig.add_trace(go.Bar(x=[name], y=[height], base=[base], width=0.56, marker=dict(color=colour),
+                             text=[label], textposition="outside", cliponaxis=False,
+                             textfont=dict(family=T.MONO, color=T.INK, size=14),
+                             hovertemplate=f"{name}: {label}<extra></extra>"))
+    fig.add_hline(y=0, line=dict(color=T.MUTED, width=1))
+    lowest = min(hold, own, hold + cash)
+    fig.update_yaxes(ticksuffix="%", range=[lowest * 1.2, abs(lowest) * 0.08], title=dict(
+        text="worst fall from a peak", font=dict(color=T.MUTED, size=11)))
+    fig = _layout(fig, 360, legend=False, unified=False)
+    fig.update_layout(barmode="overlay")
+    fig.update_xaxes(showspikes=False)
+    return fig
+
+
+def headroom_strip(row: dict | None) -> go.Figure:
+    """What each way of trusting the advisors earned per 20 sessions, against the spread of random mixes.
+    Each row's name sits above its dot rather than on the axis, so the chart stays readable on a phone."""
+    if not row:
+        return empty("Run `python -m scaata.research headroom` to produce this check.")
+    points = [("Best mix, picked with hindsight", row["best_mix"], T.HOLD, "diamond"),
+              ("What luck alone would find", row["equal"] + row["luck"], T.MUTED, "diamond-open"),
+              (f"Best single advisor ({row['best_single_name']})", row["best_single"], T.TAN, "circle"),
+              ("Equal trust, never changed", row["equal"], T.INK, "circle"),
+              ("The live learner", row["live"], "#58C2DE", "circle"),
+              ("One advisor picked at random", row["one_at_random"], "#5F7C80", "circle")]
+    fig = go.Figure()
+    fig.add_vrect(x0=row["band_low"] * 100, x1=row["band_high"] * 100, fillcolor="rgba(126,154,156,.16)",
+                  line_width=0, annotation_text="random mixes", annotation_position="bottom left",
+                  annotation_font=dict(color=T.MUTED, size=11))
+    fig.add_vline(x=row["equal"] * 100, line=dict(color=T.MUTED, width=1, dash="dot"))
+    for i, (name, value, colour, symbol) in enumerate(points):
+        fig.add_trace(go.Scatter(x=[value * 100], y=[i], mode="markers+text", text=[f"{value * 100:+.2f}%"],
+                                 textposition="middle right", textfont=dict(family=T.MONO, color=T.INK, size=12),
+                                 marker=dict(size=15, color=colour, symbol=symbol, line=dict(color=colour, width=2)),
+                                 cliponaxis=False, hovertemplate=name + ": %{x:+.3f}%<extra></extra>"))
+        fig.add_annotation(xref="paper", x=0, y=i, yshift=19, text=name, showarrow=False, xanchor="left",
+                           font=dict(color=T.SOFT, size=12, family=T.FONT), bgcolor="rgba(11,36,42,.85)")
+    values = [p[1] * 100 for p in points] + [row["band_low"] * 100, row["band_high"] * 100]
+    span = max(values) - min(values) or 0.1
+    fig.update_xaxes(ticksuffix="%", showspikes=False, tickangle=0, nticks=6,
+                     range=[min(values) - 0.08 * span, max(values) + 0.24 * span])
+    fig.update_yaxes(range=[len(points) - 0.2, -0.65], showticklabels=False, showgrid=False)
+    return _layout(fig, 400, legend=False, unified=False)
+
+
+REPLAY_STATUS = {"exact": (0, "#1F6B78", "matches past prices exactly"),
+                 "one_day_old": (1, T.TAN, "one day old: that day's price had not arrived"),
+                 "differs": (2, T.DOWN, "does not match, cause unknown")}
+
+
+def replay_heatmap(frame: pd.DataFrame) -> go.Figure:
+    """Stock by session: did the views the agent wrote down come from past prices only?"""
+    if frame.empty:
+        return empty("Run `python -m scaata.research live-replay` to produce this check.")
+    frame = frame.assign(code=frame["status"].map(lambda s: REPLAY_STATUS[s][0]),
+                         words=frame["status"].map(lambda s: REPLAY_STATUS[s][2]))
+    codes = frame.pivot(index="symbol", columns="session", values="code")
+    extra = [[[frame.words[(frame.symbol == s) & (frame.session == d)].iloc[0],
+               frame.gap[(frame.symbol == s) & (frame.session == d)].iloc[0]] for d in codes.columns]
+             for s in codes.index]
+    scale = []
+    for i, (_, colour, _) in enumerate(REPLAY_STATUS.values()):
+        scale += [[i / 3, colour], [(i + 1) / 3, colour]]
+    fig = go.Figure(go.Heatmap(
+        z=codes.values, x=[d.strftime("%d %b") for d in codes.columns], y=[short(s) for s in codes.index],
+        zmin=-0.5, zmax=2.5, colorscale=scale, showscale=False, xgap=2, ygap=2, customdata=extra,
+        hovertemplate="%{y} · %{x}<br>%{customdata[0]}<br>largest difference %{customdata[1]:.3f}<extra></extra>"))
+    for _, colour, words in REPLAY_STATUS.values():          # a legend for the three colours
+        fig.add_trace(go.Scatter(x=[None], y=[None], mode="markers", name=words.split(":")[0].split(",")[0],
+                                 marker=dict(size=11, symbol="square", color=colour)))
+    fig = _layout(fig, 290, unified=False)
+    fig.update_xaxes(showspikes=False, type="category", nticks=12)
+    fig.update_yaxes(showgrid=False, autorange="reversed")
+    return fig

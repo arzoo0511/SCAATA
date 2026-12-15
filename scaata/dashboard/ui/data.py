@@ -19,6 +19,7 @@ NAMES = {"HDFCBANK.NS": "HDFC Bank", "ICICIBANK.NS": "ICICI Bank", "PETRONET.NS"
          "IOC.NS": "Indian Oil", "ITC.NS": "ITC", "^NSEI": "Nifty 50"}
 ADVISORS = ("trend", "volatility", "momentum", "news")
 RESULTS = ROOT_DIR / "results"
+RESEARCH = ROOT_DIR / "research"       # the three checks: headroom, mix_control, live_replay
 EVALUATION_PATH = ROOT_DIR / "forward_test" / "hansei_evaluation.json"
 REPO_URL = "https://github.com/arzoo0511/SCAATA"
 APP_URL = "https://hansei.streamlit.app/"
@@ -248,3 +249,51 @@ def now_payload(book: dict, journal: list[dict], evaluation: dict | None) -> dic
         "pending": [{"name": short(o["symbol"]), "target": float(o.get("target_value", 0.0)),
                      "reason": (o.get("reason") or "").split(";")[0]} for o in book.get("pending", [])],
     }
+
+
+# ------------------------------------------------------- the three checks
+def fall_split(mix: dict | None, span: str) -> dict | None:
+    """Holding's worst fall, the part a constant mix gets just by holding cash, the rest, and HANSEI's."""
+    r = ((mix or {}).get("spans") or {}).get(span)
+    if not r:
+        return None
+    lines, split = r["lines"], r["split"]["max_drawdown"]
+    return {"holding": lines["holding"]["max_drawdown"], "cash": split["from_exposure_alone"],
+            "advisors": split["left_for_hansei"], "hansei": lines["hansei"]["max_drawdown"],
+            "exposure": r["average_exposure"], "start": r["start"], "end": r["end"]}
+
+
+def live_fall_split(book: dict | None) -> dict | None:
+    """The same split on the live paper book, worked out from the book itself so it is always current."""
+    from scaata.agent.evaluate import performance
+
+    if len((book or {}).get("equity_history") or []) < 2:
+        return None
+    p = performance(book)
+    if "constant_mix_max_drawdown" not in p:
+        return None
+    return {"holding": p["hold_max_drawdown"], "cash": p["constant_mix_max_drawdown"] - p["hold_max_drawdown"],
+            "advisors": p["hansei_max_drawdown"] - p["constant_mix_max_drawdown"], "hansei": p["hansei_max_drawdown"],
+            "exposure": p["average_invested"], "start": p["first"], "end": p["last"]}
+
+
+def headroom_row(headroom: dict | None, span: str) -> dict | None:
+    """One span of the headroom study, flattened for the chart. Values are returns per 20 sessions."""
+    r = ((headroom or {}).get("spans") or {}).get(span)
+    if not r:
+        return None
+    random, single, best = r["random_mixes"], r["single_advisors"], r["best_mix_in_hindsight"]
+    equal = r["equal"]["payoff"]
+    return {"band_low": random["payoff_5th"], "band_high": random["payoff_95th"], "equal": equal,
+            "live": r["live"]["payoff"], "one_at_random": single["average"], "best_single": single["best_payoff"],
+            "best_single_name": single["best"], "best_mix": best["payoff"], "headroom": best["headroom_over_equal"],
+            "luck": best["luck_headroom_median"], "luck_95": best["luck_headroom_95th"], "p": best["p_against_luck"],
+            "live_beats": random["live_beats"]}
+
+
+def replay_grid(replay: dict | None) -> pd.DataFrame:
+    """One row per stock per replayed session: how the recorded views compared with past-only prices."""
+    cells = (replay or {}).get("cells") or []
+    frame = pd.DataFrame(cells, columns=["session", "symbol", "gap", "status", "written"])
+    frame["session"] = pd.to_datetime(frame["session"])
+    return frame

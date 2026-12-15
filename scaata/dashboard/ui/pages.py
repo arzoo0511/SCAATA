@@ -338,6 +338,8 @@ def evidence_page() -> None:
                 ("HANSEI worst fall", f"{full['hansei']['max_drawdown']:.0%}", "from its peak", T.HANSEI),
                 ("Holding worst fall", f"{full['buy_and_hold']['max_drawdown']:.0%}", "from its peak", T.HOLD),
                 ("Chance the Sharpe edge is real", f"{full['prob_sharpe_better']:.0%}", "block bootstrap", None)])
+    _checks()
+    if report:
         T.heading("The replay, 2020 to Sep 2026", "drag to zoom · double-click to reset")
         plot(charts.backtest(data.backtest_curve(report)))
         T.caption("Top: ₹10,000 in each. Bottom: how far each had fallen from its own peak. The gap in the "
@@ -425,6 +427,107 @@ def evidence_page() -> None:
     T.foot(f'Full list of risks: <a href="{data.REPO_URL}/blob/main/docs/THREATS_TO_VALIDITY.md" target="_blank">'
            f'docs/THREATS_TO_VALIDITY.md</a>. Reproduce: <code>python -m scaata.agent.backtest</code>, '
            f'<code>--long</code>, <code>--news</code>, and <code>python -m scaata.agent.signal_study</code>.')
+
+
+CHECKS = {"fall": "Is the smaller fall just cash?", "room": "Could learning ever show?",
+          "peek": "Did the live record peek?"}
+SPANS = {"all": "2007 to now", "tune": "2007–2019 (tuned on)", "holdout": "2020 onward", "live": "Live book"}
+
+
+def _checks() -> None:
+    """Three questions asked of the proof itself, each with its own chart. Numbers come from research/*.json."""
+    mix = data.read_json(data.RESEARCH / "mix_control.json")
+    head = data.read_json(data.RESEARCH / "headroom.json")
+    replay = data.read_json(data.RESEARCH / "live_replay.json")
+    if not (mix or head or replay):
+        return
+    T.heading("Three checks on the proof", "what the record can and cannot show")
+
+    cards = []
+    later, room = data.fall_split(mix, "holdout"), data.headroom_row(head, "all")
+    if later:
+        total = (later["hansei"] - later["holding"]) * 100
+        cards.append(("Smaller fall, beyond just holding cash", f"{later['advisors'] * 100:.1f} pts",
+                      f"out of {total:.1f} points smaller, 2020 onward", T.HANSEI))
+    if room:
+        cards.append(("Room for learning to show", f"{room['headroom'] * 100:.2f} pts",
+                      f"per 20 sessions; luck alone finds {room['luck'] * 100:.2f}", None))
+    if replay and replay.get("views_compared"):
+        cards.append(("Live views rebuilt from past prices", f"{replay['exact']} / {replay['views_compared']}",
+                      f"exact; {replay.get('unexplained_stock_days', 0)} stock-days unexplained", None))
+    T.figures(cards)
+
+    which = st.segmented_control("Check", list(CHECKS), default="fall", format_func=CHECKS.get, key="check_which",
+                                 label_visibility="collapsed") or "fall"
+    if which == "fall":
+        span = st.segmented_control("Span", list(SPANS), default="holdout", format_func=SPANS.get,
+                                    key="check_fall_span", label_visibility="collapsed") or "holdout"
+        split = data.live_fall_split(load_book()) if span == "live" else data.fall_split(mix, span)
+        plot(charts.fall_split(split))
+        if split:
+            T.caption(_fall_words(split))
+    elif which == "room":
+        span = st.segmented_control("Span", list(SPANS)[:3], default="all", format_func=SPANS.get,
+                                    key="check_room_span", label_visibility="collapsed") or "all"
+        row = data.headroom_row(head, span)
+        plot(charts.headroom_strip(row))
+        if row:
+            T.caption(_room_words(row))
+    else:
+        grid = data.replay_grid(replay)
+        plot(charts.replay_heatmap(grid))
+        if len(grid):
+            T.caption(_peek_words(grid, replay))
+
+
+def _fall_words(split: dict) -> str:
+    hold, cash, rest, own = (split[k] * 100 for k in ("holding", "cash", "advisors", "hansei"))
+    words = (f"Holding fell <b>{abs(hold):.1f}%</b> at its worst. A dull mix that kept the same average share in "
+             f"stocks as HANSEI (<b>{split['exposure']:.0%}</b>) and the rest in the liquid fund would have fallen "
+             f"<b>{abs(hold + cash):.1f}%</b>, so <b>{cash:.1f} points</b> come from cash alone, not from any skill. ")
+    if rest >= 1:
+        words += f"HANSEI fell <b>{abs(own):.1f}%</b>: <b>{rest:.1f} points</b> less than that mix."
+    elif rest <= -0.05:
+        words += (f"HANSEI fell <b>{abs(own):.1f}%</b>, <b>{abs(rest):.1f} points more</b> than that mix, so here "
+                  "the advisors have not made the fall any smaller.")
+    else:
+        words += f"HANSEI fell <b>{abs(own):.1f}%</b>, about the same as that mix."
+    return words + (" The mixes pay no trading costs, which flatters them." if rest else "")
+
+
+def _room_words(row: dict) -> str:
+    gap, luck = row["headroom"] * 100, row["luck"] * 100
+    found = ("<b>no more than luck</b>: the same search on scrambled outcomes finds "
+             f"<b>{luck:.2f}</b>" if row["p"] > 0.05 else
+             f"<b>more than luck</b>, which finds only <b>{luck:.2f}</b>")
+    against = "below" if row["live"] < row["equal"] else "above"
+    return (f"Each dot is what following that way of trusting the advisors earned over 20 sessions, against cash; "
+            f"the shaded band is where 9 in 10 random mixes land. "
+            f"Picking the best mix with full hindsight beats equal trust by <b>{gap:.2f} points</b>, {found}. "
+            f"The live learner sits <b>{against}</b> equal trust and beats <b>{row['live_beats']:.0%}</b> of random "
+            "mixes. This check covers fixed levels of trust: with these advisors there is little room for one to show a "
+            "real gain in returns. Learning does pass a different test, the poison test in the Lab, where it has to "
+            "mark down a deliberately bad advisor. The news advisor is left out: it has no history to replay.")
+
+
+def _peek_words(grid: pd.DataFrame, replay: dict) -> str:
+    odd = grid[grid["status"] == "differs"]
+    words = ("One square per stock per session. The agent&rsquo;s recorded views are rebuilt from prices cut off at "
+             "that day; <b>teal</b> means they match exactly, so nothing later was used. ")
+    if replay.get("stale_stock_days"):
+        words += ("<b>Tan</b> squares used the previous day&rsquo;s price because that day&rsquo;s had not arrived. ")
+    if len(odd):
+        first, last = odd["session"].min(), odd["session"].max()
+        words += (f"<b>{len(odd)} red squares</b>, between {first:%d %b} and {last:%d %b}, match no cut-off and the "
+                  "cause is not known. ")
+        written = sorted(set(odd["written"].dropna()) - {""})
+        if len(written) == 1 and odd["session"].nunique() > 1:
+            words += (f"All {odd['session'].nunique()} of those days were written in one run on "
+                      f"{pd.Timestamp(written[0]):%d %b}, after the fact. ")
+    skipped = len(replay.get("sessions_not_in_prices") or [])
+    if skipped:
+        words += f"The last {skipped} session(s) are newer than the price file and are not checked."
+    return words
 
 
 def _ppo() -> None:

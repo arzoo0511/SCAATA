@@ -14,6 +14,9 @@ Two more things are replayed from the journal alone:
     the score      each decision's score must equal the trust-weighted sum of its own recorded views
     the target     the exposure the brain asked for must follow from that score
 
+A stock-day that does not match is checked once more against the views of the session before. If those match
+exactly, the agent had not yet received that day's price when it decided: stale by a day, not a look ahead.
+
 The news advisor cannot be recomputed (headlines are not in the price file), so it is left out of the comparison.
 Whether an order was sent on a given day also depends on the book's state and the waiting rule, which the journal
 does not hold; orders are not replayed.
@@ -47,6 +50,7 @@ def replay(journal: list[dict], closes: pd.DataFrame, memory: dict | None = None
     mismatches, flips, skipped = [], [], []
     score_checked = score_ok = target_ok = 0
     score_failures = []
+    cells = []
     sessions = 0
     for entry in journal:
         day = pd.Timestamp(entry["session"])
@@ -57,6 +61,7 @@ def replay(journal: list[dict], closes: pd.DataFrame, memory: dict | None = None
         for d in entry["decisions"]:
             history = closes[d["symbol"]].loc[:day].dropna()          # nothing after `day` is visible
             again = advisors.views(history, None)
+            worst = 0.0
             for a in technical:
                 if a not in d["views"]:
                     continue
@@ -64,6 +69,7 @@ def replay(journal: list[dict], closes: pd.DataFrame, memory: dict | None = None
                 gap = abs(live - redo)
                 compared += 1
                 gaps.append(gap)
+                worst = max(worst, gap)
                 exact += gap <= EXACT
                 within += gap <= tolerance
                 row = {"session": entry["session"], "symbol": d["symbol"], "advisor": a, "live": live,
@@ -73,6 +79,9 @@ def replay(journal: list[dict], closes: pd.DataFrame, memory: dict | None = None
                 spoke_live, spoke_redo = abs(live) >= SILENT, abs(redo) >= SILENT
                 if spoke_live != spoke_redo or (spoke_live and np.sign(live) != np.sign(redo)):
                     flips.append(row)
+            cells.append({"session": entry["session"], "symbol": d["symbol"], "gap": round(worst, 4),
+                          "written": str(entry.get("ran_utc", ""))[:10],
+                          "status": _status(worst, d["views"], history, day, technical)})
             if "score" in d and entry.get("weights"):
                 score = brain.combined_score(d["views"], entry["weights"])
                 score_checked += 1
@@ -88,11 +97,25 @@ def replay(journal: list[dict], closes: pd.DataFrame, memory: dict | None = None
            "mismatches": mismatches[:25], "mismatch_count": len(mismatches),
            "opinion_flips": flips[:25], "opinion_flip_count": len(flips),
            "scores": {"checked": score_checked, "reproduced": int(score_ok), "targets_follow": int(target_ok),
-                      "failures": score_failures[:25]}}
+                      "failures": score_failures[:25]},
+           "stale_stock_days": sum(c["status"] == "one_day_old" for c in cells),
+           "unexplained_stock_days": sum(c["status"] == "differs" for c in cells),
+           "cells": cells}
     if memory is not None:
         out["prices"] = _price_check(memory, closes)
     out["verdict"] = verdict(out)
     return out
+
+
+def _status(worst: float, recorded: dict, history: pd.Series, day: pd.Timestamp, technical: list[str]) -> str:
+    """How one stock-day fared: "exact", "one_day_old" (the views of the session before) or "differs"."""
+    if worst <= EXACT:
+        return "exact"
+    if len(history) > 1 and history.index[-1] == day:
+        before = advisors.views(history.iloc[:-1], None)
+        if all(abs(float(recorded[a]) - before[a]) <= EXACT for a in technical if a in recorded):
+            return "one_day_old"
+    return "differs"
 
 
 def _price_check(memory: dict, closes: pd.DataFrame) -> dict:
@@ -117,6 +140,10 @@ def verdict(result: dict) -> str:
     if bad:
         bits.append(f"{bad} differ by more than {result['tolerance']:.2f}, of which {flips} change what the advisor "
                     f"said (silent versus speaking, or the sign)")
+    stale = result.get("stale_stock_days", 0)
+    if stale:
+        bits.append(f"{stale} stock-day(s) that differ are exactly the previous session's views: that day's price had "
+                    f"not arrived")
     if scores["checked"] and scores["reproduced"] < scores["checked"]:
         bits.append(f"{scores['checked'] - scores['reproduced']} of {scores['checked']} scores do not follow from "
                     f"their own recorded views and trust")

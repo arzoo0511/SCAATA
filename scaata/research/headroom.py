@@ -17,7 +17,8 @@ What is reported, for the tuning years, the later years and everything:
     live learner           the real one, replayed, with the news advisor left out
     each advisor alone     and their average, which is what picking one of them at random would earn
     random mixes           2,000 random fixed mixes; where equal trust and the live learner rank among them
-    best mix in hindsight  the ceiling. It is flattered by having been chosen on the same days it is scored on,
+    best mix in hindsight  the ceiling, over every fixed mix including one advisor alone (the learner itself keeps
+                           at least 5% on each, so it cannot quite reach the corners). It is flattered by having been chosen on the same days it is scored on,
                            so it is also compared with luck: the same search on outcomes slid by a year or more
                            (views and outcomes no longer line up), which is what "no skill at all" looks like
     best mix chosen on the tuning years, scored on the later years: what a one-off choice could really have won
@@ -41,7 +42,7 @@ from scaata.research import learners as L, prices
 from scaata.research.phase_a import _clean
 
 HEADROOM_PATH = ROOT_DIR / "research" / "headroom.json"
-GRID_STEP = 0.025          # mixes are searched on a grid this fine, each advisor at least MIN_WEIGHT
+GRID_STEP = 0.025          # mixes are searched on a grid this fine
 RANDOM_MIXES = 2000
 SHIFTS = 200               # slid-outcome trials that show what the search finds when there is no skill
 MIN_SHIFT = 260            # sessions: outcomes are slid at least a year so views and outcomes no longer line up
@@ -147,7 +148,7 @@ def study(arrays: dict, shifts: int = SHIFTS, random_draws: int = RANDOM_MIXES) 
 
     equal = np.full((1, n), 1 / n)
     singles = np.eye(n)
-    grid = grid_mixes(n)
+    grid = grid_mixes(n, floor=0.0)        # no minimum: the ceiling must include trusting one advisor alone
     rand = random_mixes(n, random_draws)
     book = np.vstack([equal, singles, grid, rand])
     i_equal, i_single, i_grid, i_rand = 0, slice(1, 1 + n), slice(1 + n, 1 + n + len(grid)), slice(1 + n + len(grid), None)
@@ -211,7 +212,7 @@ def sentence(result: dict) -> str:
     h = result["spans"]["all"]["best_mix_in_hindsight"]
     t = result["tune_pick"]["holdout_minus_equal"]
     verdict = "no more than luck" if h["p_against_luck"] is not None and h["p_against_luck"] > 0.05 else "more than luck"
-    later = ("a mix chosen on the tuning years did not beat equal trust on the later years"
+    later = ("a mix chosen on the tuning years did not clearly beat equal trust on the later years"
              if not (np.isfinite(t["low"]) and t["low"] > 0) else
              "a mix chosen on the tuning years beat equal trust on the later years")
     return (f"The best fixed mix in hindsight beats equal trust by {h['headroom_over_equal'] * 100:.2f} points per "

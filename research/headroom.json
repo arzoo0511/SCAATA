@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-12T14:04:40+00:00",
+ "generated_utc": "2026-12-12T15:15:34+00:00",
  "prices_sha256": "e1fbd971cbc435bec4111b58cc03ed92670d0ef7c30c9cf3cd30d8f56ef0e980",
  "prices_through": "2026-12-04",
  "payoff_means": "mean over days of the average over the five stocks of (sign of the combined view x the stock's next-20-session return against cash)",
@@ -8,23 +8,23 @@
   "volatility",
   "momentum"
  ],
- "mixes_searched": 630,
+ "mixes_searched": 861,
  "random_mixes": 2000,
  "slid_trials": 200,
  "min_shift_sessions": 260,
  "tune_pick": {
   "weights": {
-   "trend": 0.425,
-   "volatility": 0.05,
-   "momentum": 0.525
+   "trend": 0.4,
+   "volatility": 0.0,
+   "momentum": 0.6
   },
   "holdout_minus_equal": {
-   "mean": -5.0289421778870746e-05,
-   "low": -0.0011296136333839967,
-   "high": 0.0009073815817828267,
-   "p": 0.5315
+   "mean": 0.00022607209393754601,
+   "low": -0.001179582136683166,
+   "high": 0.0015884960797848168,
+   "p": 0.368
   },
-  "holdout_payoff": 0.002137106144800782,
+  "holdout_payoff": 0.0024134672712534666,
   "equal_holdout_payoff": 0.0021873952355235815
  },
  "spans": {
@@ -57,15 +57,15 @@
    },
    "best_mix_in_hindsight": {
     "weights": {
-     "trend": 0.05,
-     "volatility": 0.05,
-     "momentum": 0.9
+     "trend": 0.0,
+     "volatility": 0.0,
+     "momentum": 1.0
     },
-    "payoff": 0.004526772536337376,
-    "headroom_over_equal": 0.001235684845596552,
-    "luck_headroom_median": 0.0010241758427582681,
-    "luck_headroom_95th": 0.0022572094807401287,
-    "p_against_luck": 0.3681592039800995
+    "payoff": 0.004652134142816067,
+    "headroom_over_equal": 0.001361046452075243,
+    "luck_headroom_median": 0.0011431757593527436,
+    "luck_headroom_95th": 0.002778311388101424,
+    "p_against_luck": 0.36318407960199006
    },
    "live_minus_equal": {
     "mean": -0.0006111192633397877,
@@ -103,15 +103,15 @@
    },
    "best_mix_in_hindsight": {
     "weights": {
-     "trend": 0.425,
-     "volatility": 0.05,
-     "momentum": 0.525
+     "trend": 0.4,
+     "volatility": 0.0,
+     "momentum": 0.6
     },
-    "payoff": 0.005265062674880028,
-    "headroom_over_equal": 0.0013889588881283998,
-    "luck_headroom_median": 0.0011490682372823358,
-    "luck_headroom_95th": 0.0029217849369160827,
-    "p_against_luck": 0.3781094527363184
+    "payoff": 0.005384576506912708,
+    "headroom_over_equal": 0.0015084727201610804,
+    "luck_headroom_median": 0.0012202851939946413,
+    "luck_headroom_95th": 0.0033987708971835668,
+    "p_against_luck": 0.40298507462686567
    },
    "live_minus_equal": {
     "mean": -0.00047204119618982077,
@@ -149,15 +149,15 @@
    },
    "best_mix_in_hindsight": {
     "weights": {
-     "trend": 0.05,
-     "volatility": 0.05,
-     "momentum": 0.9
+     "trend": 0.0,
+     "volatility": 0.0,
+     "momentum": 1.0
     },
-    "payoff": 0.004503163043409586,
-    "headroom_over_equal": 0.002315768040716648,
-    "luck_headroom_median": 0.001738338207360357,
-    "luck_headroom_95th": 0.004183041630312798,
-    "p_against_luck": 0.3582089552238806
+    "payoff": 0.004834282211959362,
+    "headroom_over_equal": 0.002646887209266424,
+    "luck_headroom_median": 0.0018917953129857779,
+    "luck_headroom_95th": 0.005109613691456615,
+    "p_against_luck": 0.3383084577114428
    },
    "live_minus_equal": {
     "mean": -0.0008735027513466775,
@@ -167,6 +167,6 @@
    }
   }
  },
- "sentence": "The best fixed mix in hindsight beats equal trust by 0.12 points per 20 sessions, no more than luck (luck alone finds 0.10); a mix chosen on the tuning years did not beat equal trust on the later years.",
- "runtime_seconds": 31.3
+ "sentence": "The best fixed mix in hindsight beats equal trust by 0.14 points per 20 sessions, no more than luck (luck alone finds 0.11); a mix chosen on the tuning years did not clearly beat equal trust on the later years.",
+ "runtime_seconds": 34.1
 }

@@ -56,6 +56,8 @@ def test_a_planted_skill_is_found_and_beats_luck():
     assert best["headroom_over_equal"] > best["luck_headroom_95th"]
     assert best["p_against_luck"] < 0.1
     assert result["spans"]["all"]["single_advisors"]["best"] == "trend"
+    for name, row in result["spans"].items():     # a ceiling cannot sit below one of the choices it contains
+        assert row["best_mix_in_hindsight"]["payoff"] >= row["single_advisors"]["best_payoff"] - 1e-9, name
     assert result["spans"]["all"]["random_mixes"]["equal_beats"] < 0.9
     pick = result["tune_pick"]
     assert pick["holdout_minus_equal"]["mean"] > 0, "a mix chosen on the early years should still win later"

@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-12T14:02:38+00:00",
+ "generated_utc": "2026-12-12T15:15:13+00:00",
  "prices_sha256": "e1fbd971cbc435bec4111b58cc03ed92670d0ef7c30c9cf3cd30d8f56ef0e980",
  "prices_through": "2026-12-04",
  "sessions_checked": 48,
@@ -300,10 +300,1694 @@
   "targets_follow": 240,
   "failures": []
  },
+ "stale_stock_days": 2,
+ "unexplained_stock_days": 30,
+ "cells": [
+  {
+   "session": "2026-09-24",
+   "symbol": "HDFCBANK.NS",
+   "gap": 0.277,
+   "written": "2026-10-03",
+   "status": "differs"
+  },
+  {
+   "session": "2026-09-24",
+   "symbol": "ICICIBANK.NS",
+   "gap": 0.042,
+   "written": "2026-10-03",
+   "status": "differs"
+  },
+  {
+   "session": "2026-09-24",
+   "symbol": "PETRONET.NS",
+   "gap": 0.091,
+   "written": "2026-10-03",
+   "status": "differs"
+  },
+  {
+   "session": "2026-09-24",
+   "symbol": "IOC.NS",
+   "gap": 0.34,
+   "written": "2026-10-03",
+   "status": "differs"
+  },
+  {
+   "session": "2026-09-24",
+   "symbol": "ITC.NS",
+   "gap": 0.07,
+   "written": "2026-10-03",
+   "status": "differs"
+  },
+  {
+   "session": "2026-09-25",
+   "symbol": "HDFCBANK.NS",
+   "gap": 0.089,
+   "written": "2026-10-03",
+   "status": "differs"
+  },
+  {
+   "session": "2026-09-25",
+   "symbol": "ICICIBANK.NS",
+   "gap": 0.049,
+   "written": "2026-10-03",
+   "status": "differs"
+  },
+  {
+   "session": "2026-09-25",
+   "symbol": "PETRONET.NS",
+   "gap": 0.066,
+   "written": "2026-10-03",
+   "status": "differs"
+  },
+  {
+   "session": "2026-09-25",
+   "symbol": "IOC.NS",
+   "gap": 0.041,
+   "written": "2026-10-03",
+   "status": "differs"
+  },
+  {
+   "session": "2026-09-25",
+   "symbol": "ITC.NS",
+   "gap": 0.028,
+   "written": "2026-10-03",
+   "status": "differs"
+  },
+  {
+   "session": "2026-09-28",
+   "symbol": "HDFCBANK.NS",
+   "gap": 0.262,
+   "written": "2026-10-03",
+   "status": "differs"
+  },
+  {
+   "session": "2026-09-28",
+   "symbol": "ICICIBANK.NS",
+   "gap": 0.044,
+   "written": "2026-10-03",
+   "status": "differs"
+  },
+  {
+   "session": "2026-09-28",
+   "symbol": "PETRONET.NS",
+   "gap": 0.147,
+   "written": "2026-10-03",
+   "status": "differs"
+  },
+  {
+   "session": "2026-09-28",
+   "symbol": "IOC.NS",
+   "gap": 0.122,
+   "written": "2026-10-03",
+   "status": "differs"
+  },
+  {
+   "session": "2026-09-28",
+   "symbol": "ITC.NS",
+   "gap": 0.413,
+   "written": "2026-10-03",
+   "status": "differs"
+  },
+  {
+   "session": "2026-09-29",
+   "symbol": "HDFCBANK.NS",
+   "gap": 0.141,
+   "written": "2026-10-03",
+   "status": "differs"
+  },
+  {
+   "session": "2026-09-29",
+   "symbol": "ICICIBANK.NS",
+   "gap": 0.15,
+   "written": "2026-10-03",
+   "status": "differs"
+  },
+  {
+   "session": "2026-09-29",
+   "symbol": "PETRONET.NS",
+   "gap": 0.022,
+   "written": "2026-10-03",
+   "status": "differs"
+  },
+  {
+   "session": "2026-09-29",
+   "symbol": "IOC.NS",
+   "gap": 0.405,
+   "written": "2026-10-03",
+   "status": "differs"
+  },
+  {
+   "session": "2026-09-29",
+   "symbol": "ITC.NS",
+   "gap": 0.139,
+   "written": "2026-10-03",
+   "status": "differs"
+  },
+  {
+   "session": "2026-09-30",
+   "symbol": "HDFCBANK.NS",
+   "gap": 0.156,
+   "written": "2026-10-03",
+   "status": "differs"
+  },
+  {
+   "session": "2026-09-30",
+   "symbol": "ICICIBANK.NS",
+   "gap": 0.021,
+   "written": "2026-10-03",
+   "status": "differs"
+  },
+  {
+   "session": "2026-09-30",
+   "symbol": "PETRONET.NS",
+   "gap": 0.125,
+   "written": "2026-10-03",
+   "status": "differs"
+  },
+  {
+   "session": "2026-09-30",
+   "symbol": "IOC.NS",
+   "gap": 0.056,
+   "written": "2026-10-03",
+   "status": "differs"
+  },
+  {
+   "session": "2026-09-30",
+   "symbol": "ITC.NS",
+   "gap": 0.181,
+   "written": "2026-10-03",
+   "status": "differs"
+  },
+  {
+   "session": "2026-10-01",
+   "symbol": "HDFCBANK.NS",
+   "gap": 0.402,
+   "written": "2026-10-03",
+   "status": "differs"
+  },
+  {
+   "session": "2026-10-01",
+   "symbol": "ICICIBANK.NS",
+   "gap": 0.099,
+   "written": "2026-10-03",
+   "status": "differs"
+  },
+  {
+   "session": "2026-10-01",
+   "symbol": "PETRONET.NS",
+   "gap": 0.1,
+   "written": "2026-10-03",
+   "status": "differs"
+  },
+  {
+   "session": "2026-10-01",
+   "symbol": "IOC.NS",
+   "gap": 0.07,
+   "written": "2026-10-03",
+   "status": "differs"
+  },
+  {
+   "session": "2026-10-01",
+   "symbol": "ITC.NS",
+   "gap": 0.195,
+   "written": "2026-10-03",
+   "status": "differs"
+  },
+  {
+   "session": "2026-10-05",
+   "symbol": "HDFCBANK.NS",
+   "gap": 0.0,
+   "written": "2026-10-06",
+   "status": "exact"
+  },
+  {
+   "session": "2026-10-05",
+   "symbol": "ICICIBANK.NS",
+   "gap": 0.0,
+   "written": "2026-10-06",
+   "status": "exact"
+  },
+  {
+   "session": "2026-10-05",
+   "symbol": "PETRONET.NS",
+   "gap": 0.0,
+   "written": "2026-10-06",
+   "status": "exact"
+  },
+  {
+   "session": "2026-10-05",
+   "symbol": "IOC.NS",
+   "gap": 0.0,
+   "written": "2026-10-06",
+   "status": "exact"
+  },
+  {
+   "session": "2026-10-05",
+   "symbol": "ITC.NS",
+   "gap": 0.0,
+   "written": "2026-10-06",
+   "status": "exact"
+  },
+  {
+   "session": "2026-10-06",
+   "symbol": "HDFCBANK.NS",
+   "gap": 0.0,
+   "written": "2026-10-06",
+   "status": "exact"
+  },
+  {
+   "session": "2026-10-06",
+   "symbol": "ICICIBANK.NS",
+   "gap": 0.0,
+   "written": "2026-10-06",
+   "status": "exact"
+  },
+  {
+   "session": "2026-10-06",
+   "symbol": "PETRONET.NS",
+   "gap": 0.0,
+   "written": "2026-10-06",
+   "status": "exact"
+  },
+  {
+   "session": "2026-10-06",
+   "symbol": "IOC.NS",
+   "gap": 0.0,
+   "written": "2026-10-06",
+   "status": "exact"
+  },
+  {
+   "session": "2026-10-06",
+   "symbol": "ITC.NS",
+   "gap": 0.0,
+   "written": "2026-10-06",
+   "status": "exact"
+  },
+  {
+   "session": "2026-10-07",
+   "symbol": "HDFCBANK.NS",
+   "gap": 0.0,
+   "written": "2026-10-07",
+   "status": "exact"
+  },
+  {
+   "session": "2026-10-07",
+   "symbol": "ICICIBANK.NS",
+   "gap": 0.0,
+   "written": "2026-10-07",
+   "status": "exact"
+  },
+  {
+   "session": "2026-10-07",
+   "symbol": "PETRONET.NS",
+   "gap": 0.0,
+   "written": "2026-10-07",
+   "status": "exact"
+  },
+  {
+   "session": "2026-10-07",
+   "symbol": "IOC.NS",
+   "gap": 0.0,
+   "written": "2026-10-07",
+   "status": "exact"
+  },
+  {
+   "session": "2026-10-07",
+   "symbol": "ITC.NS",
+   "gap": 0.0,
+   "written": "2026-10-07",
+   "status": "exact"
+  },
+  {
+   "session": "2026-10-08",
+   "symbol": "HDFCBANK.NS",
+   "gap": 0.0,
+   "written": "2026-10-08",
+   "status": "exact"
+  },
+  {
+   "session": "2026-10-08",
+   "symbol": "ICICIBANK.NS",
+   "gap": 0.0,
+   "written": "2026-10-08",
+   "status": "exact"
+  },
+  {
+   "session": "2026-10-08",
+   "symbol": "PETRONET.NS",
+   "gap": 0.0,
+   "written": "2026-10-08",
+   "status": "exact"
+  },
+  {
+   "session": "2026-10-08",
+   "symbol": "IOC.NS",
+   "gap": 0.0,
+   "written": "2026-10-08",
+   "status": "exact"
+  },
+  {
+   "session": "2026-10-08",
+   "symbol": "ITC.NS",
+   "gap": 0.0,
+   "written": "2026-10-08",
+   "status": "exact"
+  },
+  {
+   "session": "2026-10-09",
+   "symbol": "HDFCBANK.NS",
+   "gap": 0.0,
+   "written": "2026-10-09",
+   "status": "exact"
+  },
+  {
+   "session": "2026-10-09",
+   "symbol": "ICICIBANK.NS",
+   "gap": 0.0,
+   "written": "2026-10-09",
+   "status": "exact"
+  },
+  {
+   "session": "2026-10-09",
+   "symbol": "PETRONET.NS",
+   "gap": 0.0,
+   "written": "2026-10-09",
+   "status": "exact"
+  },
+  {
+   "session": "2026-10-09",
+   "symbol": "IOC.NS",
+   "gap": 0.0,
+   "written": "2026-10-09",
+   "status": "exact"
+  },
+  {
+   "session": "2026-10-09",
+   "symbol": "ITC.NS",
+   "gap": 0.0,
+   "written": "2026-10-09",
+   "status": "exact"
+  },
+  {
+   "session": "2026-10-12",
+   "symbol": "HDFCBANK.NS",
+   "gap": 0.0,
+   "written": "2026-10-14",
+   "status": "exact"
+  },
+  {
+   "session": "2026-10-12",
+   "symbol": "ICICIBANK.NS",
+   "gap": 0.0,
+   "written": "2026-10-14",
+   "status": "exact"
+  },
+  {
+   "session": "2026-10-12",
+   "symbol": "PETRONET.NS",
+   "gap": 0.0,
+   "written": "2026-10-14",
+   "status": "exact"
+  },
+  {
+   "session": "2026-10-12",
+   "symbol": "IOC.NS",
+   "gap": 0.0,
+   "written": "2026-10-14",
+   "status": "exact"
+  },
+  {
+   "session": "2026-10-12",
+   "symbol": "ITC.NS",
+   "gap": 0.0,
+   "written": "2026-10-14",
+   "status": "exact"
+  },
+  {
+   "session": "2026-10-13",
+   "symbol": "HDFCBANK.NS",
+   "gap": 0.0,
+   "written": "2026-10-14",
+   "status": "exact"
+  },
+  {
+   "session": "2026-10-13",
+   "symbol": "ICICIBANK.NS",
+   "gap": 0.0,
+   "written": "2026-10-14",
+   "status": "exact"
+  },
+  {
+   "session": "2026-10-13",
+   "symbol": "PETRONET.NS",
+   "gap": 0.0,
+   "written": "2026-10-14",
+   "status": "exact"
+  },
+  {
+   "session": "2026-10-13",
+   "symbol": "IOC.NS",
+   "gap": 0.0,
+   "written": "2026-10-14",
+   "status": "exact"
+  },
+  {
+   "session": "2026-10-13",
+   "symbol": "ITC.NS",
+   "gap": 0.0,
+   "written": "2026-10-14",
+   "status": "exact"
+  },
+  {
+   "session": "2026-10-14",
+   "symbol": "HDFCBANK.NS",
+   "gap": 0.0,
+   "written": "2026-10-14",
+   "status": "exact"
+  },
+  {
+   "session": "2026-10-14",
+   "symbol": "ICICIBANK.NS",
+   "gap": 0.0,
+   "written": "2026-10-14",
+   "status": "exact"
+  },
+  {
+   "session": "2026-10-14",
+   "symbol": "PETRONET.NS",
+   "gap": 0.0,
+   "written": "2026-10-14",
+   "status": "exact"
+  },
+  {
+   "session": "2026-10-14",
+   "symbol": "IOC.NS",
+   "gap": 0.0,
+   "written": "2026-10-14",
+   "status": "exact"
+  },
+  {
+   "session": "2026-10-14",
+   "symbol": "ITC.NS",
+   "gap": 0.0,
+   "written": "2026-10-14",
+   "status": "exact"
+  },
+  {
+   "session": "2026-10-15",
+   "symbol": "HDFCBANK.NS",
+   "gap": 0.0,
+   "written": "2026-10-15",
+   "status": "exact"
+  },
+  {
+   "session": "2026-10-15",
+   "symbol": "ICICIBANK.NS",
+   "gap": 0.0,
+   "written": "2026-10-15",
+   "status": "exact"
+  },
+  {
+   "session": "2026-10-15",
+   "symbol": "PETRONET.NS",
+   "gap": 0.0,
+   "written": "2026-10-15",
+   "status": "exact"
+  },
+  {
+   "session": "2026-10-15",
+   "symbol": "IOC.NS",
+   "gap": 0.0,
+   "written": "2026-10-15",
+   "status": "exact"
+  },
+  {
+   "session": "2026-10-15",
+   "symbol": "ITC.NS",
+   "gap": 0.0,
+   "written": "2026-10-15",
+   "status": "exact"
+  },
+  {
+   "session": "2026-10-16",
+   "symbol": "HDFCBANK.NS",
+   "gap": 0.0,
+   "written": "2026-10-16",
+   "status": "exact"
+  },
+  {
+   "session": "2026-10-16",
+   "symbol": "ICICIBANK.NS",
+   "gap": 0.0,
+   "written": "2026-10-16",
+   "status": "exact"
+  },
+  {
+   "session": "2026-10-16",
+   "symbol": "PETRONET.NS",
+   "gap": 0.0,
+   "written": "2026-10-16",
+   "status": "exact"
+  },
+  {
+   "session": "2026-10-16",
+   "symbol": "IOC.NS",
+   "gap": 0.0,
+   "written": "2026-10-16",
+   "status": "exact"
+  },
+  {
+   "session": "2026-10-16",
+   "symbol": "ITC.NS",
+   "gap": 0.0,
+   "written": "2026-10-16",
+   "status": "exact"
+  },
+  {
+   "session": "2026-10-19",
+   "symbol": "HDFCBANK.NS",
+   "gap": 0.0,
+   "written": "2026-10-19",
+   "status": "exact"
+  },
+  {
+   "session": "2026-10-19",
+   "symbol": "ICICIBANK.NS",
+   "gap": 0.0,
+   "written": "2026-10-19",
+   "status": "exact"
+  },
+  {
+   "session": "2026-10-19",
+   "symbol": "PETRONET.NS",
+   "gap": 0.0,
+   "written": "2026-10-19",
+   "status": "exact"
+  },
+  {
+   "session": "2026-10-19",
+   "symbol": "IOC.NS",
+   "gap": 0.0,
+   "written": "2026-10-19",
+   "status": "exact"
+  },
+  {
+   "session": "2026-10-19",
+   "symbol": "ITC.NS",
+   "gap": 0.0,
+   "written": "2026-10-19",
+   "status": "exact"
+  },
+  {
+   "session": "2026-10-21",
+   "symbol": "HDFCBANK.NS",
+   "gap": 0.0,
+   "written": "2026-10-21",
+   "status": "exact"
+  },
+  {
+   "session": "2026-10-21",
+   "symbol": "ICICIBANK.NS",
+   "gap": 0.0,
+   "written": "2026-10-21",
+   "status": "exact"
+  },
+  {
+   "session": "2026-10-21",
+   "symbol": "PETRONET.NS",
+   "gap": 0.0,
+   "written": "2026-10-21",
+   "status": "exact"
+  },
+  {
+   "session": "2026-10-21",
+   "symbol": "IOC.NS",
+   "gap": 0.0,
+   "written": "2026-10-21",
+   "status": "exact"
+  },
+  {
+   "session": "2026-10-21",
+   "symbol": "ITC.NS",
+   "gap": 0.0,
+   "written": "2026-10-21",
+   "status": "exact"
+  },
+  {
+   "session": "2026-10-22",
+   "symbol": "HDFCBANK.NS",
+   "gap": 0.0,
+   "written": "2026-10-22",
+   "status": "exact"
+  },
+  {
+   "session": "2026-10-22",
+   "symbol": "ICICIBANK.NS",
+   "gap": 0.0,
+   "written": "2026-10-22",
+   "status": "exact"
+  },
+  {
+   "session": "2026-10-22",
+   "symbol": "PETRONET.NS",
+   "gap": 0.0,
+   "written": "2026-10-22",
+   "status": "exact"
+  },
+  {
+   "session": "2026-10-22",
+   "symbol": "IOC.NS",
+   "gap": 0.0,
+   "written": "2026-10-22",
+   "status": "exact"
+  },
+  {
+   "session": "2026-10-22",
+   "symbol": "ITC.NS",
+   "gap": 0.0,
+   "written": "2026-10-22",
+   "status": "exact"
+  },
+  {
+   "session": "2026-10-23",
+   "symbol": "HDFCBANK.NS",
+   "gap": 0.0,
+   "written": "2026-10-23",
+   "status": "exact"
+  },
+  {
+   "session": "2026-10-23",
+   "symbol": "ICICIBANK.NS",
+   "gap": 0.0,
+   "written": "2026-10-23",
+   "status": "exact"
+  },
+  {
+   "session": "2026-10-23",
+   "symbol": "PETRONET.NS",
+   "gap": 0.0,
+   "written": "2026-10-23",
+   "status": "exact"
+  },
+  {
+   "session": "2026-10-23",
+   "symbol": "IOC.NS",
+   "gap": 0.0,
+   "written": "2026-10-23",
+   "status": "exact"
+  },
+  {
+   "session": "2026-10-23",
+   "symbol": "ITC.NS",
+   "gap": 0.0,
+   "written": "2026-10-23",
+   "status": "exact"
+  },
+  {
+   "session": "2026-10-26",
+   "symbol": "HDFCBANK.NS",
+   "gap": 0.0,
+   "written": "2026-10-26",
+   "status": "exact"
+  },
+  {
+   "session": "2026-10-26",
+   "symbol": "ICICIBANK.NS",
+   "gap": 0.0,
+   "written": "2026-10-26",
+   "status": "exact"
+  },
+  {
+   "session": "2026-10-26",
+   "symbol": "PETRONET.NS",
+   "gap": 0.0,
+   "written": "2026-10-26",
+   "status": "exact"
+  },
+  {
+   "session": "2026-10-26",
+   "symbol": "IOC.NS",
+   "gap": 0.0,
+   "written": "2026-10-26",
+   "status": "exact"
+  },
+  {
+   "session": "2026-10-26",
+   "symbol": "ITC.NS",
+   "gap": 0.0,
+   "written": "2026-10-26",
+   "status": "exact"
+  },
+  {
+   "session": "2026-10-27",
+   "symbol": "HDFCBANK.NS",
+   "gap": 0.0,
+   "written": "2026-10-27",
+   "status": "exact"
+  },
+  {
+   "session": "2026-10-27",
+   "symbol": "ICICIBANK.NS",
+   "gap": 0.0,
+   "written": "2026-10-27",
+   "status": "exact"
+  },
+  {
+   "session": "2026-10-27",
+   "symbol": "PETRONET.NS",
+   "gap": 0.0,
+   "written": "2026-10-27",
+   "status": "exact"
+  },
+  {
+   "session": "2026-10-27",
+   "symbol": "IOC.NS",
+   "gap": 0.0,
+   "written": "2026-10-27",
+   "status": "exact"
+  },
+  {
+   "session": "2026-10-27",
+   "symbol": "ITC.NS",
+   "gap": 0.0,
+   "written": "2026-10-27",
+   "status": "exact"
+  },
+  {
+   "session": "2026-10-28",
+   "symbol": "HDFCBANK.NS",
+   "gap": 0.0,
+   "written": "2026-10-28",
+   "status": "exact"
+  },
+  {
+   "session": "2026-10-28",
+   "symbol": "ICICIBANK.NS",
+   "gap": 0.0,
+   "written": "2026-10-28",
+   "status": "exact"
+  },
+  {
+   "session": "2026-10-28",
+   "symbol": "PETRONET.NS",
+   "gap": 0.0,
+   "written": "2026-10-28",
+   "status": "exact"
+  },
+  {
+   "session": "2026-10-28",
+   "symbol": "IOC.NS",
+   "gap": 0.0,
+   "written": "2026-10-28",
+   "status": "exact"
+  },
+  {
+   "session": "2026-10-28",
+   "symbol": "ITC.NS",
+   "gap": 0.0,
+   "written": "2026-10-28",
+   "status": "exact"
+  },
+  {
+   "session": "2026-10-29",
+   "symbol": "HDFCBANK.NS",
+   "gap": 0.0,
+   "written": "2026-10-29",
+   "status": "exact"
+  },
+  {
+   "session": "2026-10-29",
+   "symbol": "ICICIBANK.NS",
+   "gap": 0.0,
+   "written": "2026-10-29",
+   "status": "exact"
+  },
+  {
+   "session": "2026-10-29",
+   "symbol": "PETRONET.NS",
+   "gap": 0.0,
+   "written": "2026-10-29",
+   "status": "exact"
+  },
+  {
+   "session": "2026-10-29",
+   "symbol": "IOC.NS",
+   "gap": 0.0,
+   "written": "2026-10-29",
+   "status": "exact"
+  },
+  {
+   "session": "2026-10-29",
+   "symbol": "ITC.NS",
+   "gap": 0.0,
+   "written": "2026-10-29",
+   "status": "exact"
+  },
+  {
+   "session": "2026-10-30",
+   "symbol": "HDFCBANK.NS",
+   "gap": 0.0,
+   "written": "2026-10-30",
+   "status": "exact"
+  },
+  {
+   "session": "2026-10-30",
+   "symbol": "ICICIBANK.NS",
+   "gap": 0.0,
+   "written": "2026-10-30",
+   "status": "exact"
+  },
+  {
+   "session": "2026-10-30",
+   "symbol": "PETRONET.NS",
+   "gap": 0.0,
+   "written": "2026-10-30",
+   "status": "exact"
+  },
+  {
+   "session": "2026-10-30",
+   "symbol": "IOC.NS",
+   "gap": 0.0,
+   "written": "2026-10-30",
+   "status": "exact"
+  },
+  {
+   "session": "2026-10-30",
+   "symbol": "ITC.NS",
+   "gap": 0.0,
+   "written": "2026-10-30",
+   "status": "exact"
+  },
+  {
+   "session": "2026-11-02",
+   "symbol": "HDFCBANK.NS",
+   "gap": 0.0,
+   "written": "2026-11-03",
+   "status": "exact"
+  },
+  {
+   "session": "2026-11-02",
+   "symbol": "ICICIBANK.NS",
+   "gap": 0.0,
+   "written": "2026-11-03",
+   "status": "exact"
+  },
+  {
+   "session": "2026-11-02",
+   "symbol": "PETRONET.NS",
+   "gap": 0.0,
+   "written": "2026-11-03",
+   "status": "exact"
+  },
+  {
+   "session": "2026-11-02",
+   "symbol": "IOC.NS",
+   "gap": 0.0,
+   "written": "2026-11-03",
+   "status": "exact"
+  },
+  {
+   "session": "2026-11-02",
+   "symbol": "ITC.NS",
+   "gap": 0.0,
+   "written": "2026-11-03",
+   "status": "exact"
+  },
+  {
+   "session": "2026-11-03",
+   "symbol": "HDFCBANK.NS",
+   "gap": 0.0,
+   "written": "2026-11-03",
+   "status": "exact"
+  },
+  {
+   "session": "2026-11-03",
+   "symbol": "ICICIBANK.NS",
+   "gap": 0.0,
+   "written": "2026-11-03",
+   "status": "exact"
+  },
+  {
+   "session": "2026-11-03",
+   "symbol": "PETRONET.NS",
+   "gap": 0.0,
+   "written": "2026-11-03",
+   "status": "exact"
+  },
+  {
+   "session": "2026-11-03",
+   "symbol": "IOC.NS",
+   "gap": 0.0,
+   "written": "2026-11-03",
+   "status": "exact"
+  },
+  {
+   "session": "2026-11-03",
+   "symbol": "ITC.NS",
+   "gap": 0.0,
+   "written": "2026-11-03",
+   "status": "exact"
+  },
+  {
+   "session": "2026-11-04",
+   "symbol": "HDFCBANK.NS",
+   "gap": 0.0,
+   "written": "2026-11-04",
+   "status": "exact"
+  },
+  {
+   "session": "2026-11-04",
+   "symbol": "ICICIBANK.NS",
+   "gap": 0.0,
+   "written": "2026-11-04",
+   "status": "exact"
+  },
+  {
+   "session": "2026-11-04",
+   "symbol": "PETRONET.NS",
+   "gap": 0.0,
+   "written": "2026-11-04",
+   "status": "exact"
+  },
+  {
+   "session": "2026-11-04",
+   "symbol": "IOC.NS",
+   "gap": 0.0,
+   "written": "2026-11-04",
+   "status": "exact"
+  },
+  {
+   "session": "2026-11-04",
+   "symbol": "ITC.NS",
+   "gap": 0.0,
+   "written": "2026-11-04",
+   "status": "exact"
+  },
+  {
+   "session": "2026-11-05",
+   "symbol": "HDFCBANK.NS",
+   "gap": 0.0,
+   "written": "2026-11-05",
+   "status": "exact"
+  },
+  {
+   "session": "2026-11-05",
+   "symbol": "ICICIBANK.NS",
+   "gap": 0.0,
+   "written": "2026-11-05",
+   "status": "exact"
+  },
+  {
+   "session": "2026-11-05",
+   "symbol": "PETRONET.NS",
+   "gap": 0.0,
+   "written": "2026-11-05",
+   "status": "exact"
+  },
+  {
+   "session": "2026-11-05",
+   "symbol": "IOC.NS",
+   "gap": 0.0,
+   "written": "2026-11-05",
+   "status": "exact"
+  },
+  {
+   "session": "2026-11-05",
+   "symbol": "ITC.NS",
+   "gap": 0.0,
+   "written": "2026-11-05",
+   "status": "exact"
+  },
+  {
+   "session": "2026-11-06",
+   "symbol": "HDFCBANK.NS",
+   "gap": 0.0,
+   "written": "2026-11-06",
+   "status": "exact"
+  },
+  {
+   "session": "2026-11-06",
+   "symbol": "ICICIBANK.NS",
+   "gap": 0.0,
+   "written": "2026-11-06",
+   "status": "exact"
+  },
+  {
+   "session": "2026-11-06",
+   "symbol": "PETRONET.NS",
+   "gap": 0.0,
+   "written": "2026-11-06",
+   "status": "exact"
+  },
+  {
+   "session": "2026-11-06",
+   "symbol": "IOC.NS",
+   "gap": 0.0,
+   "written": "2026-11-06",
+   "status": "exact"
+  },
+  {
+   "session": "2026-11-06",
+   "symbol": "ITC.NS",
+   "gap": 0.0,
+   "written": "2026-11-06",
+   "status": "exact"
+  },
+  {
+   "session": "2026-11-09",
+   "symbol": "HDFCBANK.NS",
+   "gap": 0.0,
+   "written": "2026-11-09",
+   "status": "exact"
+  },
+  {
+   "session": "2026-11-09",
+   "symbol": "ICICIBANK.NS",
+   "gap": 0.0,
+   "written": "2026-11-09",
+   "status": "exact"
+  },
+  {
+   "session": "2026-11-09",
+   "symbol": "PETRONET.NS",
+   "gap": 0.0,
+   "written": "2026-11-09",
+   "status": "exact"
+  },
+  {
+   "session": "2026-11-09",
+   "symbol": "IOC.NS",
+   "gap": 0.0,
+   "written": "2026-11-09",
+   "status": "exact"
+  },
+  {
+   "session": "2026-11-09",
+   "symbol": "ITC.NS",
+   "gap": 0.0,
+   "written": "2026-11-09",
+   "status": "exact"
+  },
+  {
+   "session": "2026-11-11",
+   "symbol": "HDFCBANK.NS",
+   "gap": 0.0,
+   "written": "2026-11-11",
+   "status": "exact"
+  },
+  {
+   "session": "2026-11-11",
+   "symbol": "ICICIBANK.NS",
+   "gap": 0.0,
+   "written": "2026-11-11",
+   "status": "exact"
+  },
+  {
+   "session": "2026-11-11",
+   "symbol": "PETRONET.NS",
+   "gap": 0.0,
+   "written": "2026-11-11",
+   "status": "exact"
+  },
+  {
+   "session": "2026-11-11",
+   "symbol": "IOC.NS",
+   "gap": 0.0,
+   "written": "2026-11-11",
+   "status": "exact"
+  },
+  {
+   "session": "2026-11-11",
+   "symbol": "ITC.NS",
+   "gap": 0.0,
+   "written": "2026-11-11",
+   "status": "exact"
+  },
+  {
+   "session": "2026-11-12",
+   "symbol": "HDFCBANK.NS",
+   "gap": 0.0,
+   "written": "2026-11-12",
+   "status": "exact"
+  },
+  {
+   "session": "2026-11-12",
+   "symbol": "ICICIBANK.NS",
+   "gap": 0.0,
+   "written": "2026-11-12",
+   "status": "exact"
+  },
+  {
+   "session": "2026-11-12",
+   "symbol": "PETRONET.NS",
+   "gap": 0.0,
+   "written": "2026-11-12",
+   "status": "exact"
+  },
+  {
+   "session": "2026-11-12",
+   "symbol": "IOC.NS",
+   "gap": 0.0,
+   "written": "2026-11-12",
+   "status": "exact"
+  },
+  {
+   "session": "2026-11-12",
+   "symbol": "ITC.NS",
+   "gap": 0.0,
+   "written": "2026-11-12",
+   "status": "exact"
+  },
+  {
+   "session": "2026-11-13",
+   "symbol": "HDFCBANK.NS",
+   "gap": 0.0,
+   "written": "2026-11-13",
+   "status": "exact"
+  },
+  {
+   "session": "2026-11-13",
+   "symbol": "ICICIBANK.NS",
+   "gap": 0.0,
+   "written": "2026-11-13",
+   "status": "exact"
+  },
+  {
+   "session": "2026-11-13",
+   "symbol": "PETRONET.NS",
+   "gap": 0.0,
+   "written": "2026-11-13",
+   "status": "exact"
+  },
+  {
+   "session": "2026-11-13",
+   "symbol": "IOC.NS",
+   "gap": 0.0,
+   "written": "2026-11-13",
+   "status": "exact"
+  },
+  {
+   "session": "2026-11-13",
+   "symbol": "ITC.NS",
+   "gap": 0.0,
+   "written": "2026-11-13",
+   "status": "exact"
+  },
+  {
+   "session": "2026-11-16",
+   "symbol": "HDFCBANK.NS",
+   "gap": 0.0,
+   "written": "2026-11-17",
+   "status": "exact"
+  },
+  {
+   "session": "2026-11-16",
+   "symbol": "ICICIBANK.NS",
+   "gap": 0.0,
+   "written": "2026-11-17",
+   "status": "exact"
+  },
+  {
+   "session": "2026-11-16",
+   "symbol": "PETRONET.NS",
+   "gap": 0.0,
+   "written": "2026-11-17",
+   "status": "exact"
+  },
+  {
+   "session": "2026-11-16",
+   "symbol": "IOC.NS",
+   "gap": 0.0,
+   "written": "2026-11-17",
+   "status": "exact"
+  },
+  {
+   "session": "2026-11-16",
+   "symbol": "ITC.NS",
+   "gap": 0.0,
+   "written": "2026-11-17",
+   "status": "exact"
+  },
+  {
+   "session": "2026-11-17",
+   "symbol": "HDFCBANK.NS",
+   "gap": 0.0,
+   "written": "2026-11-17",
+   "status": "exact"
+  },
+  {
+   "session": "2026-11-17",
+   "symbol": "ICICIBANK.NS",
+   "gap": 0.0,
+   "written": "2026-11-17",
+   "status": "exact"
+  },
+  {
+   "session": "2026-11-17",
+   "symbol": "PETRONET.NS",
+   "gap": 0.0,
+   "written": "2026-11-17",
+   "status": "exact"
+  },
+  {
+   "session": "2026-11-17",
+   "symbol": "IOC.NS",
+   "gap": 0.0,
+   "written": "2026-11-17",
+   "status": "exact"
+  },
+  {
+   "session": "2026-11-17",
+   "symbol": "ITC.NS",
+   "gap": 0.0,
+   "written": "2026-11-17",
+   "status": "exact"
+  },
+  {
+   "session": "2026-11-18",
+   "symbol": "HDFCBANK.NS",
+   "gap": 0.0,
+   "written": "2026-11-18",
+   "status": "exact"
+  },
+  {
+   "session": "2026-11-18",
+   "symbol": "ICICIBANK.NS",
+   "gap": 0.0,
+   "written": "2026-11-18",
+   "status": "exact"
+  },
+  {
+   "session": "2026-11-18",
+   "symbol": "PETRONET.NS",
+   "gap": 0.0,
+   "written": "2026-11-18",
+   "status": "exact"
+  },
+  {
+   "session": "2026-11-18",
+   "symbol": "IOC.NS",
+   "gap": 0.0,
+   "written": "2026-11-18",
+   "status": "exact"
+  },
+  {
+   "session": "2026-11-18",
+   "symbol": "ITC.NS",
+   "gap": 0.0,
+   "written": "2026-11-18",
+   "status": "exact"
+  },
+  {
+   "session": "2026-11-19",
+   "symbol": "HDFCBANK.NS",
+   "gap": 0.0,
+   "written": "2026-11-19",
+   "status": "exact"
+  },
+  {
+   "session": "2026-11-19",
+   "symbol": "ICICIBANK.NS",
+   "gap": 0.0,
+   "written": "2026-11-19",
+   "status": "exact"
+  },
+  {
+   "session": "2026-11-19",
+   "symbol": "PETRONET.NS",
+   "gap": 0.0,
+   "written": "2026-11-19",
+   "status": "exact"
+  },
+  {
+   "session": "2026-11-19",
+   "symbol": "IOC.NS",
+   "gap": 0.0,
+   "written": "2026-11-19",
+   "status": "exact"
+  },
+  {
+   "session": "2026-11-19",
+   "symbol": "ITC.NS",
+   "gap": 0.0,
+   "written": "2026-11-19",
+   "status": "exact"
+  },
+  {
+   "session": "2026-11-20",
+   "symbol": "HDFCBANK.NS",
+   "gap": 0.0,
+   "written": "2026-11-20",
+   "status": "exact"
+  },
+  {
+   "session": "2026-11-20",
+   "symbol": "ICICIBANK.NS",
+   "gap": 0.0,
+   "written": "2026-11-20",
+   "status": "exact"
+  },
+  {
+   "session": "2026-11-20",
+   "symbol": "PETRONET.NS",
+   "gap": 0.0,
+   "written": "2026-11-20",
+   "status": "exact"
+  },
+  {
+   "session": "2026-11-20",
+   "symbol": "IOC.NS",
+   "gap": 0.0,
+   "written": "2026-11-20",
+   "status": "exact"
+  },
+  {
+   "session": "2026-11-20",
+   "symbol": "ITC.NS",
+   "gap": 0.0,
+   "written": "2026-11-20",
+   "status": "exact"
+  },
+  {
+   "session": "2026-11-23",
+   "symbol": "HDFCBANK.NS",
+   "gap": 0.0,
+   "written": "2026-11-24",
+   "status": "exact"
+  },
+  {
+   "session": "2026-11-23",
+   "symbol": "ICICIBANK.NS",
+   "gap": 0.0,
+   "written": "2026-11-24",
+   "status": "exact"
+  },
+  {
+   "session": "2026-11-23",
+   "symbol": "PETRONET.NS",
+   "gap": 0.0,
+   "written": "2026-11-24",
+   "status": "exact"
+  },
+  {
+   "session": "2026-11-23",
+   "symbol": "IOC.NS",
+   "gap": 0.0,
+   "written": "2026-11-24",
+   "status": "exact"
+  },
+  {
+   "session": "2026-11-23",
+   "symbol": "ITC.NS",
+   "gap": 0.0,
+   "written": "2026-11-24",
+   "status": "exact"
+  },
+  {
+   "session": "2026-11-25",
+   "symbol": "HDFCBANK.NS",
+   "gap": 0.0,
+   "written": "2026-11-25",
+   "status": "exact"
+  },
+  {
+   "session": "2026-11-25",
+   "symbol": "ICICIBANK.NS",
+   "gap": 0.0,
+   "written": "2026-11-25",
+   "status": "exact"
+  },
+  {
+   "session": "2026-11-25",
+   "symbol": "PETRONET.NS",
+   "gap": 0.0,
+   "written": "2026-11-25",
+   "status": "exact"
+  },
+  {
+   "session": "2026-11-25",
+   "symbol": "IOC.NS",
+   "gap": 0.0,
+   "written": "2026-11-25",
+   "status": "exact"
+  },
+  {
+   "session": "2026-11-25",
+   "symbol": "ITC.NS",
+   "gap": 0.0,
+   "written": "2026-11-25",
+   "status": "exact"
+  },
+  {
+   "session": "2026-11-26",
+   "symbol": "HDFCBANK.NS",
+   "gap": 0.0,
+   "written": "2026-11-26",
+   "status": "exact"
+  },
+  {
+   "session": "2026-11-26",
+   "symbol": "ICICIBANK.NS",
+   "gap": 0.0,
+   "written": "2026-11-26",
+   "status": "exact"
+  },
+  {
+   "session": "2026-11-26",
+   "symbol": "PETRONET.NS",
+   "gap": 0.0,
+   "written": "2026-11-26",
+   "status": "exact"
+  },
+  {
+   "session": "2026-11-26",
+   "symbol": "IOC.NS",
+   "gap": 0.0,
+   "written": "2026-11-26",
+   "status": "exact"
+  },
+  {
+   "session": "2026-11-26",
+   "symbol": "ITC.NS",
+   "gap": 0.0,
+   "written": "2026-11-26",
+   "status": "exact"
+  },
+  {
+   "session": "2026-11-27",
+   "symbol": "HDFCBANK.NS",
+   "gap": 0.0,
+   "written": "2026-11-27",
+   "status": "exact"
+  },
+  {
+   "session": "2026-11-27",
+   "symbol": "ICICIBANK.NS",
+   "gap": 0.0,
+   "written": "2026-11-27",
+   "status": "exact"
+  },
+  {
+   "session": "2026-11-27",
+   "symbol": "PETRONET.NS",
+   "gap": 0.0,
+   "written": "2026-11-27",
+   "status": "exact"
+  },
+  {
+   "session": "2026-11-27",
+   "symbol": "IOC.NS",
+   "gap": 0.0,
+   "written": "2026-11-27",
+   "status": "exact"
+  },
+  {
+   "session": "2026-11-27",
+   "symbol": "ITC.NS",
+   "gap": 0.0,
+   "written": "2026-11-27",
+   "status": "exact"
+  },
+  {
+   "session": "2026-11-30",
+   "symbol": "HDFCBANK.NS",
+   "gap": 0.0,
+   "written": "2026-12-01",
+   "status": "exact"
+  },
+  {
+   "session": "2026-11-30",
+   "symbol": "ICICIBANK.NS",
+   "gap": 0.0,
+   "written": "2026-12-01",
+   "status": "exact"
+  },
+  {
+   "session": "2026-11-30",
+   "symbol": "PETRONET.NS",
+   "gap": 0.207,
+   "written": "2026-12-01",
+   "status": "one_day_old"
+  },
+  {
+   "session": "2026-11-30",
+   "symbol": "IOC.NS",
+   "gap": 0.0,
+   "written": "2026-12-01",
+   "status": "exact"
+  },
+  {
+   "session": "2026-11-30",
+   "symbol": "ITC.NS",
+   "gap": 0.0,
+   "written": "2026-12-01",
+   "status": "exact"
+  },
+  {
+   "session": "2026-12-01",
+   "symbol": "HDFCBANK.NS",
+   "gap": 0.0,
+   "written": "2026-12-02",
+   "status": "exact"
+  },
+  {
+   "session": "2026-12-01",
+   "symbol": "ICICIBANK.NS",
+   "gap": 0.0,
+   "written": "2026-12-02",
+   "status": "exact"
+  },
+  {
+   "session": "2026-12-01",
+   "symbol": "PETRONET.NS",
+   "gap": 0.0,
+   "written": "2026-12-02",
+   "status": "exact"
+  },
+  {
+   "session": "2026-12-01",
+   "symbol": "IOC.NS",
+   "gap": 0.136,
+   "written": "2026-12-02",
+   "status": "one_day_old"
+  },
+  {
+   "session": "2026-12-01",
+   "symbol": "ITC.NS",
+   "gap": 0.0,
+   "written": "2026-12-02",
+   "status": "exact"
+  },
+  {
+   "session": "2026-12-02",
+   "symbol": "HDFCBANK.NS",
+   "gap": 0.0,
+   "written": "2026-12-02",
+   "status": "exact"
+  },
+  {
+   "session": "2026-12-02",
+   "symbol": "ICICIBANK.NS",
+   "gap": 0.0,
+   "written": "2026-12-02",
+   "status": "exact"
+  },
+  {
+   "session": "2026-12-02",
+   "symbol": "PETRONET.NS",
+   "gap": 0.0,
+   "written": "2026-12-02",
+   "status": "exact"
+  },
+  {
+   "session": "2026-12-02",
+   "symbol": "IOC.NS",
+   "gap": 0.0,
+   "written": "2026-12-02",
+   "status": "exact"
+  },
+  {
+   "session": "2026-12-02",
+   "symbol": "ITC.NS",
+   "gap": 0.0,
+   "written": "2026-12-02",
+   "status": "exact"
+  },
+  {
+   "session": "2026-12-03",
+   "symbol": "HDFCBANK.NS",
+   "gap": 0.0,
+   "written": "2026-12-03",
+   "status": "exact"
+  },
+  {
+   "session": "2026-12-03",
+   "symbol": "ICICIBANK.NS",
+   "gap": 0.0,
+   "written": "2026-12-03",
+   "status": "exact"
+  },
+  {
+   "session": "2026-12-03",
+   "symbol": "PETRONET.NS",
+   "gap": 0.0,
+   "written": "2026-12-03",
+   "status": "exact"
+  },
+  {
+   "session": "2026-12-03",
+   "symbol": "IOC.NS",
+   "gap": 0.0,
+   "written": "2026-12-03",
+   "status": "exact"
+  },
+  {
+   "session": "2026-12-03",
+   "symbol": "ITC.NS",
+   "gap": 0.0,
+   "written": "2026-12-03",
+   "status": "exact"
+  },
+  {
+   "session": "2026-12-04",
+   "symbol": "HDFCBANK.NS",
+   "gap": 0.0,
+   "written": "2026-12-04",
+   "status": "exact"
+  },
+  {
+   "session": "2026-12-04",
+   "symbol": "ICICIBANK.NS",
+   "gap": 0.0,
+   "written": "2026-12-04",
+   "status": "exact"
+  },
+  {
+   "session": "2026-12-04",
+   "symbol": "PETRONET.NS",
+   "gap": 0.0,
+   "written": "2026-12-04",
+   "status": "exact"
+  },
+  {
+   "session": "2026-12-04",
+   "symbol": "IOC.NS",
+   "gap": 0.0,
+   "written": "2026-12-04",
+   "status": "exact"
+  },
+  {
+   "session": "2026-12-04",
+   "symbol": "ITC.NS",
+   "gap": 0.0,
+   "written": "2026-12-04",
+   "status": "exact"
+  }
+ ],
  "prices": {
   "compared": 240,
   "largest_relative_gap": 0.02258084570085117,
   "beyond_tolerance": 29
  },
- "verdict": "645 of 720 recorded views are reproduced exactly from prices cut off at their own session (largest gap 0.413); 46 differ by more than 0.02, of which 9 change what the advisor said (silent versus speaking, or the sign); 29 recorded closes differ from the price file by more than 0.5% (largest 2.3%): prices were revised since."
+ "verdict": "645 of 720 recorded views are reproduced exactly from prices cut off at their own session (largest gap 0.413); 46 differ by more than 0.02, of which 9 change what the advisor said (silent versus speaking, or the sign); 2 stock-day(s) that differ are exactly the previous session's views: that day's price had not arrived; 29 recorded closes differ from the price file by more than 0.5% (largest 2.3%): prices were revised since."
 }

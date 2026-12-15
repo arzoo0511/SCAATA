@@ -194,6 +194,7 @@ def test_pages_render_before_the_agent_has_ever_run(monkeypatch, tmp_path):
     monkeypatch.setattr(memory, "MEMORY_PATH", tmp_path / "memory.json")
     monkeypatch.setattr(data, "EVALUATION_PATH", tmp_path / "evaluation.json")
     monkeypatch.setattr(data, "RESULTS", tmp_path)
+    monkeypatch.setattr(data, "RESEARCH", tmp_path)          # no check results yet either
     import scaata.research.director as director
     import scaata.research.registry as registry
 
@@ -205,3 +206,60 @@ def test_pages_render_before_the_agent_has_ever_run(monkeypatch, tmp_path):
     for page in PAGES:
         app = AppTest.from_function(_render, args=(page,), default_timeout=60).run()
         assert not app.exception, (page, [e.value for e in app.exception])
+
+
+def test_the_fall_split_adds_up_to_hansei_and_matches_the_saved_check():
+    mix = data.read_json(data.RESEARCH / "mix_control.json")
+    for span in ("all", "tune", "holdout"):
+        split = data.fall_split(mix, span)
+        assert split["holding"] + split["cash"] + split["advisors"] == pytest.approx(split["hansei"]), span
+        assert split["hansei"] == mix["spans"][span]["lines"]["hansei"]["max_drawdown"]
+    assert data.fall_split(None, "all") is None and data.fall_split(mix, "nonsense") is None
+
+
+def test_the_live_fall_split_comes_from_the_book_and_adds_up():
+    split = data.live_fall_split(_book())
+    assert split["holding"] + split["cash"] + split["advisors"] == pytest.approx(split["hansei"])
+    assert data.live_fall_split(None) is None and data.live_fall_split({"equity_history": []}) is None
+
+
+def test_the_replay_caption_says_when_unmatched_days_were_written_in_one_go():
+    from scaata.dashboard.ui import pages
+
+    def cell(session, written, status):
+        return {"session": session, "symbol": "ITC.NS", "gap": 0.2, "status": status, "written": written}
+
+    batch = {"cells": [cell("2026-09-24", "2026-10-03", "differs"), cell("2026-09-25", "2026-10-03", "differs")]}
+    assert "written in one run on 03 Oct" in pages._peek_words(data.replay_grid(batch), batch)
+    daily = {"cells": [cell("2026-09-24", "2026-09-24", "differs"), cell("2026-09-25", "2026-09-25", "differs")]}
+    assert "one run" not in pages._peek_words(data.replay_grid(daily), daily)
+
+
+def test_the_three_check_charts_draw_from_saved_results_and_from_nothing():
+    mix = data.read_json(data.RESEARCH / "mix_control.json")
+    head = data.read_json(data.RESEARCH / "headroom.json")
+    replay = data.read_json(data.RESEARCH / "live_replay.json")
+    bars = charts.fall_split(data.fall_split(mix, "all"))
+    assert [t.x[0] for t in bars.data] == ["Just holding", "Holding some cash", "The advisors", "HANSEI"]
+    strip = charts.headroom_strip(data.headroom_row(head, "all"))
+    assert len(strip.data) == 6 and len(strip.layout.shapes) == 2        # the random-mix band and the equal line
+    grid = data.replay_grid(replay)
+    assert len(grid) == replay["views_compared"] // 3 and set(grid["status"]) <= set(charts.REPLAY_STATUS)
+    heat = charts.replay_heatmap(grid)
+    assert len(heat.data) == 4 and len(heat.data[0].y) == 5
+    for empty in (charts.fall_split(None), charts.headroom_strip(None), charts.replay_heatmap(data.replay_grid(None))):
+        assert empty.layout.annotations[0].text.startswith("Run `python -m scaata.research")
+
+
+@pytest.mark.parametrize("check", ["fall", "room", "peek"])
+def test_each_check_renders_on_the_evidence_page(check):
+    from streamlit.testing.v1 import AppTest
+
+    app = AppTest.from_function(_render, args=("evidence_page",), default_timeout=60)
+    app.session_state["check_which"] = check
+    app.run()
+    assert not app.exception, [e.value for e in app.exception]
+    text = " ".join(m.value for m in app.markdown)
+    assert "Three checks on the proof" in text
+    expect = {"fall": "come from cash alone", "room": "beats equal trust by", "peek": "rebuilt from prices cut off"}
+    assert expect[check] in text
