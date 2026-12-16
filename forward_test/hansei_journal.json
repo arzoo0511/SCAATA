@@ -15616,5 +15616,331 @@
         ]
       }
     }
+  },
+  {
+    "session": "2026-12-16",
+    "ran_utc": "2026-12-16T13:38:12.870136+00:00",
+    "equity": 10822.89,
+    "benchmark_equity": 11482.55,
+    "filled": [],
+    "decisions": [
+      {
+        "symbol": "HDFCBANK.NS",
+        "score": 0.301,
+        "target_exposure": 1.0,
+        "current_exposure": 0.812,
+        "action": "HOLD",
+        "reasons": [
+          "Holding at 81%: no strong reason to change",
+          "trend supportive (+0.95, trusted 21%)",
+          "momentum supportive (+0.42, trusted 24%)"
+        ],
+        "views": {
+          "trend": 0.946,
+          "volatility": -0.0,
+          "momentum": 0.423,
+          "news": 0.009
+        },
+        "shadow": {
+          "relstr": 0.05,
+          "rebound": 0.0
+        },
+        "value": 1758.0
+      },
+      {
+        "symbol": "ICICIBANK.NS",
+        "score": 0.381,
+        "target_exposure": 1.0,
+        "current_exposure": 0.755,
+        "action": "REBALANCE",
+        "reasons": [
+          "Rebalancing ICICIBANK: underweight at 15% of the book vs 20% target",
+          "momentum supportive (+0.88, trusted 24%)",
+          "trend supportive (+0.98, trusted 21%)"
+        ],
+        "views": {
+          "trend": 0.979,
+          "volatility": -0.759,
+          "momentum": 0.876,
+          "news": 0.271
+        },
+        "shadow": {
+          "relstr": 0.743,
+          "rebound": 0.0
+        },
+        "value": 1633.3
+      },
+      {
+        "symbol": "PETRONET.NS",
+        "score": 0.043,
+        "target_exposure": 1.0,
+        "current_exposure": 0.904,
+        "action": "HOLD",
+        "reasons": [
+          "Holding at 90%: no strong reason to change",
+          "news against (-0.90, trusted 37%)",
+          "trend supportive (+0.96, trusted 21%)"
+        ],
+        "views": {
+          "trend": 0.962,
+          "volatility": -0.068,
+          "momentum": 0.803,
+          "news": -0.901
+        },
+        "shadow": {
+          "relstr": 0.608,
+          "rebound": 0.0
+        },
+        "value": 1957.8
+      },
+      {
+        "symbol": "IOC.NS",
+        "score": 0.269,
+        "target_exposure": 1.0,
+        "current_exposure": 0.991,
+        "action": "HOLD",
+        "reasons": [
+          "Holding at 99%: no strong reason to change",
+          "news supportive (+0.60, trusted 37%)",
+          "trend supportive (+0.16, trusted 21%)"
+        ],
+        "views": {
+          "trend": 0.161,
+          "volatility": -0.0,
+          "momentum": 0.038,
+          "news": 0.604
+        },
+        "shadow": {
+          "relstr": -0.348,
+          "rebound": 0.0
+        },
+        "value": 2144.1
+      },
+      {
+        "symbol": "ITC.NS",
+        "score": 0.152,
+        "target_exposure": 1.0,
+        "current_exposure": 0.828,
+        "action": "HOLD",
+        "reasons": [
+          "Holding at 83%: no strong reason to change",
+          "trend supportive (+0.54, trusted 21%)",
+          "momentum supportive (+0.17, trusted 24%)"
+        ],
+        "views": {
+          "trend": 0.543,
+          "volatility": -0.0,
+          "momentum": 0.165,
+          "news": 0.0
+        },
+        "shadow": {
+          "relstr": -0.231,
+          "rebound": 0.0
+        },
+        "value": 1792.2
+      }
+    ],
+    "weights": {
+      "trend": 0.207,
+      "volatility": 0.1768,
+      "momentum": 0.2414,
+      "news": 0.3748
+    },
+    "lessons_learned": 1,
+    "news": {
+      "HDFCBANK.NS": {
+        "signal": {
+          "score": 0.009,
+          "strength": 1.0,
+          "material_count": 6,
+          "view": 0.009
+        },
+        "top": [
+          {
+            "title": "2026: Surprising departures and unforeseen events reshape HDFC Bank\u2019s legacy",
+            "source": "FlipItMoney",
+            "event": "other",
+            "sentiment": -0.5,
+            "material": 0.7,
+            "published_utc": "2026-12-16T06:07:48+00:00",
+            "count": 1
+          },
+          {
+            "title": "Recalling 2026: Abrupt exits and unexpected events \u2014 a year that defined HDFC Bank",
+            "source": "TradingView",
+            "event": "other",
+            "sentiment": -0.5,
+            "material": 0.7,
+            "published_utc": "2026-12-16T05:41:00+00:00",
+            "count": 1
+          },
+          {
+            "title": "HDFC Bank Limited Announces Appointment of Independent Directors",
+            "source": "Nasdaq",
+            "event": "management",
+            "sentiment": 0.0,
+            "material": 0.6,
+            "published_utc": "2026-12-16T11:59:00+00:00",
+            "count": 9
+          },
+          {
+            "title": "Bernstein sees strong 2027 for Indian banks; HDFC Bank, ICICI Bank top preferred picks \u2013 Check target prices- Moneycontrol.com",
+            "source": "LinkedIn",
+            "event": "other",
+            "sentiment": 0.4,
+            "material": 0.5,
+            "published_utc": "2026-12-16T09:01:39+00:00",
+            "count": 1
+          }
+        ]
+      },
+      "ICICIBANK.NS": {
+        "signal": {
+          "score": 0.271,
+          "strength": 1.0,
+          "material_count": 7,
+          "view": 0.271
+        },
+        "top": [
+          {
+            "title": "Moody's Assigns ICICI Bank First-Time XG Issuer Rating",
+            "source": "marketscreener.com",
+            "event": "rating",
+            "sentiment": 0.9,
+            "material": 0.7,
+            "published_utc": "2026-12-16T05:24:20+00:00",
+            "count": 1
+          },
+          {
+            "title": "Irdai reclassifies Prudential as investor, sets 18-month deadline for ICICI Life stake cut",
+            "source": "Livemint",
+            "event": "deal",
+            "sentiment": -0.2,
+            "material": 0.6,
+            "published_utc": "2026-12-16T13:01:13+00:00",
+            "count": 1
+          },
+          {
+            "title": "ICICI Bank Limited Reports Credit Rating Assignment for Senior Unsecured Floating Rate Notes",
+            "source": "Nasdaq",
+            "event": "rating",
+            "sentiment": 0.9,
+            "material": 0.6,
+            "published_utc": "2026-12-16T02:48:00+00:00",
+            "count": 1
+          },
+          {
+            "title": "ICICI Bank USD 60M Notes Get BBB Rating from S&P Global",
+            "source": "Kalkine India",
+            "event": "rating",
+            "sentiment": 0.8,
+            "material": 0.6,
+            "published_utc": "2026-12-15T15:12:00+00:00",
+            "count": 1
+          }
+        ]
+      },
+      "PETRONET.NS": {
+        "signal": {
+          "score": -0.901,
+          "strength": 1.0,
+          "material_count": 4,
+          "view": -0.901
+        },
+        "top": [
+          {
+            "title": "qatarenergy lng contract cut: India\u2019s supply reduced by",
+            "source": "NewzTodays",
+            "event": "deal",
+            "sentiment": -0.986,
+            "material": 0.9,
+            "published_utc": "2026-12-15T14:39:25+00:00",
+            "count": 26
+          },
+          {
+            "title": "Petronet LNG drops as LNG supplier reduces supply commitment",
+            "source": "Dailyhunt",
+            "event": "other",
+            "sentiment": -1.0,
+            "material": 0.9,
+            "published_utc": "2026-12-15T09:03:35+00:00",
+            "count": 1
+          },
+          {
+            "title": "Petronet LNG Faces Lower Contracted Qatar Gas Deliveries",
+            "source": "Kalkine India",
+            "event": "other",
+            "sentiment": -1.0,
+            "material": 0.8,
+            "published_utc": "2026-12-15T12:10:00+00:00",
+            "count": 1
+          },
+          {
+            "title": "Zee Business. . \u0906\u091c \u0915\u094d\u092f\u094b\u0902 \u0917\u093f\u0930\u0947 Petronet LNG, GAIL?\n\n\u0915\u0924\u0930 \u090f\u0928\u0930\u094d\u091c\u0940 \u0928\u0947 LNG \u0938\u092a\u094d\u0932\u093e\u0908 \u0915\u094d\u092f\u094b\u0902 \u0918\u091f\u093e\u0908?\n\n2027 \u092e\u0947\u0902 \u0915\u0924\u0930 \u090f\u0928\u0930\u094d\u091c\u0940 Petronet \u0915\u0940 LNG \u0938\u092a\u094d\u0932\u093e\u0908 \u092e\u0947\u0902 1/3rd \u0915\u091f\u094c\u0924\u0940 \u0915\u0930\u0947\u0917\u0940\n\n\u0915\u0949\u0928\u094d\u091f\u094d\u0930\u0948\u0915\u094d\u091f \u0908\u092f\u0930 2027 \u0915\u0940 \u0938\u093e\u0932\u093e\u0928\u093e \u0921\u093f\u0932\u0940\u0935\u0930\u0940 \u092a\u094d\u0930\u094b\u0917\u094d\u0930\u093e\u092e \u0915\u0947 \u0924\u0939\u0924 \u0915\u091f\u094c\u0924\u0940\n\n#PetronetLNG #GAIL #QatarEnergy #LNGSupply #GasStocks #NaturalGas #EnergySector #StockMarket #StockInNews",
+            "source": "Facebook",
+            "event": "other",
+            "sentiment": -1.0,
+            "material": 0.8,
+            "published_utc": "2026-12-15T11:56:40+00:00",
+            "count": 1
+          }
+        ]
+      },
+      "IOC.NS": {
+        "signal": {
+          "score": 0.604,
+          "strength": 1.0,
+          "material_count": 4,
+          "view": 0.604
+        },
+        "top": [
+          {
+            "title": "IndianOil Chairman A.S. Sahney Wins Best CEO \u2013 Oil & Gas Award at BT-PwC Awards 2026-27",
+            "source": "Indian Masterminds",
+            "event": "management",
+            "sentiment": 1.0,
+            "material": 0.8,
+            "published_utc": "2026-12-15T21:12:23+00:00",
+            "count": 2
+          },
+          {
+            "title": "Indian Oil Corporation: Sustainable aviation fuel collaboration",
+            "source": "Kalkine India",
+            "event": "other",
+            "sentiment": 1.0,
+            "material": 0.7,
+            "published_utc": "2026-12-15T12:10:00+00:00",
+            "count": 7
+          },
+          {
+            "title": "Indian Oil Corporation Releases Business Responsibility and Sustainability Report for FY 2025-26",
+            "source": "scanx.trade",
+            "event": "other",
+            "sentiment": 0.0,
+            "material": 0.6,
+            "published_utc": "2026-12-15T04:56:53+00:00",
+            "count": 1
+          },
+          {
+            "title": "PSU dividend king: ONGC, BPCL, Indian Oil or Chennai Petro- Which oil & gas PSU pays most, keeps raising dividend?",
+            "source": "Livemint",
+            "event": "payout",
+            "sentiment": 0.0,
+            "material": 0.5,
+            "published_utc": "2026-12-15T11:53:03+00:00",
+            "count": 1
+          }
+        ]
+      },
+      "ITC.NS": {
+        "signal": {
+          "score": 0.0,
+          "strength": 0.0,
+          "material_count": 0,
+          "view": 0.0
+        },
+        "top": []
+      }
+    }
   }
 ]
