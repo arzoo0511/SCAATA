@@ -1,0 +1,102 @@
+{
+  "symbol": "ITC.NS",
+  "date": "2026-12-17",
+  "headlines": [
+    {
+      "title": "It\u2019s All About Taxes For ITC, Say Brokerages",
+      "source": "NDTV Profit",
+      "published_utc": "2026-12-16T20:01:28+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQjkyVnZFTkZieTVQNUdpN19PZ3dELU1IeWljZGM5MTdtTy1rSVpMS3hDdUR0UEpiRFluNmtfNDZvdGFkSEFrLTgta3A2cUVybUYwSlIzT3l1QTNSdURSVnBNRDJrR25YeDhxYWd4bjM4clNPeENKUXc3T0hpZ01vR2ZlbWY2X2RrREtoTGJGZkJBX1hYblEwMER0eGRzSXJUY0pya1JfME9qUzFNQVBVbE5xdjZNU1pK?oc=5",
+      "relevant": true,
+      "sentiment": -0.5,
+      "material": 0.4,
+      "scorer": "openai/gpt-oss-20b",
+      "event": "rating"
+    },
+    {
+      "title": "ITC shareholders approve final dividend, reappoint Hemant Bhargava",
+      "source": "scanx.trade",
+      "published_utc": "2026-12-16T19:13:37+00:00",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNRy1jS2tHNDMyYXkwUW1HNWVPbV9CQ3R6ZE9ja1ltTjMtQ2RpT3A0QUZLdUN0WGRoSkZ4T2hIZEQzYkVhTFlWaDdfWW9XeWd6MU5DMGEwd2FwV2R6SEg0TEgwVnV4TzB6SENyRzU3WUwxY2lRMzhQM1U1UmN1am1tVGx3VUhpOVhGYTBSTkdjdkd0ckNZaDVwZTVXbTVoVW4xRGpzWXVCZHA4Vl9kSjdBbTJ0aU0?oc=5",
+      "relevant": true,
+      "sentiment": 0.5,
+      "material": 0.6,
+      "scorer": "openai/gpt-oss-20b",
+      "event": "payout"
+    },
+    {
+      "title": "Crazy Snacks Ltd Share Price",
+      "source": "Business Today",
+      "published_utc": "2026-12-16T14:36:30+00:00",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5xd2czbzluRi01eGd6RHdxQVFHWGhqUmJNSVdSUl85Nk42Y2JIeXRndFUzZnNTcnFJWHlwd1ZiaGl4b1hWcEN3dUxTZ2l5TjFSdmQ5WldsUnAwVGFFRlRlamUxQUtGRnlRcmk2Q1pCcTNNTFN6d2pHeTVuWQ?oc=5",
+      "relevant": false,
+      "sentiment": 0.0,
+      "material": 0.0,
+      "scorer": "openai/gpt-oss-20b",
+      "event": "other"
+    },
+    {
+      "title": "SBI, ICICI Bank, HDFC Bank, Axis Bank: MFs sold bank stocks, bought RIL, TCS, ITC shares in Nov",
+      "source": "IndiaIPO",
+      "published_utc": "2026-12-15T14:33:14+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPTFJNZWdKTWtpYU5rM2gza0o4YWhJaG1zREdGSVlQM3JSc2NTSV81VFZ6YnZFYzZCYkRqdEpFQVQ5YXp2WXZXUWxRakMxZS1nQk54dWtPYWFCS1pRWE5pNkJ3MTBXODM3eDJLeHlJb25IMzVPNzBYUnp3cU5iRk1kX2dldGpzOTBDQ3JoNEp2dGxXRk9pS1NLUjQ2S0VrTUhHTGlVTW1RbTlLam85dnNla1k5dzU0X3BEMUp3R1owRXRWQQ?oc=5",
+      "relevant": false,
+      "sentiment": 0.0,
+      "material": 0.0,
+      "scorer": "openai/gpt-oss-20b",
+      "event": "other"
+    },
+    {
+      "title": "ITC\u2019s Sunfeast Supermilk hosts Chennai panel on native cow milk with Simran",
+      "source": "MediaBrief",
+      "published_utc": "2026-12-15T12:26:50+00:00",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVXdaRGVCdkJBd2tVY2huOThrM25MTUtLS3lBZklGYUUyMDlVUnFKbGZIU1duWVhzcTNMRVlTZWY2M1U1M2Y1Nnk2Y3pYOWdtRUtHRjBJbU9jcTF3TzhhRktPc3I3TnlTeFgzdl9HOU1fR0ZNdGdnMzlkV0RtWlpBQ2g5RlIzakdvV3Q1YjdPbW43bHhSYWZ1MTY0Q3o1YmM?oc=5",
+      "relevant": true,
+      "sentiment": 0.0,
+      "material": 0.2,
+      "scorer": "openai/gpt-oss-20b",
+      "event": "other"
+    },
+    {
+      "title": "ITC\u2019s spices strategy drives farmer gains through technology and traceability systems",
+      "source": "AgroSpectrum India",
+      "published_utc": "2026-12-15T10:37:32+00:00",
+      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNNU1VeWR0OXFCRFh6b3REejZCMVp6cnFaYnRvMmFtN0VlTm1GOHpzdXIzd0JjdTBXRnUzMmhYSFFuRmo1eHFQMWtFaDZvVFhYOWZhaU5wVUpkVDVFdWcwbU5CVThtRHEzbGkyakZFUUlyU2J1TkxQaXMyTGdRTnJuWkJndTVYSTg1SWZFbVZ2Q2xHeElXb2xaSzNxTVR1UDA3WFlwdFFwdEJtcFFyZWhscWRIN29WcThIOVk2eXQzdWZhNXVRaGdZaFdfXzFRUFF3bDhRN3hZMWNYaVk?oc=5",
+      "relevant": true,
+      "sentiment": 0.7,
+      "material": 0.5,
+      "scorer": "openai/gpt-oss-20b",
+      "event": "other"
+    },
+    {
+      "title": "ITC Share Price",
+      "source": "Upstox",
+      "published_utc": "2026-12-15T08:53:26+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5IMkRMcVVlTDVzbjFob3JsSlJPSWdHbFpvZjJyLTlwQnY4ejlneWdlUk01d1VMbnE2ejBSeWNvcXZuMnZWbklIeVM4UU5hcmMwendocGU1UmE1UQ?oc=5",
+      "relevant": false,
+      "sentiment": 0.0,
+      "material": 0.0,
+      "scorer": "openai/gpt-oss-20b",
+      "event": "other"
+    },
+    {
+      "title": "ITC Ltd Completes 11% Happiest Minds Stake Acquisition",
+      "source": "Multibagg AI",
+      "published_utc": "2026-12-14T13:36:52+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPd20xTldTOHRVN0VkNFMwdjZ5MWpuQnN4dWJaSExmLUFMMFBKRDVMNlV2RGN2N3BpSl9sU1dmeUJtQkxoWi03NXAwQnBwbnBCaUxrSEQtNFgzWnBvLUxpQWtCM1ozeThTVjlZdnI3dEo5ODMzOVdoSTN5cEtBYkZLRFQxSUNtUkZwQ3JB?oc=5",
+      "relevant": true,
+      "sentiment": 0.8,
+      "material": 0.7,
+      "scorer": "openai/gpt-oss-20b",
+      "event": "deal"
+    }
+  ],
+  "signal": {
+    "score": 0.296,
+    "strength": 0.6,
+    "material_count": 3,
+    "view": 0.178
+  },
+  "scorer": "openai/gpt-oss-20b",
+  "fetched_utc": "2026-12-17T11:11:45.555937+00:00"
+}

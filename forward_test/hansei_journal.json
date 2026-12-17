@@ -15942,5 +15942,304 @@
         "top": []
       }
     }
+  },
+  {
+    "session": "2026-12-17",
+    "ran_utc": "2026-12-17T11:11:45.558536+00:00",
+    "equity": 10927.88,
+    "benchmark_equity": 11628.98,
+    "filled": [],
+    "decisions": [
+      {
+        "symbol": "HDFCBANK.NS",
+        "score": 0.278,
+        "target_exposure": 1.0,
+        "current_exposure": 0.803,
+        "action": "HOLD",
+        "reasons": [
+          "Holding at 80%: no strong reason to change",
+          "trend supportive (+0.94, trusted 21%)",
+          "momentum supportive (+0.35, trusted 24%)"
+        ],
+        "views": {
+          "trend": 0.943,
+          "volatility": -0.0,
+          "momentum": 0.354,
+          "news": -0.024
+        },
+        "shadow": {
+          "relstr": -0.019,
+          "rebound": 0.0
+        },
+        "value": 1755.0
+      },
+      {
+        "symbol": "ICICIBANK.NS",
+        "score": 0.354,
+        "target_exposure": 1.0,
+        "current_exposure": 0.759,
+        "action": "REBALANCE",
+        "reasons": [
+          "Rebalancing ICICIBANK: underweight at 15% of the book vs 20% target",
+          "momentum supportive (+0.88, trusted 24%)",
+          "trend supportive (+0.99, trusted 21%)"
+        ],
+        "views": {
+          "trend": 0.987,
+          "volatility": -0.771,
+          "momentum": 0.883,
+          "news": 0.176
+        },
+        "shadow": {
+          "relstr": 0.762,
+          "rebound": 0.0
+        },
+        "value": 1659.5
+      },
+      {
+        "symbol": "PETRONET.NS",
+        "score": 0.037,
+        "target_exposure": 1.0,
+        "current_exposure": 0.921,
+        "action": "HOLD",
+        "reasons": [
+          "Holding at 92%: no strong reason to change",
+          "news against (-0.89, trusted 37%)",
+          "trend supportive (+0.98, trusted 21%)"
+        ],
+        "views": {
+          "trend": 0.983,
+          "volatility": -0.174,
+          "momentum": 0.775,
+          "news": -0.887
+        },
+        "shadow": {
+          "relstr": 0.567,
+          "rebound": 0.0
+        },
+        "value": 2013.0
+      },
+      {
+        "symbol": "IOC.NS",
+        "score": 0.2,
+        "target_exposure": 1.0,
+        "current_exposure": 0.977,
+        "action": "HOLD",
+        "reasons": [
+          "Holding at 98%: no strong reason to change",
+          "news supportive (+0.41, trusted 37%)",
+          "trend supportive (+0.13, trusted 21%)"
+        ],
+        "views": {
+          "trend": 0.129,
+          "volatility": -0.0,
+          "momentum": 0.08,
+          "news": 0.413
+        },
+        "shadow": {
+          "relstr": -0.299,
+          "rebound": 0.0
+        },
+        "value": 2136.3
+      },
+      {
+        "symbol": "ITC.NS",
+        "score": 0.225,
+        "target_exposure": 1.0,
+        "current_exposure": 0.836,
+        "action": "HOLD",
+        "reasons": [
+          "Holding at 84%: no strong reason to change",
+          "trend supportive (+0.70, trusted 21%)",
+          "news supportive (+0.18, trusted 37%)"
+        ],
+        "views": {
+          "trend": 0.697,
+          "volatility": -0.0,
+          "momentum": 0.038,
+          "news": 0.178
+        },
+        "shadow": {
+          "relstr": -0.337,
+          "rebound": 0.0
+        },
+        "value": 1826.4
+      }
+    ],
+    "weights": {
+      "trend": 0.2142,
+      "volatility": 0.1742,
+      "momentum": 0.2401,
+      "news": 0.3715
+    },
+    "lessons_learned": 1,
+    "news": {
+      "HDFCBANK.NS": {
+        "signal": {
+          "score": -0.024,
+          "strength": 1.0,
+          "material_count": 0,
+          "view": -0.024
+        },
+        "top": []
+      },
+      "ICICIBANK.NS": {
+        "signal": {
+          "score": 0.176,
+          "strength": 1.0,
+          "material_count": 6,
+          "view": 0.176
+        },
+        "top": [
+          {
+            "title": "Moody's Assigns ICICI Bank First-Time XG Issuer Rating",
+            "source": "marketscreener.com",
+            "event": "rating",
+            "sentiment": 0.7,
+            "material": 0.6,
+            "published_utc": "2026-12-16T05:24:20+00:00",
+            "count": 1
+          },
+          {
+            "title": "Brokerage calls today, December 17: Goldman Sachs lands \u20b9330 above Citi on ICICI Bank",
+            "source": "Business Upturn",
+            "event": "rating",
+            "sentiment": 0.6,
+            "material": 0.5,
+            "published_utc": "2026-12-17T02:55:23+00:00",
+            "count": 1
+          },
+          {
+            "title": "Irdai reclassifies Prudential as investor, sets 18-month deadline for ICICI Life stake cut",
+            "source": "Livemint",
+            "event": "deal",
+            "sentiment": -0.5,
+            "material": 0.5,
+            "published_utc": "2026-12-16T13:01:13+00:00",
+            "count": 1
+          },
+          {
+            "title": "Citi maintains Buy on ICICI Bank with \u20b91,770 target, sees margins rebounding from Q4",
+            "source": "Business Upturn",
+            "event": "results",
+            "sentiment": 0.6,
+            "material": 0.5,
+            "published_utc": "2026-12-16T09:23:35+00:00",
+            "count": 1
+          }
+        ]
+      },
+      "PETRONET.NS": {
+        "signal": {
+          "score": -0.887,
+          "strength": 1.0,
+          "material_count": 4,
+          "view": -0.887
+        },
+        "top": [
+          {
+            "title": "qatarenergy lng contract cut: India\u2019s supply reduced by",
+            "source": "NewzTodays",
+            "event": "deal",
+            "sentiment": -0.934,
+            "material": 0.9,
+            "published_utc": "2026-12-15T14:39:25+00:00",
+            "count": 24
+          },
+          {
+            "title": "Zee Business. . \u0906\u091c \u0915\u094d\u092f\u094b\u0902 \u0917\u093f\u0930\u0947 Petronet LNG, GAIL?\n\n\u0915\u0924\u0930 \u090f\u0928\u0930\u094d\u091c\u0940 \u0928\u0947 LNG \u0938\u092a\u094d\u0932\u093e\u0908 \u0915\u094d\u092f\u094b\u0902 \u0918\u091f\u093e\u0908?\n\n2027 \u092e\u0947\u0902 \u0915\u0924\u0930 \u090f\u0928\u0930\u094d\u091c\u0940 Petronet \u0915\u0940 LNG \u0938\u092a\u094d\u0932\u093e\u0908 \u092e\u0947\u0902 1/3rd \u0915\u091f\u094c\u0924\u0940 \u0915\u0930\u0947\u0917\u0940\n\n\u0915\u0949\u0928\u094d\u091f\u094d\u0930\u0948\u0915\u094d\u091f \u0908\u092f\u0930 2027 \u0915\u0940 \u0938\u093e\u0932\u093e\u0928\u093e \u0921\u093f\u0932\u0940\u0935\u0930\u0940 \u092a\u094d\u0930\u094b\u0917\u094d\u0930\u093e\u092e \u0915\u0947 \u0924\u0939\u0924 \u0915\u091f\u094c\u0924\u0940\n\n#PetronetLNG #GAIL #QatarEnergy #LNGSupply #GasStocks #NaturalGas #EnergySector #StockMarket #StockInNews",
+            "source": "Facebook",
+            "event": "other",
+            "sentiment": -1.0,
+            "material": 0.9,
+            "published_utc": "2026-12-15T11:56:40+00:00",
+            "count": 1
+          },
+          {
+            "title": "Petronet LNG drops as LNG supplier reduces supply commitment",
+            "source": "Dailyhunt",
+            "event": "other",
+            "sentiment": -1.0,
+            "material": 0.9,
+            "published_utc": "2026-12-15T09:03:35+00:00",
+            "count": 1
+          },
+          {
+            "title": "Petronet LNG Faces Lower Contracted Qatar Gas Deliveries",
+            "source": "Kalkine India",
+            "event": "other",
+            "sentiment": -1.0,
+            "material": 0.8,
+            "published_utc": "2026-12-15T12:10:00+00:00",
+            "count": 1
+          }
+        ]
+      },
+      "IOC.NS": {
+        "signal": {
+          "score": 0.413,
+          "strength": 1.0,
+          "material_count": 2,
+          "view": 0.413
+        },
+        "top": [
+          {
+            "title": "Indian Oil Corporation signs landmark agreement for Venezuela's Carabobo 1 Centro Norte block",
+            "source": "Business Upturn",
+            "event": "deal",
+            "sentiment": 0.517,
+            "material": 0.5,
+            "published_utc": "2026-12-17T10:25:49+00:00",
+            "count": 7
+          },
+          {
+            "title": "Indian Oil board to mull interim dividend on December 23; shares decline 14% year-to-date",
+            "source": "Dailyhunt",
+            "event": "payout",
+            "sentiment": 0.5,
+            "material": 0.5,
+            "published_utc": "2026-12-17T10:14:02+00:00",
+            "count": 4
+          }
+        ]
+      },
+      "ITC.NS": {
+        "signal": {
+          "score": 0.296,
+          "strength": 0.6,
+          "material_count": 3,
+          "view": 0.178
+        },
+        "top": [
+          {
+            "title": "ITC Ltd Completes 11% Happiest Minds Stake Acquisition",
+            "source": "Multibagg AI",
+            "event": "deal",
+            "sentiment": 0.8,
+            "material": 0.7,
+            "published_utc": "2026-12-14T13:36:52+00:00",
+            "count": 1
+          },
+          {
+            "title": "ITC shareholders approve final dividend, reappoint Hemant Bhargava",
+            "source": "scanx.trade",
+            "event": "payout",
+            "sentiment": 0.5,
+            "material": 0.6,
+            "published_utc": "2026-12-16T19:13:37+00:00",
+            "count": 1
+          },
+          {
+            "title": "ITC\u2019s spices strategy drives farmer gains through technology and traceability systems",
+            "source": "AgroSpectrum India",
+            "event": "other",
+            "sentiment": 0.7,
+            "material": 0.5,
+            "published_utc": "2026-12-15T10:37:32+00:00",
+            "count": 1
+          }
+        ]
+      }
+    }
   }
 ]
