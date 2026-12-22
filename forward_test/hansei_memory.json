@@ -1,9 +1,9 @@
 {
   "weights": {
-    "trend": 0.2221,
-    "volatility": 0.172,
-    "momentum": 0.2387,
-    "news": 0.3672
+    "trend": 0.2156,
+    "volatility": 0.1757,
+    "momentum": 0.2405,
+    "news": 0.3682
   },
   "observations": [
     {
@@ -2563,7 +2563,8 @@
         "rebound": 0.0
       },
       "close": 846.0,
-      "judged": false
+      "judged": true,
+      "forward_return": 0.0228
     },
     {
       "date": "2026-11-20",
@@ -2577,7 +2578,8 @@
         "rebound": 0.0
       },
       "close": 1640.0,
-      "judged": false
+      "judged": true,
+      "forward_return": -0.0132
     },
     {
       "date": "2026-11-20",
@@ -2591,7 +2593,8 @@
         "rebound": 0.0
       },
       "close": 329.1499938964844,
-      "judged": false
+      "judged": true,
+      "forward_return": 0.0064
     },
     {
       "date": "2026-11-20",
@@ -2605,7 +2608,8 @@
         "rebound": 0.0
       },
       "close": 150.5,
-      "judged": false
+      "judged": true,
+      "forward_return": -0.0469
     },
     {
       "date": "2026-11-20",
@@ -2619,7 +2623,8 @@
         "rebound": 0.0
       },
       "close": 299.1000061035156,
-      "judged": false
+      "judged": true,
+      "forward_return": 0.0026
     },
     {
       "date": "2026-11-23",
@@ -3950,6 +3955,76 @@
       },
       "close": 305.0,
       "judged": false
+    },
+    {
+      "date": "2026-12-21",
+      "symbol": "HDFCBANK.NS",
+      "views": {
+        "trend": 0.925,
+        "volatility": -0.0,
+        "momentum": 0.295,
+        "news": 0.23,
+        "relstr": -0.068,
+        "rebound": 0.0
+      },
+      "close": 868.4500122070312,
+      "judged": false
+    },
+    {
+      "date": "2026-12-21",
+      "symbol": "ICICIBANK.NS",
+      "views": {
+        "trend": 0.974,
+        "volatility": -0.758,
+        "momentum": 0.883,
+        "news": 0.285,
+        "relstr": 0.77,
+        "rebound": 0.0
+      },
+      "close": 1624.4000244140625,
+      "judged": false
+    },
+    {
+      "date": "2026-12-21",
+      "symbol": "PETRONET.NS",
+      "views": {
+        "trend": 0.976,
+        "volatility": -0.23,
+        "momentum": 0.82,
+        "news": 0.0,
+        "relstr": 0.656,
+        "rebound": 0.0
+      },
+      "close": 332.5,
+      "judged": false
+    },
+    {
+      "date": "2026-12-21",
+      "symbol": "IOC.NS",
+      "views": {
+        "trend": 0.292,
+        "volatility": -0.0,
+        "momentum": 0.136,
+        "news": 0.154,
+        "relstr": -0.23,
+        "rebound": 0.0
+      },
+      "close": 144.0,
+      "judged": false
+    },
+    {
+      "date": "2026-12-21",
+      "symbol": "ITC.NS",
+      "views": {
+        "trend": 0.615,
+        "volatility": -0.0,
+        "momentum": 0.222,
+        "news": 0.118,
+        "relstr": -0.145,
+        "rebound": 0.0
+      },
+      "close": 301.0,
+      "judged": false
     }
   ],
   "weight_history": [
@@ -4218,6 +4293,13 @@
       "volatility": 0.172,
       "momentum": 0.2387,
       "news": 0.3672
+    },
+    {
+      "date": "2026-12-21",
+      "trend": 0.2156,
+      "volatility": 0.1757,
+      "momentum": 0.2405,
+      "news": 0.3682
     }
   ],
   "lessons": [
@@ -5229,6 +5311,31 @@
         "PETRONET.NS": 0.0242,
         "IOC.NS": -0.0227,
         "ITC.NS": 0.0096
+      }
+    },
+    {
+      "learned_on": "2026-12-21",
+      "about_day": "2026-11-20",
+      "best": "volatility",
+      "worst": "trend",
+      "weights_before": {
+        "trend": 0.2221,
+        "volatility": 0.172,
+        "momentum": 0.2387,
+        "news": 0.3672
+      },
+      "weights_after": {
+        "trend": 0.2156,
+        "volatility": 0.1757,
+        "momentum": 0.2405,
+        "news": 0.3682
+      },
+      "stocks": {
+        "HDFCBANK.NS": 0.0228,
+        "ICICIBANK.NS": -0.0132,
+        "PETRONET.NS": 0.0064,
+        "IOC.NS": -0.0469,
+        "ITC.NS": 0.0026
       }
     }
   ]

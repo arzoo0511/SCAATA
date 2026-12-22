@@ -1,94 +1,94 @@
 {
-  "as_of": "2026-12-18",
+  "as_of": "2026-12-21",
   "performance": {
-    "sessions": 58,
+    "sessions": 59,
     "first": "2026-09-24",
-    "last": "2026-12-18",
-    "hansei_return": 0.09723799999999994,
-    "hold_return": 0.1652659999999999,
-    "gap": -0.06802799999999998,
+    "last": "2026-12-21",
+    "hansei_return": 0.08607600000000004,
+    "hold_return": 0.15180499999999997,
+    "gap": -0.06572899999999993,
     "hansei_max_drawdown": -0.020474047230953585,
     "hold_max_drawdown": -0.026440999999999937,
     "sessions_ahead": 22,
-    "gap_from_exposure": -0.06713080813455186,
-    "gap_from_selection": -0.0008971918654481215,
-    "average_invested": 0.58247330465886,
+    "gap_from_exposure": -0.06451787330156145,
+    "gap_from_selection": -0.0012111266984384805,
+    "average_invested": 0.5871491288117743,
     "same_exposure_max_drawdown": -0.019126173636285215,
-    "constant_mix_max_drawdown": -0.014480299668968466,
-    "constant_mix_return": 0.09942633426330172,
-    "daily_gap_volatility": 0.004987876377632901,
-    "hansei_volatility": 0.11964653240799543,
-    "hold_volatility": 0.1865109555398079,
-    "volatility_ratio": 0.6414986833438785,
-    "hansei_sharpe": 3.43137710965933,
-    "hansei_sharpe_se": 2.110488321452773,
-    "hold_sharpe": 3.65740526336128,
-    "hold_sharpe_se": 2.113815485276218,
-    "days_observed": 57,
-    "gap_per_year": -0.2627116212136263,
-    "gap_per_year_se": 0.16384377064933595,
-    "gap_t": -1.6034275833158815,
-    "gap_per_year_low": -0.5838454116863248,
-    "gap_per_year_high": 0.058422169259072176
+    "constant_mix_max_drawdown": -0.014611464354837844,
+    "constant_mix_return": 0.09286762935004922,
+    "daily_gap_volatility": 0.004954414949943031,
+    "hansei_volatility": 0.12109859557878844,
+    "hold_volatility": 0.18721967802196202,
+    "volatility_ratio": 0.6468262143073594,
+    "hansei_sharpe": 2.9734766716645424,
+    "hansei_sharpe_se": 2.0861645294922195,
+    "hold_sharpe": 3.318067244617553,
+    "hold_sharpe_se": 2.0906391743291546,
+    "days_observed": 58,
+    "gap_per_year": -0.25222071397310847,
+    "gap_per_year_se": 0.1613355453880073,
+    "gap_t": -1.5633300979429239,
+    "gap_per_year_low": -0.5684383829336028,
+    "gap_per_year_high": 0.06399695498738583
   },
   "advisors": {
     "5_sessions": {
       "trend": {
-        "judged": 256,
-        "hit_rate": 0.5546875,
-        "correlation": -0.05194300398568268
+        "judged": 261,
+        "hit_rate": 0.5478927203065134,
+        "correlation": -0.06849897473643257
       },
       "volatility": {
-        "judged": 110,
-        "hit_rate": 0.3,
-        "correlation": 0.05528602008104827
+        "judged": 111,
+        "hit_rate": 0.3063063063063063,
+        "correlation": 0.055182898696841044
       },
       "momentum": {
-        "judged": 257,
-        "hit_rate": 0.5019455252918288,
-        "correlation": -0.08360435794938412
+        "judged": 261,
+        "hit_rate": 0.4942528735632184,
+        "correlation": -0.10612546836310743
       },
       "news": {
-        "judged": 208,
-        "hit_rate": 0.5288461538461539,
-        "correlation": 0.018371939358398686
+        "judged": 211,
+        "hit_rate": 0.5308056872037915,
+        "correlation": 0.0327321735443918
       },
       "relstr": {
-        "judged": 128,
-        "hit_rate": 0.53125,
-        "correlation": 0.00673921885377483
+        "judged": 132,
+        "hit_rate": 0.5151515151515151,
+        "correlation": -0.01684098945410942
       },
       "rebound": {
         "judged": 2,
         "hit_rate": 1.0,
-        "correlation": 0.21888409413535642
+        "correlation": 0.21857913576896826
       }
     },
     "20_sessions": {
       "trend": {
-        "judged": 184,
-        "hit_rate": 0.5271739130434783,
-        "correlation": -0.15479601659271097
+        "judged": 189,
+        "hit_rate": 0.5291005291005291,
+        "correlation": -0.1893975464260734
       },
       "volatility": {
-        "judged": 75,
-        "hit_rate": 0.09333333333333334,
-        "correlation": -0.04507103543400758
+        "judged": 77,
+        "hit_rate": 0.1038961038961039,
+        "correlation": -0.045135574156529204
       },
       "momentum": {
-        "judged": 187,
-        "hit_rate": 0.47058823529411764,
-        "correlation": -0.13070587445907386
+        "judged": 192,
+        "hit_rate": 0.46875,
+        "correlation": -0.129432951416561
       },
       "news": {
-        "judged": 158,
-        "hit_rate": 0.6835443037974683,
-        "correlation": -0.002162729384957912
+        "judged": 162,
+        "hit_rate": 0.6851851851851852,
+        "correlation": 0.0048086011219804796
       },
       "relstr": {
-        "judged": 59,
-        "hit_rate": 0.4745762711864407,
-        "correlation": 0.07845285507006611
+        "judged": 64,
+        "hit_rate": 0.46875,
+        "correlation": 0.06714749808165302
       },
       "rebound": {
         "judged": 0,
@@ -98,13 +98,13 @@
     }
   },
   "trust": {
-    "trend": 0.2221,
-    "volatility": 0.172,
-    "momentum": 0.2387,
-    "news": 0.3672
+    "trend": 0.2156,
+    "volatility": 0.1757,
+    "momentum": 0.2405,
+    "news": 0.3682
   },
   "health": {
-    "last_session": "2026-12-18",
+    "last_session": "2026-12-21",
     "weekdays_without_a_session": [
       "2026-10-02",
       "2026-10-20",
@@ -344,12 +344,20 @@
       {
         "queued_on": "2026-12-17",
         "symbol": "ICICIBANK.NS"
+      },
+      {
+        "queued_on": "2026-12-18",
+        "symbol": "HDFCBANK.NS"
+      },
+      {
+        "queued_on": "2026-12-18",
+        "symbol": "ICICIBANK.NS"
       }
     ]
   },
   "significance": {
     "backtest_cagr_edge": -0.0070474238977173975,
-    "daily_gap_volatility": 0.004987876377632901
+    "daily_gap_volatility": 0.004954414949943031
   },
   "backtest_reference": {
     "Full period": {

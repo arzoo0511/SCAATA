@@ -16568,5 +16568,322 @@
         ]
       }
     }
+  },
+  {
+    "session": "2026-12-21",
+    "ran_utc": "2026-12-22T09:18:16.178546+00:00",
+    "equity": 10860.76,
+    "benchmark_equity": 11518.05,
+    "filled": [],
+    "decisions": [
+      {
+        "symbol": "HDFCBANK.NS",
+        "score": 0.355,
+        "target_exposure": 1.0,
+        "current_exposure": 0.8,
+        "action": "REBALANCE",
+        "reasons": [
+          "Rebalancing HDFCBANK: underweight at 16% of the book vs 20% target",
+          "trend supportive (+0.93, trusted 22%)",
+          "news supportive (+0.23, trusted 37%)"
+        ],
+        "views": {
+          "trend": 0.925,
+          "volatility": -0.0,
+          "momentum": 0.295,
+          "news": 0.23
+        },
+        "shadow": {
+          "relstr": -0.068,
+          "rebound": 0.0
+        },
+        "value": 1736.9
+      },
+      {
+        "symbol": "ICICIBANK.NS",
+        "score": 0.394,
+        "target_exposure": 1.0,
+        "current_exposure": 0.748,
+        "action": "REBALANCE",
+        "reasons": [
+          "Rebalancing ICICIBANK: underweight at 15% of the book vs 20% target",
+          "momentum supportive (+0.88, trusted 24%)",
+          "trend supportive (+0.97, trusted 22%)"
+        ],
+        "views": {
+          "trend": 0.974,
+          "volatility": -0.758,
+          "momentum": 0.883,
+          "news": 0.285
+        },
+        "shadow": {
+          "relstr": 0.77,
+          "rebound": 0.0
+        },
+        "value": 1624.4
+      },
+      {
+        "symbol": "PETRONET.NS",
+        "score": 0.367,
+        "target_exposure": 1.0,
+        "current_exposure": 0.918,
+        "action": "HOLD",
+        "reasons": [
+          "Holding at 92%: no strong reason to change",
+          "trend supportive (+0.98, trusted 22%)",
+          "momentum supportive (+0.82, trusted 24%)"
+        ],
+        "views": {
+          "trend": 0.976,
+          "volatility": -0.23,
+          "momentum": 0.82,
+          "news": 0.0
+        },
+        "shadow": {
+          "relstr": 0.656,
+          "rebound": 0.0
+        },
+        "value": 1995.0
+      },
+      {
+        "symbol": "IOC.NS",
+        "score": 0.152,
+        "target_exposure": 1.0,
+        "current_exposure": 0.994,
+        "action": "HOLD",
+        "reasons": [
+          "Holding at 99%: no strong reason to change",
+          "trend supportive (+0.29, trusted 22%)",
+          "news supportive (+0.15, trusted 37%)"
+        ],
+        "views": {
+          "trend": 0.292,
+          "volatility": -0.0,
+          "momentum": 0.136,
+          "news": 0.154
+        },
+        "shadow": {
+          "relstr": -0.23,
+          "rebound": 0.0
+        },
+        "value": 2160.0
+      },
+      {
+        "symbol": "ITC.NS",
+        "score": 0.229,
+        "target_exposure": 1.0,
+        "current_exposure": 0.831,
+        "action": "HOLD",
+        "reasons": [
+          "Holding at 83%: no strong reason to change",
+          "trend supportive (+0.61, trusted 22%)",
+          "momentum supportive (+0.22, trusted 24%)"
+        ],
+        "views": {
+          "trend": 0.615,
+          "volatility": -0.0,
+          "momentum": 0.222,
+          "news": 0.118
+        },
+        "shadow": {
+          "relstr": -0.145,
+          "rebound": 0.0
+        },
+        "value": 1806.0
+      }
+    ],
+    "weights": {
+      "trend": 0.2156,
+      "volatility": 0.1757,
+      "momentum": 0.2405,
+      "news": 0.3682
+    },
+    "lessons_learned": 1,
+    "news": {
+      "HDFCBANK.NS": {
+        "signal": {
+          "score": 0.23,
+          "strength": 1.0,
+          "material_count": 5,
+          "view": 0.23
+        },
+        "top": [
+          {
+            "title": "Merger Of HDFC And HDFC Bank Effective From July 1: Chairman Deepak Parekh",
+            "source": "NDTV Profit",
+            "event": "management",
+            "sentiment": 1.0,
+            "material": 1.0,
+            "published_utc": "2026-12-21T16:45:06+00:00",
+            "count": 1
+          },
+          {
+            "title": "HDFC Bank Names Former World Bank CFO Anshula Kant, Two Others As Directors",
+            "source": "TradingView",
+            "event": "other",
+            "sentiment": 0.3,
+            "material": 0.6,
+            "published_utc": "2026-12-21T17:39:02+00:00",
+            "count": 1
+          },
+          {
+            "title": "HDFC Bank Q3 Results: Private lender announces quarterly results date \u2013 Will it consider an interim dividend?",
+            "source": "Zee Business",
+            "event": "results",
+            "sentiment": 0.2,
+            "material": 0.5,
+            "published_utc": "2026-12-21T11:49:32+00:00",
+            "count": 1
+          },
+          {
+            "title": "HDFC Bank Q3 Results: Date, Dividend News, Earnings Call, Share Price History And More",
+            "source": "NDTV Profit",
+            "event": "results",
+            "sentiment": 0.0,
+            "material": 0.5,
+            "published_utc": "2026-12-21T11:46:44+00:00",
+            "count": 1
+          }
+        ]
+      },
+      "ICICIBANK.NS": {
+        "signal": {
+          "score": 0.285,
+          "strength": 1.0,
+          "material_count": 5,
+          "view": 0.285
+        },
+        "top": [
+          {
+            "title": "Weekly Recap: ICICI Bank raises $60 million in debt and raises $3.55 billion via RBI window",
+            "source": "TradingView",
+            "event": "regulation",
+            "sentiment": 0.7,
+            "material": 0.7,
+            "published_utc": "2026-12-21T01:00:00+00:00",
+            "count": 1
+          },
+          {
+            "title": "ICICI Bank Limited completed the issuance of USD 60 million Senior Unsecured Floating Rate Notes",
+            "source": "Nasdaq",
+            "event": "other",
+            "sentiment": 0.6,
+            "material": 0.5,
+            "published_utc": "2026-12-21T11:48:00+00:00",
+            "count": 1
+          },
+          {
+            "title": "IBN: ICICI Bank completes $60M floating rate note issue",
+            "source": "Quantisnow",
+            "event": "other",
+            "sentiment": 0.6,
+            "material": 0.5,
+            "published_utc": "2026-12-21T11:28:35+00:00",
+            "count": 2
+          },
+          {
+            "title": "Odisha commission orders ICICI Bank to release a matured deposit and pay compensation",
+            "source": "NYOOOZ",
+            "event": "other",
+            "sentiment": -0.5,
+            "material": 0.5,
+            "published_utc": "2026-12-20T11:10:43+00:00",
+            "count": 1
+          }
+        ]
+      },
+      "PETRONET.NS": {
+        "signal": {
+          "score": 0.0,
+          "strength": 0.0,
+          "material_count": 0,
+          "view": 0.0
+        },
+        "top": []
+      },
+      "IOC.NS": {
+        "signal": {
+          "score": 0.154,
+          "strength": 1.0,
+          "material_count": 9,
+          "view": 0.154
+        },
+        "top": [
+          {
+            "title": "IOC Q1 net profit slumps 47 pc on lower refinery margins, inventory gains",
+            "source": "ET Auto",
+            "event": "results",
+            "sentiment": -1.0,
+            "material": 0.9,
+            "published_utc": "2026-12-21T13:28:47+00:00",
+            "count": 1
+          },
+          {
+            "title": "Indian Oil FY26 net profit rises to 368B rupees",
+            "source": "scanx.trade",
+            "event": "results",
+            "sentiment": 1.0,
+            "material": 0.9,
+            "published_utc": "2026-12-19T18:18:32+00:00",
+            "count": 1
+          },
+          {
+            "title": "Building ship muscle to fortify energy security: IOC plans VLCC, VLGC buys after Hormuz crisis",
+            "source": "The Economic Times",
+            "event": "other",
+            "sentiment": 1.0,
+            "material": 0.8,
+            "published_utc": "2026-12-22T00:30:00+00:00",
+            "count": 1
+          },
+          {
+            "title": "From $1 to $21 a barrel: India's oil cos may see a sharp profit revival in FY28",
+            "source": "The Economic Times",
+            "event": "results",
+            "sentiment": 1.0,
+            "material": 0.7,
+            "published_utc": "2026-12-21T11:36:15+00:00",
+            "count": 1
+          }
+        ]
+      },
+      "ITC.NS": {
+        "signal": {
+          "score": 0.184,
+          "strength": 0.645,
+          "material_count": 3,
+          "view": 0.118
+        },
+        "top": [
+          {
+            "title": "Cigarette Sold Above MRP: Aligarh Consumer Commission Holds ITC Liable For Retailer's Unfair Trade...",
+            "source": "Live Law",
+            "event": "other",
+            "sentiment": -1.0,
+            "material": 0.9,
+            "published_utc": "2026-12-20T06:45:37+00:00",
+            "count": 1
+          },
+          {
+            "title": "ITC Hotels\u2019 EPIQ Collection surpasses 1,000 keys across seven destinations",
+            "source": "Hospitality Net",
+            "event": "other",
+            "sentiment": 1.0,
+            "material": 0.6,
+            "published_utc": "2026-12-21T12:21:32+00:00",
+            "count": 1
+          },
+          {
+            "title": "ITC looks beyond metros to expand Sunfeast Dark Fantasy as premium biscuit demand rises",
+            "source": "Storyboard18",
+            "event": "other",
+            "sentiment": 1.0,
+            "material": 0.6,
+            "published_utc": "2026-12-19T10:01:02+00:00",
+            "count": 1
+          }
+        ]
+      }
+    }
   }
 ]
