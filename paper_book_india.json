@@ -9,7 +9,7 @@
     "ITC.NS"
   ],
   "sleeve": 2000.0,
-  "cash": 1538.4582226081584,
+  "cash": 1538.6518231253053,
   "positions": {
     "ICICIBANK.NS": {
       "qty": 1,
@@ -36,16 +36,16 @@
     {
       "symbol": "HDFCBANK.NS",
       "action": "TARGET",
-      "target_value": 2172.15,
-      "reason": "Rebalancing HDFCBANK: underweight at 16% of the book vs 20% target; trend supportive (+0.93, trusted 22%); news supportive (+0.23, trusted 37%)",
-      "queued_on": "2026-12-21"
+      "target_value": 2180.16,
+      "reason": "Rebalancing HDFCBANK: underweight at 16% of the book vs 20% target; trend supportive (+0.92, trusted 22%); momentum supportive (+0.51, trusted 24%)",
+      "queued_on": "2026-12-22"
     },
     {
       "symbol": "ICICIBANK.NS",
       "action": "TARGET",
-      "target_value": 2172.15,
-      "reason": "Rebalancing ICICIBANK: underweight at 15% of the book vs 20% target; momentum supportive (+0.88, trusted 24%); trend supportive (+0.97, trusted 22%)",
-      "queued_on": "2026-12-21"
+      "target_value": 2180.16,
+      "reason": "Rebalancing ICICIBANK: underweight at 15% of the book vs 20% target; momentum supportive (+0.91, trusted 24%); trend supportive (+0.97, trusted 22%)",
+      "queued_on": "2026-12-22"
     }
   ],
   "trades": [
@@ -606,10 +606,17 @@
       "benchmark_equity": 11518.05,
       "cash": 1538.46,
       "holdings": 5
+    },
+    {
+      "date": "2026-12-22",
+      "equity": 10900.8,
+      "benchmark_equity": 11558.32,
+      "cash": 1538.65,
+      "holdings": 5
     }
   ],
   "benchmark": {
-    "cash": 81.84512549229822,
+    "cash": 81.85542493260047,
     "positions": {
       "HDFCBANK.NS": {
         "qty": 2,
@@ -635,7 +642,7 @@
     "started": true,
     "started_on": "2026-09-24"
   },
-  "cash_accrued_through": "2026-12-21",
-  "last_session": "2026-12-21",
-  "last_run_utc": "2026-12-22T09:18:16.178546+00:00"
+  "cash_accrued_through": "2026-12-22",
+  "last_session": "2026-12-22",
+  "last_run_utc": "2026-12-22T11:58:31.081779+00:00"
 }
