@@ -23,10 +23,11 @@ INDIA_BENCHMARK = "^NSEI"  # Nifty 50
 # value, assuming a zero-brokerage delivery broker: STT 0.1% on each side,
 # stamp duty 0.015% on buys, NSE transaction charge 0.00297%, SEBI fee
 # 0.0001%, GST 18% on (transaction charge + SEBI fee). Buy side ~0.1186%,
-# sell side ~0.1036%. The flat per-sell DP charge (~Rs 15.9) is not modelled.
+# sell side ~0.1036%. The flat depository charge per sale is separate, below.
 INDIA_STATUTORY_COST_BUY = 0.001 + 0.00015 + 0.0000297 + 0.000001 + 0.18 * (0.0000297 + 0.000001)
 INDIA_STATUTORY_COST_SELL = 0.001 + 0.0000297 + 0.000001 + 0.18 * (0.0000297 + 0.000001)
 INDIA_STATUTORY_COST_PER_SIDE = (INDIA_STATUTORY_COST_BUY + INDIA_STATUTORY_COST_SELL) / 2
+INDIA_DP_CHARGE = 15.34    # Rs per stock per day sold, any size: CDSL 3.5 + broker 9.5 + 18% GST (Zerodha's published rate)
 INDIA_SPREAD_COST = 0.0005  # spread/impact on liquid large caps, scaled by liquidity in the env like BASE_TRANSACTION_FEE
 
 START_DATE = "2020-01-01"

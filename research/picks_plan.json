@@ -1,0 +1,32 @@
+{
+  "filed_utc": "2026-12-23T15:07:57+00:00",
+  "rules": {
+    "strongest": "The fifth of stocks with the best 12-month return, always invested.",
+    "strongest_guarded": "The same stocks, each sized by HANSEI's live rule.",
+    "all_guarded": "Every stock, each sized by HANSEI's live rule."
+  },
+  "against": "owning every stock in the same half equally, rebalanced monthly, same costs",
+  "halves": 100,
+  "fraction": 0.2,
+  "spans": {
+    "choose": [
+      "2007-01-01",
+      "2019-12-31"
+    ],
+    "check": [
+      "2020-01-01",
+      null
+    ]
+  },
+  "rule": [
+    "2007-2019: Sharpe above owning everything, one-sided p below 0.05 after Holm's correction",
+    "2020 on: Sharpe above owning everything with the 95% interval above zero",
+    "2020 on: average growth not below owning everything"
+  ],
+  "if_it_passes": "It joins the wide paper book as one more fake-money sleeve, forward only. It does not touch the owner's five stocks.",
+  "limits": [
+    "Today's survivors only.",
+    "The wide study has already seen momentum work on these stocks, so 'strongest' is a repeat; the guard and its combination are new.",
+    "Closes only: orders fill at the next close."
+  ]
+}

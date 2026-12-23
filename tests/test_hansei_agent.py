@@ -154,7 +154,8 @@ def _prices(days, falling=()):
     frames = []
     for i, symbol in enumerate(INDIA_TICKERS):
         drift = -0.002 if symbol in falling else 0.001
-        close = (100 + 20 * i) * np.cumprod(1 + rng.normal(drift, 0.004, days))
+        # drawn at full length, then cut: a longer history must not have a different past
+        close = (100 + 20 * i) * np.cumprod(1 + rng.normal(drift, 0.004, 400))[:days]
         frames.append(pd.DataFrame({"Open": close * 0.999, "High": close * 1.01, "Low": close * 0.99,
                                     "Close": close, "Volume": 1e6, "Ticker": symbol}, index=index))
     raw = pd.concat(frames)
@@ -369,3 +370,47 @@ def test_a_stock_with_no_close_keeps_its_last_value_and_still_counts_as_held(pat
     for leg, key in ((book, "equity"), (book["benchmark"], "benchmark_equity")):
         expected = leg["cash"] + sum(p["qty"] * closes[s] for s, p in leg["positions"].items())
         assert result["marked"][key] == pytest.approx(expected, abs=0.01)
+
+
+@pytest.mark.parametrize("slot_in_shares,queued", [(1.45, False), (1.6, True)])
+def test_no_order_is_queued_when_the_book_already_holds_the_nearest_share_count(paths, slot_in_shares, queued):
+    """The live book queued the same unfillable ICICI rebalance on 48 of its first 61 sessions."""
+    from scaata.live.paper_book import load_book, save_book
+
+    prices = _prices(301)
+    run_day(date(2026, 1, 1), prices=_prices(300), news_fn=_quiet_news, **paths)
+    book = load_book(paths["book_path"])
+    price = float(prices.loc[prices["Ticker"] == "ITC.NS", "Close"].iloc[-1])
+    book.update(pending=[], positions={"ITC.NS": {"qty": 1, "avg_price": price}}, cash=price * (5 * slot_in_shares - 1))
+    save_book(book, paths["book_path"])
+
+    result = run_day(date(2026, 1, 2), prices=prices, news_fn=_quiet_news, **paths)
+    itc = next(d for d in result["decisions"] if d["symbol"] == "ITC.NS")
+    assert ("ITC.NS" in [o["symbol"] for o in result["queued"]]) is queued
+    assert (itc["action"] != "HOLD") is queued
+    assert queued or "usefully closer" in itc["reasons"][0]
+
+
+def test_todays_decision_replaces_an_old_order_that_never_filled(paths):
+    """A stock with no opening price keeps its order. If today's decision is to hold, that old order must go."""
+    from scaata.live.paper_book import load_book, save_book
+
+    run_day(date(2026, 1, 1), prices=_prices(300), news_fn=_quiet_news, **paths)
+    run_day(date(2026, 1, 2), prices=_prices(301), news_fn=_quiet_news, **paths)
+    book = load_book(paths["book_path"])
+    book["pending"] = [{"symbol": "ITC.NS", "action": "TARGET", "target_value": 0.0, "reason": "old", "queued_on": "x"}]
+    save_book(book, paths["book_path"])
+    prices = _prices(302)
+    last = prices.index.max()
+    prices.loc[(prices.index == last) & (prices["Ticker"] == "ITC.NS"), "Open"] = np.nan
+
+    result = run_day(date(2026, 1, 3), prices=prices, news_fn=_quiet_news, **paths)
+    assert next(d for d in result["decisions"] if d["symbol"] == "ITC.NS")["action"] == "HOLD"
+    assert load_book(paths["book_path"])["pending"] == []
+
+
+def test_news_does_not_hurry_a_tidy_up_trade():
+    views = {"trend": 0.9, "volatility": 0.0, "momentum": 0.9, "news": 0.9}
+    for days, action in ((3, "HOLD"), (11, "REBALANCE")):
+        d = brain.decide("ITC.NS", views, EQUAL, 1.3, days, weight_in_book=0.26, equal_weight=0.2)
+        assert d.action == action

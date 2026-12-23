@@ -12,6 +12,11 @@
     python -m scaata.research generate         the system's own batch of experiments, judged as a family (~15 min)
     python -m scaata.research race             the promotion race: frozen baseline, live rule and challengers
     python -m scaata.research phase-a          skill ledger, calibration, learners and the poison test
+    python -m scaata.research basket-control   HANSEI against holding and a same-cash mix on a hundred stock books
+    python -m scaata.research ideas plan|run   new inputs and rules on a hundred stock books, by a rule filed first
+    python -m scaata.research money data|plan|run   which rule leaves more money, in markets it was not found in
+    python -m scaata.research fees plan|data|run   would selling less leave more money, once every sale pays its fee
+    python -m scaata.research picks plan|run   the same brain, allowed to choose what it owns, by a rule filed first
     python -m scaata.research headroom         how much a learner could win at all, and where the live one sits
     python -m scaata.research mix-control      is the smaller fall more than being less invested?
     python -m scaata.research live-replay      do the live journal's views survive having the future deleted?
@@ -22,6 +27,7 @@ book, journal or memory.
 """
 from __future__ import annotations
 
+import json
 import sys
 
 from scaata.research import director, legacy, prices, registry
@@ -190,6 +196,50 @@ def main(argv: list[str]) -> None:
                   f"{r['rebound']['return']:+.1%} ({r['rebound']['worst_fall']:.1%})  holding {r['holding']['return']:+.1%} "
                   f"({r['holding']['worst_fall']:.1%})  captured {('%.0f%%' % (cl*100)) if cl is not None else '-'} -> "
                   f"{('%.0f%%' % (cr*100)) if cr is not None else '-'}")
+    elif command == "basket-control":
+        from scaata.research import baskets
+
+        for span, r in baskets.write_control()["spans"].items():
+            m, h, f = r["vs_mix"], r["vs_holding"], r["worst_fall"]
+            print(f"{span:<10} Sharpe vs same-cash mix {m['sharpe']:+.3f} ({m['sharpe_low']:+.3f}..{m['sharpe_high']:+.3f}), "
+                  f"vs holding {h['sharpe']:+.3f} ({h['sharpe_low']:+.3f}..{h['sharpe_high']:+.3f}); "
+                  f"growth a year {r['growth']['hansei']:.1%} (before the fee rule {r['growth']['before']:.1%}) vs holding "
+                  f"{r['growth']['holding']:.1%} (owner's five {r['owner_growth']['hansei']:.1%} vs "
+                  f"{r['owner_growth']['holding']:.1%}); worst fall "
+                  f"{f['hansei']:.1%} vs mix {f['mix']:.1%} vs holding {f['holding']:.1%}; smaller than the mix's in "
+                  f"{r['books_with_smaller_fall_than_mix']:.0%} of books")
+    elif command == "ideas":
+        from scaata.research import ideas
+
+        if argv[1:] == ["plan"]:
+            print(f"filed {len(ideas.plan()['ideas'])} ideas in {ideas.PLAN_PATH.name}")
+        else:
+            ideas.show(ideas.run())
+    elif command == "money":
+        from scaata.research import money
+
+        if argv[1:] == ["data"]:
+            print(f"saved {len(money.fetch())} days to {money.DATA_PATH.name}")
+        elif argv[1:] == ["plan"]:
+            print(json.dumps(money.plan(), indent=2))
+        else:
+            money.show(money.run())
+    elif command == "fees":
+        from scaata.research import fees, money
+
+        if argv[1:] == ["plan"]:
+            print(json.dumps(fees.plan()["rules"], indent=2))
+        elif argv[1:] == ["data"]:
+            print(f"saved {len(fees.fetch())} days to {fees.DATA_PATH.name}")
+        else:
+            money.show(fees.run())
+    elif command == "picks":
+        from scaata.research import picks
+
+        if argv[1:] == ["plan"]:
+            print(f"filed {len(picks.plan()['rules'])} rules in {picks.PLAN_PATH.name}")
+        else:
+            picks.show(picks.run())
     elif command == "list":
         for r in registry.load():
             print(f"{registry.status(r):<14} {r['id']:<36} {r['title']}")

@@ -300,6 +300,89 @@ def _rebound() -> None:
               "recorded every day as a shadow advisor, scored but never acted on, so forward data can say more.")
 
 
+IDEA_NAMES = {"macro_pull": "Oil, rupee, US rates", "macro_catch_up": "Oil etc., not yet moved",
+              "peer_momentum": "Similar stocks rising", "peer_catch_up": "Lagging similar stocks",
+              "rank_momentum": "12-month rank", "near_high": "Near its high", "breadth": "Market breadth",
+              "everything": "All seven together", "index_brain": "Read the market only", "own_and_index": "Stock + market",
+              "tilt": "Tilt to the strongest", "rotate": "Move freed cash", "vol_target": "Size by swings"}
+
+
+MONEY_SETS = {"uk": "British stocks", "europe": "European stocks", "japan": "Japanese stocks", "pooled": "All three together"}
+MONEY_RULES = {"live": "Old rule", "frugal": "Skips small sales (in use)", "steady": "Always invested, no advisors"}
+
+
+def _money() -> None:
+    """The owner's own question first: more money than holding, or not?"""
+    from scaata.dashboard.ui.data import RESEARCH, read_json
+
+    control, fees, money = (read_json(RESEARCH / f"{n}.json") for n in ("basket_control", "fees", "money"))
+    if not control or "owner_real" not in control["spans"]["all"]:
+        return
+    r = control["spans"]["all"]
+    g, own, f = r["growth"], r["owner_real"], r["worst_fall"]
+    gap = (g["hansei"] - g["holding"]) * 100
+    T.heading("Does it make more money than holding?", f"{control['books']} stock books, 2007 on")
+    T.caption(f"<b>{'On average, yes' if gap > 0 else 'On average, no'}.</b> With every fee paid, HANSEI grew {g['hansei']:.1%} a "
+              f"year against {g['holding']:.1%} for holding. On its own five stocks, in whole shares, it grew "
+              f"{own['now']['growth']:.1%} against {own['holding']['growth']:.1%}: one set of stocks, so that could be luck. "
+              f"What it does buy is a smaller worst fall, {f['hansei']:.0%} against {f['holding']:.0%}. The stocks are "
+              "today&rsquo;s survivors, which flatters holding most.")
+    if not fees:
+        return
+    _plot(charts.money_forest(fees, MONEY_SETS, MONEY_RULES), "money_forest")
+    beat = [MONEY_RULES[k] for k, v in fees["verdict"].items() if v["beats_holding"]]
+    won = fees["pooled"]["frugal"]["live"]
+    passed = fees["verdict"]["frugal"]["beats_live"]
+    T.caption("Growth a year against holding (the dotted line) in three markets HANSEI had never been tried on. "
+              + (f"<b>Reliably ahead of holding: {', '.join(beat)}.</b> " if beat else "<b>Nothing reliably beat holding.</b> ")
+              + "But every sale costs a flat ₹15, so HANSEI now skips a sale when that is more than 1% of it. "
+              + (f"That beat the old rule in all three markets, by {won['gap']:.1%} a year ({won['low']:.1%} to "
+                 f"{won['high']:.1%}), and kept its crash protection there. " if passed else "")
+              + "The rule and the pass mark were written down before these prices were downloaded.")
+    if money:
+        T.caption("Three earlier ideas also failed to beat holding reliably, on other Indian stocks, country funds and US "
+                  "sector funds: never selling below half, always staying invested, and leaning towards recent winners.")
+
+
+def _hundred_books() -> None:
+    """The basket lab: thirteen ideas and the fair-mix control, each on a hundred five-stock books."""
+    from scaata.dashboard.ui.data import RESEARCH, read_json
+
+    ideas, picks, control = (read_json(RESEARCH / f"{n}.json") for n in ("ideas", "picks", "basket_control"))
+    if ideas:
+        passed = [IDEA_NAMES.get(k, k) for k, r in ideas["ideas"].items() if r["passed"]]
+        T.heading("Does any idea take risk better?", f"{len(ideas['ideas'])} ideas, 100 stock books each")
+        T.caption("Five stocks give one noisy answer, so each idea ran on a hundred random five-stock books. Dots right "
+                  "of the dotted line beat the live rule on return <i>for the risk taken</i> (Sharpe), which is not the same as more "
+                  "money; a bar that crosses the line could "
+                  "be luck. To pass, an idea had to win clearly in <b>both</b> periods. The ideas and the rule were filed "
+                  "before the run.")
+        _plot(charts.ideas_forest(ideas, IDEA_NAMES), "ideas_forest")
+        T.caption((f"<b>Passed: {', '.join(passed)}.</b>" if passed else "<b>None passed</b>, so nothing was added.")
+                  + (" Letting HANSEI choose its stocks from a longer list was tested the same way: "
+                     + (f"{sum(r['passed'] for r in picks['rules'].values())} of {len(picks['rules'])} rules passed."
+                        if picks else "") if picks else ""))
+        with st.expander("The same numbers as a table"):
+            st.dataframe(pd.DataFrame([{
+                "Idea": IDEA_NAMES.get(k, k), "What it is": r_what, "Sharpe change 2007-19": r["choose"]["vs_live"]["sharpe"],
+                "Sharpe change 2020 on": r["check"]["vs_live"]["sharpe"], "Worst fall 2020 on": r["check"]["worst_fall"] * 100}
+                for k, r in ideas["ideas"].items()
+                for r_what in [((read_json(RESEARCH / "ideas_plan.json") or {}).get("ideas", {}).get(k) or {}).get("what", "")]]),
+                hide_index=True, use_container_width=True, column_config={
+                    "Sharpe change 2007-19": st.column_config.NumberColumn(format="%+.3f"),
+                    "Sharpe change 2020 on": st.column_config.NumberColumn(format="%+.3f"),
+                    "Worst fall 2020 on": st.column_config.NumberColumn(format="%.1f%%")})
+    if control:
+        r = control["spans"]["all"]
+        m, f = r["vs_mix"], r["worst_fall"]
+        T.heading("What HANSEI is good for", f"{control['books']} stock books, 2007 on")
+        T.caption(f"Compared with a plain mix holding the same share of cash ({1 - r['invested']:.0%}), HANSEI&rsquo;s worst "
+                  f"fall was smaller in <b>{r['books_with_smaller_fall_than_mix']:.0%}</b> of books: {f['hansei']:.0%} on "
+                  f"average, against {f['mix']:.0%} for the mix and {f['holding']:.0%} for just holding. Its return for "
+                  f"the risk taken was no better than the mix&rsquo;s (Sharpe {m['sharpe']:+.2f}, range {m['sharpe_low']:+.2f} "
+                  f"to {m['sharpe_high']:+.2f}). <b>It softens crashes, and the price is a little growth each year.</b>")
+
+
 def _universe() -> None:
     """Phase C: a model that learns from scratch over ~200 stocks, tested, and the wide paper book that follows it."""
     from scaata.dashboard.ui.data import read_json
@@ -516,6 +599,8 @@ def page() -> None:
 
     if lab:
         _how_much_to_trust(records, lab)
+    _money()
+    _hundred_books()
     _self_critique()
     _rebound()
     _universe()

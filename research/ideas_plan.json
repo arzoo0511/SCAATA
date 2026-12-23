@@ -1,0 +1,80 @@
+{
+  "filed_utc": "2026-12-23T15:05:42+00:00",
+  "ideas": {
+    "macro_pull": {
+      "kind": "input",
+      "what": "Where crude, the rupee and US yields pushed this stock over the last month, by its own past sensitivity."
+    },
+    "macro_catch_up": {
+      "kind": "input",
+      "what": "The part of that push the stock has not moved by yet."
+    },
+    "peer_momentum": {
+      "kind": "input",
+      "what": "Six-month momentum of the ten stocks that move most like it."
+    },
+    "peer_catch_up": {
+      "kind": "input",
+      "what": "How far it lagged those ten over the last month."
+    },
+    "rank_momentum": {
+      "kind": "input",
+      "what": "Its 12-month return (skipping the last month) ranked against every stock."
+    },
+    "near_high": {
+      "kind": "input",
+      "what": "How close it is to its 52-week high, ranked against every stock."
+    },
+    "breadth": {
+      "kind": "input",
+      "what": "Share of all stocks above their 200-day average."
+    },
+    "everything": {
+      "kind": "input",
+      "what": "All seven inputs above added at once."
+    },
+    "index_brain": {
+      "kind": "rule",
+      "what": "The live advisors read the whole market instead of each stock."
+    },
+    "own_and_index": {
+      "kind": "rule",
+      "what": "Half the stock's own score, half the market's."
+    },
+    "tilt": {
+      "kind": "rule",
+      "what": "Always invested: more in the book's strongest 12-month stocks, less in its weakest."
+    },
+    "rotate": {
+      "kind": "rule",
+      "what": "Cash freed from weak stocks goes to the others, up to 1.5 slots each."
+    },
+    "vol_target": {
+      "kind": "rule",
+      "what": "Hold less when the book swings more than its own norm; no other view."
+    }
+  },
+  "books": "100 random five-stock books plus the owner's five",
+  "spans": {
+    "choose": [
+      "2007-01-01",
+      "2019-12-31"
+    ],
+    "check": [
+      "2020-01-01",
+      null
+    ]
+  },
+  "rule": [
+    "2007-2019: average Sharpe above the live rule's, one-sided p below 0.05 after Holm's correction for 13 ideas",
+    "2020 on: average Sharpe above the live rule's with the 95% interval above zero",
+    "2020 on: average growth not below the live rule's",
+    "the owner's five: Sharpe not below the live rule's in either span"
+  ],
+  "limits": [
+    "Today's survivors only, so every return is flattered; the comparison between rules less so.",
+    "The years from 2020 have been looked at before for the live rule, though not for these ideas.",
+    "Orders fill at the next close; the news advisor is silent.",
+    "Books share one market, so the interval resamples days, not books."
+  ]
+}

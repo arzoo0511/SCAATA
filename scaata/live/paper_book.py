@@ -16,7 +16,9 @@ Two rules keep this honest:
 2. **Every fill pays real NSE costs** -- statutory charges (STT, stamp duty,
    exchange and SEBI fees, GST) plus spread, the same
    `INDIA_STATUTORY_COST_PER_SIDE + INDIA_SPREAD_COST` the walk-forward
-   evaluation charges, on both legs.
+   evaluation charges, on both legs. Every sale also pays the depository's
+   flat fee, `INDIA_DP_CHARGE`, whatever its size: small on a large account,
+   about 0.7% of a ₹2,200 holding on this one (charged since 24 Dec 2026).
 
 The book is one JSON file so a run that dies mid-way never leaves half a
 trade behind.
@@ -27,11 +29,15 @@ import json
 from datetime import date
 from pathlib import Path
 
-from scaata.config import INDIA_SPREAD_COST, INDIA_STATUTORY_COST_PER_SIDE, ROOT_DIR
+from scaata.config import INDIA_DP_CHARGE, INDIA_SPREAD_COST, INDIA_STATUTORY_COST_PER_SIDE, ROOT_DIR
+from scaata.live.corporate_actions import same_event
 
 BOOK_PATH = ROOT_DIR / "paper_book_india.json"
 COST_PER_SIDE = INDIA_STATUTORY_COST_PER_SIDE + INDIA_SPREAD_COST
 BUY, SELL, TARGET = "BUY", "SELL", "TARGET"
+MOST_FEE = 0.01     # a sale is skipped while the flat fee would take more than this share of it. Filed before it was tested
+                    # (research/fees_plan.json); it beat the older rule in every market tried. Fades as the book grows.
+MIN_GAIN = 0.1      # an order must bring a holding at least this many shares closer to its target
 
 # Idle cash is assumed parked in a liquid ETF (LIQUIDBEES-style) -- what an
 # Indian investor does with money that is not in stocks -- so stepping out
@@ -83,9 +89,104 @@ def queue_target(book: dict, symbol: str, target_value: float, reason: str, on: 
                             "reason": reason, "queued_on": on.isoformat()})
 
 
+def whole_shares(target_value: float, price: float) -> int:
+    """The share count whose value is nearest to `target_value`. Always rounding down left the ₹10,000 book
+    well short of what the brain asked for (59% invested against 77% wanted over its first 61 sessions),
+    while the buy-and-hold leg beside it spends its leftover cash."""
+    return max(0, int(target_value / price + 0.5))
+
+
+def fee_too_big(target_value: float, price: float, held: int) -> bool:
+    """Would the flat fee take more than `MOST_FEE` of this sale? Only sales pay it."""
+    sale = (held - whole_shares(target_value, price)) * price
+    return sale > 0 and INDIA_DP_CHARGE > MOST_FEE * sale
+
+
+def worth_trading(target_value: float, price: float, held: int) -> bool:
+    """Would an order do anything useful? Not if the nearest share count is already held, and not if it is barely
+    nearer: a target of 1.5 shares would otherwise buy the second share one week and sell it the next, paying
+    costs each time."""
+    exact, wanted = target_value / price, whole_shares(target_value, price)
+    if fee_too_big(target_value, price, held):
+        return False
+    return wanted != held and abs(held - exact) - abs(wanted - exact) >= MIN_GAIN
+
+
+def _bought_since(trades: list[dict], symbol: str, day: str) -> int:
+    """Net shares bought on or after `day`."""
+    return sum(t["qty"] if t["action"] == BUY else -t["qty"] for t in trades if t["symbol"] == symbol and t["date"] >= day)
+
+
+def apply_corporate_actions(book: dict, events: list[dict], prices: dict[str, float], on: date) -> list[dict]:
+    """Pays dividends into cash and multiplies shares on a split or bonus, for the agent and for holding alike.
+    Prices fall by the dividend, or by the split, on the day; without this both would look like losses.
+
+    `events` come from `corporate_actions.read`. Each one since the two legs started is applied once, whenever it is
+    first seen. Only shares held BEFORE its day count: those bought later already cost the lower price. `prices` turns
+    a fraction of a share left by a split into cash. Returns what was applied."""
+    benchmark = book["benchmark"]
+    if not benchmark["started"]:
+        return []
+    done, applied = book.setdefault("actions", []), []
+    # on one day the dividend goes first: it is declared on the shares held before the split
+    for e in sorted(events, key=lambda e: (e["date"], e["kind"])):
+        symbol, day = e["symbol"], e["date"]
+        if not benchmark["started_on"] < day <= on.isoformat() or any(same_event(e, d) for d in done):
+            continue
+        if e["kind"] == "split" and symbol not in prices:
+            continue            # no price to value a fraction at yet: apply it at the next run
+        record = {k: e[k] for k in ("symbol", "date", "kind", "amount", "ratio", "note") if k in e}
+        for leg, trades, paid in ((book, book["trades"], "paid"),
+                                  (benchmark, benchmark.get("trades", []), "paid_holding")):
+            position = leg["positions"].get(symbol, {"qty": 0, "avg_price": prices.get(symbol, 0.0)})
+            later = _bought_since(trades, symbol, day)
+            before = position["qty"] - later
+            if e["kind"] == "split":
+                exact = before * e["ratio"]
+                whole = int(exact + 1e-6)
+                if position["qty"]:
+                    position["avg_price"] *= position["qty"] / (exact + later)
+                position["qty"] = whole + later
+                record[paid] = round((exact - whole) * prices[symbol], 2)
+                if position["qty"] > 0:
+                    leg["positions"][symbol] = position
+                else:
+                    leg["positions"].pop(symbol, None)
+            else:
+                record[paid] = round(before * e["amount"], 2)
+            leg["cash"] += record[paid]
+        benchmark["to_reinvest"] = benchmark.get("to_reinvest", 0.0) + record["paid_holding"]
+        done.append(record)
+        applied.append(record)
+    return applied
+
+
+def reinvest_for_holding(book: dict, opens: dict[str, float], on: date) -> list[dict]:
+    """Someone who simply holds still puts dividends back into the same five stocks. They wait until they pay for a
+    share, then buy whichever affordable stock has fallen furthest behind. Without this, holding would sit on a growing
+    pile of cash and be easier to beat than it is in the backtests."""
+    benchmark, bought = book["benchmark"], []
+    while True:
+        budget = min(benchmark.get("to_reinvest", 0.0), benchmark["cash"])
+        affordable = {s: p for s, p in opens.items() if p and 0 < p * (1 + COST_PER_SIDE) <= budget}
+        if not affordable:
+            return bought
+        symbol = min(affordable, key=lambda s: benchmark["positions"].get(s, {"qty": 0})["qty"] * opens[s])
+        price = affordable[symbol]
+        held = benchmark["positions"].setdefault(symbol, {"qty": 0, "avg_price": price})
+        held["avg_price"] = (held["avg_price"] * held["qty"] + price) / (held["qty"] + 1)
+        held["qty"] += 1
+        spent = price * (1 + COST_PER_SIDE)
+        benchmark["cash"] -= spent
+        benchmark["to_reinvest"] -= spent
+        trade = {"date": on.isoformat(), "symbol": symbol, "action": BUY, "qty": 1, "price": price}
+        benchmark.setdefault("trades", []).append(trade)
+        bought.append(trade)
+
+
 def _fill_target(book: dict, order: dict, price: float) -> tuple[str, int, float] | None:
     held = book["positions"].get(order["symbol"], {"qty": 0, "avg_price": price})
-    wanted = int(order["target_value"] // (price * (1 + COST_PER_SIDE)))
+    wanted = whole_shares(order["target_value"], price)
     change = wanted - held["qty"]
     if change > 0:
         change = min(change, int(book["cash"] // (price * (1 + COST_PER_SIDE))))
@@ -100,6 +201,7 @@ def _fill_target(book: dict, order: dict, price: float) -> tuple[str, int, float
         held["qty"] = new_qty
         book["positions"][order["symbol"]] = held
         return BUY, qty, cost
+    cost += INDIA_DP_CHARGE
     book["cash"] += qty * price - cost
     held["qty"] -= qty
     if held["qty"] <= 0:
@@ -111,9 +213,16 @@ def _fill_target(book: dict, order: dict, price: float) -> tuple[str, int, float
 
 def execute_pending(book: dict, opens: dict[str, float], on: date) -> list[dict]:
     """Fills queued orders at today's open, paying costs. Orders whose symbol
-    has no open price today stay queued."""
+    has no open price today stay queued. Sales go first, so the cash they free
+    can pay for the same morning's purchases; then the smallest purchases, as in the backtest."""
+    def rupees(order: dict) -> float:
+        if order["action"] != TARGET:
+            return 1.0 if order["action"] == BUY else -1.0
+        held = book["positions"].get(order["symbol"], {"qty": 0})["qty"]
+        return order["target_value"] - held * (opens.get(order["symbol"]) or 0.0)
+
     filled, still_pending = [], []
-    for order in book["pending"]:
+    for order in sorted(book["pending"], key=rupees):
         symbol, action = order["symbol"], order["action"]
         price = opens.get(symbol)
         if price is None or price <= 0:
@@ -135,7 +244,7 @@ def execute_pending(book: dict, opens: dict[str, float], on: date) -> list[dict]
             book["positions"][symbol] = {"qty": qty, "avg_price": price}
         elif action == SELL and position:
             qty = position["qty"]
-            cost = qty * price * COST_PER_SIDE
+            cost = qty * price * COST_PER_SIDE + INDIA_DP_CHARGE
             book["cash"] += qty * price - cost
             del book["positions"][symbol]
         else:

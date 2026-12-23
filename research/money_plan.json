@@ -1,0 +1,30 @@
+{
+  "filed_utc": "2026-12-23T15:46:06+00:00",
+  "rules": {
+    "floor": "The live rule, but a stock is never cut below half its share.",
+    "rebalance": "Always fully invested; a stock 20% off its equal share is put back. No advisors.",
+    "tilt": "Always fully invested, more in the strongest 12-month stocks and less in the weakest."
+  },
+  "floor": 0.5,
+  "found_by": "an independent review of the hundred-book results, after seeing them",
+  "sets": {
+    "india_other": {
+      "stocks": 32,
+      "from": "2013-02-08",
+      "to": "2026-12-04"
+    },
+    "countries": {
+      "stocks": 17,
+      "from": "1997-04-16",
+      "to": "2026-12-23"
+    },
+    "sectors": {
+      "stocks": 9,
+      "from": "2000-01-24",
+      "to": "2026-12-23"
+    }
+  },
+  "beats_holding": "grows faster than holding in all three sets, and pooled over them one-sided p below 0.05 after Holm's correction for 3 rules",
+  "beats_live": "grows faster than the live rule in all three sets, pooled one-sided p below 0.05 after Holm's correction, and in every set keeps at least half of the live rule's cut in the worst fall",
+  "use": "A rule that beats the live rule may be proposed for the live agent; the owner decides."
+}

@@ -711,6 +711,56 @@ def universe_ic(study: dict) -> go.Figure:
     return _layout(fig, 300)
 
 
+def money_forest(report: dict | None, sets: dict[str, str], rules: dict[str, str]) -> go.Figure:
+    """How much faster each rule grew than just holding, a year, in each market it was tried on fresh."""
+    if not report:
+        return empty("Run `python -m scaata.research fees run` to produce this test.")
+    fig = go.Figure()
+    style = {"live": (T.HANSEI, "circle"), "frugal": ("#3FA873", "square"), "steady": (T.TAN, "diamond")}
+    for j, (rule, label) in enumerate(rules.items()):
+        colour, symbol = style[rule]
+        rows = [report["pooled"][rule]["holding"] if k == "pooled" else report["sets"][k]["rules"][rule]["holding"] for k in sets]
+        fig.add_trace(go.Scatter(
+            y=[i + (j - 1) * 0.22 for i in range(len(sets))], x=[r["gap"] * 100 for r in rows], name=label, mode="markers",
+            marker=dict(color=colour, size=10, symbol=symbol),
+            error_x=dict(type="data", symmetric=False, array=[(r["high"] - r["gap"]) * 100 for r in rows],
+                         arrayminus=[(r["gap"] - r["low"]) * 100 for r in rows], color=colour, thickness=1.6, width=4),
+            customdata=[[name, r["low"] * 100, r["high"] * 100] for name, r in zip(sets.values(), rows)],
+            hovertemplate="%{customdata[0]}: %{x:+.1f}% a year (%{customdata[1]:+.1f} to %{customdata[2]:+.1f})<extra>"
+                          + label + "</extra>"))
+    fig.add_vline(x=0, line=dict(color=T.MUTED, width=1, dash="dot"))
+    fig = _layout(fig, 80 * len(sets) + 70, unified=False)
+    fig.update_xaxes(showspikes=False, tickangle=0, ticksuffix="%", nticks=7)
+    fig.update_yaxes(tickvals=list(range(len(sets))), ticktext=list(sets.values()), showgrid=False,
+                     range=[len(sets) - 0.4, -0.6], tickfont=dict(color=T.SOFT, family=T.FONT, size=12))
+    return fig
+
+
+def ideas_forest(report: dict | None, names: dict[str, str]) -> go.Figure:
+    """Every idea's change in Sharpe against the live rule, with its 95% interval, in the years before and after 2020."""
+    if not report:
+        return empty("Run `python -m scaata.research ideas run` to produce this test.")
+    keys = list(report["ideas"])
+    fig = go.Figure()
+    for span, label, colour, shift in (("choose", "2007-2019", T.TAN, -0.17), ("check", "2020 on", T.HANSEI, 0.17)):
+        rows = [report["ideas"][k][span]["vs_live"] for k in keys]
+        fig.add_trace(go.Scatter(
+            y=[i + shift for i in range(len(keys))], x=[r["sharpe"] for r in rows], name=label, mode="markers",
+            marker=dict(color=colour, size=9, symbol="circle" if span == "check" else "diamond"),
+            error_x=dict(type="data", symmetric=False, array=[r["sharpe_high"] - r["sharpe"] for r in rows],
+                         arrayminus=[r["sharpe"] - r["sharpe_low"] for r in rows], color=colour, thickness=1.6, width=4),
+            customdata=[[names.get(k, k), r["sharpe_low"], r["sharpe_high"]] for k, r in zip(keys, rows)],
+            hovertemplate="%{customdata[0]}: %{x:+.3f} (%{customdata[1]:+.3f} to %{customdata[2]:+.3f})<extra>"
+                          + label + "</extra>"))
+    fig.add_vline(x=0, line=dict(color=T.MUTED, width=1, dash="dot"))
+    fig = _layout(fig, 40 * len(keys) + 60, unified=False)
+    ticks = [-0.3, -0.2, -0.1, 0, 0.1, 0.2, 0.3]
+    fig.update_xaxes(showspikes=False, tickangle=0, tickvals=ticks, ticktext=["0" if v == 0 else f"{v:+.1f}" for v in ticks])
+    fig.update_yaxes(tickvals=list(range(len(keys))), ticktext=[names.get(k, k) for k in keys], showgrid=False,
+                     range=[len(keys) - 0.4, -0.6], tickfont=dict(color=T.SOFT, family=T.FONT, size=12))
+    return fig
+
+
 def rates_forest(study: dict) -> go.Figure:
     """Each stock's response to a 1-point rise in bond yields, with its 95% interval, for both yield measures."""
     fig = go.Figure()

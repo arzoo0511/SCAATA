@@ -263,3 +263,23 @@ def test_each_check_renders_on_the_evidence_page(check):
     assert "Three checks on the proof" in text
     expect = {"fall": "come from cash alone", "room": "beats equal trust by", "peek": "rebuilt from prices cut off"}
     assert expect[check] in text
+
+
+def test_the_ideas_chart_shows_every_idea_and_survives_no_results():
+    from scaata.dashboard.ui.lab import IDEA_NAMES
+
+    report = data.read_json(data.RESEARCH / "ideas.json")
+    fig = charts.ideas_forest(report, IDEA_NAMES)
+    assert set(report["ideas"]) == set(IDEA_NAMES) and [len(t.x) for t in fig.data] == [13, 13]
+    assert list(fig.layout.xaxis.ticktext)[2:5] == ["-0.1", "0", "+0.1"]
+    assert charts.ideas_forest(None, {}).layout.annotations[0].text.startswith("Run `python -m scaata.research")
+
+
+def test_the_money_chart_puts_every_market_and_rule_against_holding():
+    from scaata.dashboard.ui.lab import MONEY_RULES, MONEY_SETS
+
+    report = data.read_json(data.RESEARCH / "fees.json")
+    fig = charts.money_forest(report, MONEY_SETS, MONEY_RULES)
+    assert [t.name for t in fig.data] == list(MONEY_RULES.values()) and all(len(t.x) == 4 for t in fig.data)
+    assert fig.data[0].x[3] == pytest.approx(report["pooled"]["live"]["holding"]["gap"] * 100)
+    assert charts.money_forest(None, {}, {}).layout.annotations[0].text.startswith("Run `python -m scaata.research")

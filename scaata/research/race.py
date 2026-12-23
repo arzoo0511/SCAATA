@@ -33,7 +33,8 @@ import numpy as np
 import pandas as pd
 
 from scaata.agent import backtest as bt
-from scaata.config import ROOT_DIR
+from scaata.config import INDIA_DP_CHARGE, ROOT_DIR
+from scaata.live.paper_book import MOST_FEE
 from scaata.research import engine as E, stats as rstats
 
 RACE_PATH = ROOT_DIR / "research" / "race.json"
@@ -46,9 +47,12 @@ MIN_SESSIONS = 60
 MAX_DRAWDOWN_WORSE = 0.02
 
 FROZEN = {"act_threshold": 1 / 3, "min_hold_days": 10, "learning_rate": 0.05, "fixed_share": round(1 / 252, 5)}
+# The live book refuses a sale whose flat fee is over 1% of it (from the first run after 24 Dec 2026). No entrant is
+# charged the fee itself here, so the race slightly understates what refusing small sales is worth.
+MIN_SALE = round(INDIA_DP_CHARGE / MOST_FEE / 2_190, 3)     # in equal slots of the book as it was on 23 Dec 2026
 ENTRANTS = [
     {"id": "frozen", "label": "Frozen baseline (16 Nov 2026)", "params": dict(FROZEN), "view": None, "role": "baseline"},
-    {"id": "live", "label": "Live rule (current code)", "params": {}, "view": None, "role": "live"},
+    {"id": "live", "label": "Live rule (current code)", "params": {"min_sale": MIN_SALE}, "view": None, "role": "live"},
     {"id": "rebound", "label": "Rebound rule (Phase B)", "params": dict(FROZEN), "view": "rebound", "role": "challenger",
      "promotable": True, "why": "A registered hypothesis; the Lab found it not supported over 19 years, so it needs forward proof."},
     {"id": "learn-0.02", "label": "Slower trust updates", "params": {**FROZEN, "learning_rate": 0.02}, "view": None,

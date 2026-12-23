@@ -1,0 +1,1188 @@
+{
+  "generated_utc": "2026-12-23T15:06:44+00:00",
+  "plan_filed_utc": "2026-12-23T15:05:42+00:00",
+  "live": {
+    "choose": {
+      "vs_live": {
+        "sharpe": 0.0,
+        "sharpe_low": 0.0,
+        "sharpe_high": 0.0,
+        "p": 1.0,
+        "books_better": 0.0,
+        "growth": 0.0,
+        "growth_low": 0.0,
+        "growth_high": 0.0,
+        "p_growth": 1.0,
+        "worst_fall": 0.0
+      },
+      "vs_holding": {
+        "sharpe": 0.13411198398874938,
+        "sharpe_low": -0.04647785240530853,
+        "sharpe_high": 0.35711491800878425,
+        "p": 0.0755,
+        "books_better": 0.84,
+        "growth": -0.01625500048669354,
+        "growth_low": -0.07001847115799043,
+        "growth_high": 0.041739057652965615,
+        "p_growth": 0.7235,
+        "worst_fall": 0.2191216543390599
+      },
+      "sharpe": 1.0006161617961096,
+      "growth": 0.18127399751243023,
+      "worst_fall": -0.3956527287313997,
+      "invested": 0.7716252642969146,
+      "owner": {
+        "sharpe": 0.9803335661074577,
+        "sharpe_vs_live": 0.0,
+        "growth": 0.16963676489786272,
+        "worst_fall": -0.39025873360304064,
+        "growth_vs_holding": -0.003253974868116405
+      }
+    },
+    "check": {
+      "vs_live": {
+        "sharpe": 0.0,
+        "sharpe_low": 0.0,
+        "sharpe_high": 0.0,
+        "p": 1.0,
+        "books_better": 0.0,
+        "growth": 0.0,
+        "growth_low": 0.0,
+        "growth_high": 0.0,
+        "p_growth": 1.0,
+        "worst_fall": 0.0
+      },
+      "vs_holding": {
+        "sharpe": 0.18334904900264937,
+        "sharpe_low": -0.036252914372305996,
+        "sharpe_high": 0.3935815969867084,
+        "p": 0.0515,
+        "books_better": 0.81,
+        "growth": -0.011433898326923795,
+        "growth_low": -0.05786167180494319,
+        "growth_high": 0.033853168269213335,
+        "p_growth": 0.6605,
+        "worst_fall": 0.10939799455239546
+      },
+      "sharpe": 0.9582843743102673,
+      "growth": 0.15392125409226573,
+      "worst_fall": -0.27655210714719086,
+      "invested": 0.787543609935913,
+      "owner": {
+        "sharpe": 0.8993451469946625,
+        "sharpe_vs_live": 0.0,
+        "growth": 0.1199441768964189,
+        "worst_fall": -0.2660558148086085,
+        "growth_vs_holding": 0.02358169211134098
+      }
+    },
+    "trades_a_year": 19.75291678119846
+  },
+  "ideas": {
+    "macro_pull": {
+      "choose": {
+        "vs_live": {
+          "sharpe": -0.018469581317018216,
+          "sharpe_low": -0.06700108539104398,
+          "sharpe_high": 0.02715314688306975,
+          "p": 0.793,
+          "books_better": 0.29,
+          "growth": 0.00048179517967589366,
+          "growth_low": -0.008588159962470058,
+          "growth_high": 0.010672356336986325,
+          "p_growth": 0.4735,
+          "worst_fall": -0.03659290442807265
+        },
+        "vs_holding": {
+          "sharpe": 0.11564240267173115,
+          "sharpe_low": -0.029917823375845674,
+          "sharpe_high": 0.29811193961896654,
+          "p": 0.0655,
+          "books_better": 0.84,
+          "growth": -0.015773205307017642,
+          "growth_low": -0.06171910752516638,
+          "growth_high": 0.034753840557644425,
+          "p_growth": 0.747,
+          "worst_fall": 0.18252874991098725
+        },
+        "sharpe": 0.9821465804790912,
+        "growth": 0.18178933614157214,
+        "worst_fall": -0.43224563315947234,
+        "invested": 0.7977376318156215,
+        "owner": {
+          "sharpe": 0.920624166588363,
+          "sharpe_vs_live": -0.05970939951909471,
+          "growth": 0.1641242058500414,
+          "worst_fall": -0.4515263051664997,
+          "growth_vs_holding": -0.008766533915937735
+        }
+      },
+      "check": {
+        "vs_live": {
+          "sharpe": 0.03432186886258294,
+          "sharpe_low": -0.003157426703204949,
+          "sharpe_high": 0.0859444507317693,
+          "p": 0.041,
+          "books_better": 0.67,
+          "growth": 0.009149272364710564,
+          "growth_low": 0.0020995902753541194,
+          "growth_high": 0.01832970233693161,
+          "p_growth": 0.0045,
+          "worst_fall": -0.0057246781284816355
+        },
+        "vs_holding": {
+          "sharpe": 0.21767091786523235,
+          "sharpe_low": 0.033956606325460624,
+          "sharpe_high": 0.40806225397366275,
+          "p": 0.009,
+          "books_better": 0.85,
+          "growth": -0.002284625962213251,
+          "growth_low": -0.04364965514047827,
+          "growth_high": 0.0390918559005101,
+          "p_growth": 0.517,
+          "worst_fall": 0.10367331642391382
+        },
+        "sharpe": 0.9926062431728505,
+        "growth": 0.16444816054920852,
+        "worst_fall": -0.28227678527567257,
+        "invested": 0.8111559513480815,
+        "owner": {
+          "sharpe": 0.8708745683893673,
+          "sharpe_vs_live": -0.028470578605295227,
+          "growth": 0.11773599732744855,
+          "worst_fall": -0.29151320708847483,
+          "growth_vs_holding": 0.021373512542370632
+        }
+      },
+      "trades_a_year": 25.241204645409567,
+      "p_adjusted": 1.0,
+      "checks": {
+        "chosen": false,
+        "confirmed": false,
+        "growth_kept": true,
+        "owner_not_worse": false
+      },
+      "passed": false
+    },
+    "macro_catch_up": {
+      "choose": {
+        "vs_live": {
+          "sharpe": -0.017192912439553464,
+          "sharpe_low": -0.06594892152017115,
+          "sharpe_high": 0.031306943844137854,
+          "p": 0.7605,
+          "books_better": 0.39,
+          "growth": 0.00189748793064136,
+          "growth_low": -0.007899952039047533,
+          "growth_high": 0.011973904301515997,
+          "p_growth": 0.331,
+          "worst_fall": -0.038405781338143125
+        },
+        "vs_holding": {
+          "sharpe": 0.11691907154919595,
+          "sharpe_low": -0.028804934832984665,
+          "sharpe_high": 0.3013729816429691,
+          "p": 0.064,
+          "books_better": 0.83,
+          "growth": -0.014357512556052172,
+          "growth_low": -0.05965514120003359,
+          "growth_high": 0.035760638964554455,
+          "p_growth": 0.7255,
+          "worst_fall": 0.18071587300091674
+        },
+        "sharpe": 0.9834232493565561,
+        "growth": 0.18344522492749973,
+        "worst_fall": -0.43405851006954277,
+        "invested": 0.8092450723612183,
+        "owner": {
+          "sharpe": 0.9475399525785684,
+          "sharpe_vs_live": -0.03279361352888932,
+          "growth": 0.16968286775176855,
+          "worst_fall": -0.4515263051664997,
+          "growth_vs_holding": -0.0032078720142105777
+        }
+      },
+      "check": {
+        "vs_live": {
+          "sharpe": 0.002874595382888461,
+          "sharpe_low": -0.03553215188587876,
+          "sharpe_high": 0.061951790478504146,
+          "p": 0.322,
+          "books_better": 0.5,
+          "growth": 0.005623013644095562,
+          "growth_low": -0.0019147585896976678,
+          "growth_high": 0.015383787119703696,
+          "p_growth": 0.071,
+          "worst_fall": -0.0229171427428523
+        },
+        "vs_holding": {
+          "sharpe": 0.18622364438553785,
+          "sharpe_low": -0.0056173248185465655,
+          "sharpe_high": 0.3950663056717696,
+          "p": 0.0285,
+          "books_better": 0.82,
+          "growth": -0.005810884682828248,
+          "growth_low": -0.044866185625055184,
+          "growth_high": 0.03363067284136144,
+          "p_growth": 0.5735,
+          "worst_fall": 0.08648085180954318
+        },
+        "sharpe": 0.9611589696931557,
+        "growth": 0.16020784621456957,
+        "worst_fall": -0.2994692498900432,
+        "invested": 0.8228802681573241,
+        "owner": {
+          "sharpe": 0.8455118005649258,
+          "sharpe_vs_live": -0.053833346429736695,
+          "growth": 0.11693534640075631,
+          "worst_fall": -0.29142594202756766,
+          "growth_vs_holding": 0.020572861615678395
+        }
+      },
+      "trades_a_year": 25.99871186091259,
+      "p_adjusted": 1.0,
+      "checks": {
+        "chosen": false,
+        "confirmed": false,
+        "growth_kept": true,
+        "owner_not_worse": false
+      },
+      "passed": false
+    },
+    "peer_momentum": {
+      "choose": {
+        "vs_live": {
+          "sharpe": -0.03642930191708792,
+          "sharpe_low": -0.0688712321706218,
+          "sharpe_high": -0.0052309930225070255,
+          "p": 0.9895,
+          "books_better": 0.16,
+          "growth": -0.0032894969305152706,
+          "growth_low": -0.009640158616935245,
+          "growth_high": 0.003328578581089555,
+          "p_growth": 0.8195,
+          "worst_fall": -0.0010922075996236914
+        },
+        "vs_holding": {
+          "sharpe": 0.09768268207166148,
+          "sharpe_low": -0.08709351120853845,
+          "sharpe_high": 0.3258674337127622,
+          "p": 0.163,
+          "books_better": 0.8,
+          "growth": -0.019544497417208803,
+          "growth_low": -0.0742795891113689,
+          "growth_high": 0.03818096185035511,
+          "p_growth": 0.764,
+          "worst_fall": 0.21802944673943617
+        },
+        "sharpe": 0.9641868598790216,
+        "growth": 0.1774836389864031,
+        "worst_fall": -0.39674493633102337,
+        "invested": 0.7951331298819945,
+        "owner": {
+          "sharpe": 0.9758748037376386,
+          "sharpe_vs_live": -0.004458762369819125,
+          "growth": 0.17318845630819824,
+          "worst_fall": -0.38697927515504305,
+          "growth_vs_holding": 0.00029771654221910637
+        }
+      },
+      "check": {
+        "vs_live": {
+          "sharpe": -0.05881315952236052,
+          "sharpe_low": -0.12062704901633006,
+          "sharpe_high": 0.019819223971608735,
+          "p": 0.8805,
+          "books_better": 0.13,
+          "growth": -0.004283268178912354,
+          "growth_low": -0.015499365134609122,
+          "growth_high": 0.006624710626877878,
+          "p_growth": 0.691,
+          "worst_fall": -0.046073536080762575
+        },
+        "vs_holding": {
+          "sharpe": 0.12453588948028889,
+          "sharpe_low": -0.10015909657394366,
+          "sharpe_high": 0.37382933159804493,
+          "p": 0.1255,
+          "books_better": 0.74,
+          "growth": -0.01571716650583616,
+          "growth_low": -0.06284978433272999,
+          "growth_high": 0.03127457143533415,
+          "p_growth": 0.7095,
+          "worst_fall": 0.0633244584716329
+        },
+        "sharpe": 0.8994712147879068,
+        "growth": 0.14907497809495676,
+        "worst_fall": -0.3226256432279534,
+        "invested": 0.8117503671367933,
+        "owner": {
+          "sharpe": 0.7468707533547001,
+          "sharpe_vs_live": -0.1524743936399624,
+          "growth": 0.1034873251285251,
+          "worst_fall": -0.3509571633266917,
+          "growth_vs_holding": 0.007124840343447181
+        }
+      },
+      "trades_a_year": 19.804120052226498,
+      "p_adjusted": 1.0,
+      "checks": {
+        "chosen": false,
+        "confirmed": false,
+        "growth_kept": false,
+        "owner_not_worse": false
+      },
+      "passed": false
+    },
+    "peer_catch_up": {
+      "choose": {
+        "vs_live": {
+          "sharpe": 0.004203362882111353,
+          "sharpe_low": -0.04707858728744796,
+          "sharpe_high": 0.056246538189327615,
+          "p": 0.4075,
+          "books_better": 0.47,
+          "growth": 0.006725998571374256,
+          "growth_low": -0.0036044711638277983,
+          "growth_high": 0.01758517777258029,
+          "p_growth": 0.0935,
+          "worst_fall": -0.02963660924241826
+        },
+        "vs_holding": {
+          "sharpe": 0.13831534687086075,
+          "sharpe_low": -0.005179942764676365,
+          "sharpe_high": 0.3153395106538666,
+          "p": 0.0285,
+          "books_better": 0.87,
+          "growth": -0.00952900191531928,
+          "growth_low": -0.0543408678486468,
+          "growth_high": 0.03940255249857334,
+          "p_growth": 0.662,
+          "worst_fall": 0.1894850450966416
+        },
+        "sharpe": 1.0048195246782208,
+        "growth": 0.1889994345255006,
+        "worst_fall": -0.425289337973818,
+        "invested": 0.8102721905681389,
+        "owner": {
+          "sharpe": 0.9841404374527236,
+          "sharpe_vs_live": 0.0038068713452659164,
+          "growth": 0.17619810159939941,
+          "worst_fall": -0.4158695498793722,
+          "growth_vs_holding": 0.003307361833420286
+        }
+      },
+      "check": {
+        "vs_live": {
+          "sharpe": 0.015119657769819085,
+          "sharpe_low": -0.019315856952670716,
+          "sharpe_high": 0.068170825362362,
+          "p": 0.178,
+          "books_better": 0.55,
+          "growth": 0.007557636244553314,
+          "growth_low": 0.00025503177708288347,
+          "growth_high": 0.01681561463490014,
+          "p_growth": 0.02,
+          "worst_fall": -0.01868310596045973
+        },
+        "vs_holding": {
+          "sharpe": 0.19846870677246847,
+          "sharpe_low": 0.008819653473867218,
+          "sharpe_high": 0.4028897690470328,
+          "p": 0.0215,
+          "books_better": 0.82,
+          "growth": -0.0038762620823704973,
+          "growth_low": -0.0429427075796944,
+          "growth_high": 0.035688714900978476,
+          "p_growth": 0.535,
+          "worst_fall": 0.09071488859193572
+        },
+        "sharpe": 0.9734040320800865,
+        "growth": 0.16243643571988112,
+        "worst_fall": -0.2952352131076506,
+        "invested": 0.8235349181672679,
+        "owner": {
+          "sharpe": 0.9270083138884992,
+          "sharpe_vs_live": 0.027663166893836744,
+          "growth": 0.13056257592649878,
+          "worst_fall": -0.24927434351967392,
+          "growth_vs_holding": 0.03420009114142086
+        }
+      },
+      "trades_a_year": 27.239136201209458,
+      "p_adjusted": 1.0,
+      "checks": {
+        "chosen": false,
+        "confirmed": false,
+        "growth_kept": true,
+        "owner_not_worse": true
+      },
+      "passed": false
+    },
+    "rank_momentum": {
+      "choose": {
+        "vs_live": {
+          "sharpe": 0.013929116061259024,
+          "sharpe_low": -0.03567470366638982,
+          "sharpe_high": 0.049546499706311836,
+          "p": 0.2675,
+          "books_better": 0.58,
+          "growth": 0.0011215381663863765,
+          "growth_low": -0.006011994828728053,
+          "growth_high": 0.007828143319290526,
+          "p_growth": 0.3555,
+          "worst_fall": -0.025439249912103827
+        },
+        "vs_holding": {
+          "sharpe": 0.1480411000500084,
+          "sharpe_low": -0.004329988455279301,
+          "sharpe_high": 0.3262640653195761,
+          "p": 0.027,
+          "books_better": 0.87,
+          "growth": -0.015133462320307156,
+          "growth_low": -0.06476808574486663,
+          "growth_high": 0.03746676536103002,
+          "p_growth": 0.7275,
+          "worst_fall": 0.193682404426956
+        },
+        "sharpe": 1.0145452778573683,
+        "growth": 0.18247802498863297,
+        "worst_fall": -0.4210919786435035,
+        "invested": 0.7726075396557854,
+        "owner": {
+          "sharpe": 0.9842828577289666,
+          "sharpe_vs_live": 0.003949291621508921,
+          "growth": 0.17327490594258022,
+          "worst_fall": -0.42465802850620216,
+          "growth_vs_holding": 0.0003841661766010862
+        }
+      },
+      "check": {
+        "vs_live": {
+          "sharpe": 0.01691319947119362,
+          "sharpe_low": -0.016122050990792433,
+          "sharpe_high": 0.05734944267358785,
+          "p": 0.156,
+          "books_better": 0.59,
+          "growth": 0.0033767358022121067,
+          "growth_low": -0.0029497072926621,
+          "growth_high": 0.009755553542286383,
+          "p_growth": 0.161,
+          "worst_fall": -0.006887829163496589
+        },
+        "vs_holding": {
+          "sharpe": 0.20026224847384305,
+          "sharpe_low": 0.01094069655381974,
+          "sharpe_high": 0.399095233359207,
+          "p": 0.0215,
+          "books_better": 0.78,
+          "growth": -0.00805716252471169,
+          "growth_low": -0.05155371215423692,
+          "growth_high": 0.034674666114642344,
+          "p_growth": 0.6215,
+          "worst_fall": 0.10251016538889884
+        },
+        "sharpe": 0.9751975737814612,
+        "growth": 0.15772593613329,
+        "worst_fall": -0.2834399363106875,
+        "invested": 0.7803434236640017,
+        "owner": {
+          "sharpe": 0.8733663220859501,
+          "sharpe_vs_live": -0.025978824908712395,
+          "growth": 0.11553854084603632,
+          "worst_fall": -0.2591558993031371,
+          "growth_vs_holding": 0.019176056060958402
+        }
+      },
+      "trades_a_year": 18.263503985706432,
+      "p_adjusted": 1.0,
+      "checks": {
+        "chosen": false,
+        "confirmed": false,
+        "growth_kept": true,
+        "owner_not_worse": false
+      },
+      "passed": false
+    },
+    "near_high": {
+      "choose": {
+        "vs_live": {
+          "sharpe": -0.0015402300136727809,
+          "sharpe_low": -0.03495601090965559,
+          "sharpe_high": 0.035323957246552885,
+          "p": 0.493,
+          "books_better": 0.47,
+          "growth": -0.0003715300394435599,
+          "growth_low": -0.005845048876856293,
+          "growth_high": 0.005355913360819614,
+          "p_growth": 0.541,
+          "worst_fall": -0.024557512942184553
+        },
+        "vs_holding": {
+          "sharpe": 0.13257175397507662,
+          "sharpe_low": -0.01974163501020257,
+          "sharpe_high": 0.327788595736554,
+          "p": 0.0505,
+          "books_better": 0.84,
+          "growth": -0.01662653052613709,
+          "growth_low": -0.06763741350748721,
+          "growth_high": 0.03860449867555319,
+          "p_growth": 0.7345,
+          "worst_fall": 0.1945641413968753
+        },
+        "sharpe": 0.9990759317824366,
+        "growth": 0.1808129351355156,
+        "worst_fall": -0.42021024167358434,
+        "invested": 0.7689985134565192,
+        "owner": {
+          "sharpe": 0.966257284097114,
+          "sharpe_vs_live": -0.014076282010343721,
+          "growth": 0.16856435943145165,
+          "worst_fall": -0.40249326971287536,
+          "growth_vs_holding": -0.00432638033452748
+        }
+      },
+      "check": {
+        "vs_live": {
+          "sharpe": 0.03591784537370982,
+          "sharpe_low": 0.0021634545572304766,
+          "sharpe_high": 0.07228508197385122,
+          "p": 0.0165,
+          "books_better": 0.69,
+          "growth": 0.004963029907451636,
+          "growth_low": -0.002373630652070305,
+          "growth_high": 0.011576909097341895,
+          "p_growth": 0.1015,
+          "worst_fall": 0.0011712424453734361
+        },
+        "vs_holding": {
+          "sharpe": 0.2192668943763592,
+          "sharpe_low": 0.02905737301711355,
+          "sharpe_high": 0.4107711232578966,
+          "p": 0.012,
+          "books_better": 0.81,
+          "growth": -0.006470868419472159,
+          "growth_low": -0.05188377230496013,
+          "growth_high": 0.037363151927668925,
+          "p_growth": 0.5935,
+          "worst_fall": 0.11056923699776888
+        },
+        "sharpe": 0.9942022196839774,
+        "growth": 0.1595632595599086,
+        "worst_fall": -0.2753808647018175,
+        "invested": 0.7768405554609796,
+        "owner": {
+          "sharpe": 0.8362446651860311,
+          "sharpe_vs_live": -0.06310048180863137,
+          "growth": 0.11110991270660842,
+          "worst_fall": -0.2514005785611362,
+          "growth_vs_holding": 0.014747427921530498
+        }
+      },
+      "trades_a_year": 18.35787864211105,
+      "p_adjusted": 1.0,
+      "checks": {
+        "chosen": false,
+        "confirmed": true,
+        "growth_kept": true,
+        "owner_not_worse": false
+      },
+      "passed": false
+    },
+    "breadth": {
+      "choose": {
+        "vs_live": {
+          "sharpe": -0.008770758852022881,
+          "sharpe_low": -0.05213790619575108,
+          "sharpe_high": 0.0588828062157231,
+          "p": 0.647,
+          "books_better": 0.38,
+          "growth": 0.0015172500731615915,
+          "growth_low": -0.006268228321907092,
+          "growth_high": 0.012306289842377534,
+          "p_growth": 0.376,
+          "worst_fall": 0.023102301206685338
+        },
+        "vs_holding": {
+          "sharpe": 0.12534122513672652,
+          "sharpe_low": -0.08549653388504308,
+          "sharpe_high": 0.3969034277335484,
+          "p": 0.14,
+          "books_better": 0.84,
+          "growth": -0.014737750413531935,
+          "growth_low": -0.07131674799703405,
+          "growth_high": 0.049792517884351545,
+          "p_growth": 0.6985,
+          "worst_fall": 0.24222395554574525
+        },
+        "sharpe": 0.9918454029440865,
+        "growth": 0.18301220592237094,
+        "worst_fall": -0.3725504275247144,
+        "invested": 0.8009315419354844,
+        "owner": {
+          "sharpe": 0.9894508712802187,
+          "sharpe_vs_live": 0.009117305172760992,
+          "growth": 0.1749099248374013,
+          "worst_fall": -0.3920382418930337,
+          "growth_vs_holding": 0.0020191850714221804
+        }
+      },
+      "check": {
+        "vs_live": {
+          "sharpe": -0.010213755826966077,
+          "sharpe_low": -0.05170508058774536,
+          "sharpe_high": 0.023310252208933097,
+          "p": 0.7545,
+          "books_better": 0.42,
+          "growth": -0.0005650869962834617,
+          "growth_low": -0.0075747539532890484,
+          "growth_high": 0.006089276452746667,
+          "p_growth": 0.5485,
+          "worst_fall": 0.008198693708206731
+        },
+        "vs_holding": {
+          "sharpe": 0.17313529317568327,
+          "sharpe_low": -0.06999380499383605,
+          "sharpe_high": 0.39226493130005274,
+          "p": 0.079,
+          "books_better": 0.83,
+          "growth": -0.011998985323207263,
+          "growth_low": -0.06124690432927394,
+          "growth_high": 0.033325254710759554,
+          "p_growth": 0.6675,
+          "worst_fall": 0.11759668826060217
+        },
+        "sharpe": 0.9480706184833017,
+        "growth": 0.15326994111223313,
+        "worst_fall": -0.26835341343898417,
+        "invested": 0.8170597933483054,
+        "owner": {
+          "sharpe": 0.8796049198584867,
+          "sharpe_vs_live": -0.019740227136175847,
+          "growth": 0.11818531346399785,
+          "worst_fall": -0.2706092337665079,
+          "growth_vs_holding": 0.021822828678919937
+        }
+      },
+      "trades_a_year": 18.099854315558,
+      "p_adjusted": 1.0,
+      "checks": {
+        "chosen": false,
+        "confirmed": false,
+        "growth_kept": false,
+        "owner_not_worse": false
+      },
+      "passed": false
+    },
+    "everything": {
+      "choose": {
+        "vs_live": {
+          "sharpe": -0.025847638704975376,
+          "sharpe_low": -0.0987647395821398,
+          "sharpe_high": 0.0418885052179358,
+          "p": 0.756,
+          "books_better": 0.34,
+          "growth": 0.005813711538499225,
+          "growth_low": -0.009265444905877416,
+          "growth_high": 0.022241783221708084,
+          "p_growth": 0.216,
+          "worst_fall": -0.06140790385761921
+        },
+        "vs_holding": {
+          "sharpe": 0.10826434528377403,
+          "sharpe_low": -0.017033981094033097,
+          "sharpe_high": 0.2706501593337886,
+          "p": 0.051,
+          "books_better": 0.84,
+          "growth": -0.010441288948194304,
+          "growth_low": -0.05014731007382849,
+          "growth_high": 0.03360481729727055,
+          "p_growth": 0.6895,
+          "worst_fall": 0.15771375048144065
+        },
+        "sharpe": 0.9747685230911342,
+        "growth": 0.18798679943018787,
+        "worst_fall": -0.4570606325890189,
+        "invested": 0.8462405443655565,
+        "owner": {
+          "sharpe": 0.9103904999522195,
+          "sharpe_vs_live": -0.06994306615523815,
+          "growth": 0.1667814100320959,
+          "worst_fall": -0.46420581133936456,
+          "growth_vs_holding": -0.006109329733883229
+        }
+      },
+      "check": {
+        "vs_live": {
+          "sharpe": 0.008977384549112287,
+          "sharpe_low": -0.042569913695143013,
+          "sharpe_high": 0.08831086541378139,
+          "p": 0.289,
+          "books_better": 0.53,
+          "growth": 0.012193569343743896,
+          "growth_low": 5.984153445668541e-05,
+          "growth_high": 0.02758910034629232,
+          "p_growth": 0.024,
+          "worst_fall": -0.043752397303639556
+        },
+        "vs_holding": {
+          "sharpe": 0.19232643355176166,
+          "sharpe_low": 0.015894602997957023,
+          "sharpe_high": 0.3960631909359898,
+          "p": 0.0165,
+          "books_better": 0.84,
+          "growth": 0.0007596710168200885,
+          "growth_low": -0.03506065177252355,
+          "growth_high": 0.03648627361365334,
+          "p_growth": 0.4365,
+          "worst_fall": 0.0656455972487559
+        },
+        "sharpe": 0.9672617588593798,
+        "growth": 0.1676662021683121,
+        "worst_fall": -0.3203045044508305,
+        "invested": 0.8567219156249626,
+        "owner": {
+          "sharpe": 0.8161322138874733,
+          "sharpe_vs_live": -0.08321293310718925,
+          "growth": 0.11861401006384531,
+          "worst_fall": -0.3255337053204873,
+          "growth_vs_holding": 0.022251525278767392
+        }
+      },
+      "trades_a_year": 23.19106583287521,
+      "p_adjusted": 1.0,
+      "checks": {
+        "chosen": false,
+        "confirmed": false,
+        "growth_kept": true,
+        "owner_not_worse": false
+      },
+      "passed": false
+    },
+    "index_brain": {
+      "choose": {
+        "vs_live": {
+          "sharpe": -0.09349439930546315,
+          "sharpe_low": -0.18869655435416233,
+          "sharpe_high": -0.0076252425533285,
+          "p": 0.983,
+          "books_better": 0.12,
+          "growth": -0.006698050803122042,
+          "growth_low": -0.027121159080169932,
+          "growth_high": 0.014659654955559667,
+          "p_growth": 0.7295,
+          "worst_fall": -0.0210878495658282
+        },
+        "vs_holding": {
+          "sharpe": 0.04061758468328625,
+          "sharpe_low": -0.17457544275105688,
+          "sharpe_high": 0.30577984864940655,
+          "p": 0.3665,
+          "books_better": 0.67,
+          "growth": -0.022953051289815576,
+          "growth_low": -0.07565121597682242,
+          "growth_high": 0.036609670771958654,
+          "p_growth": 0.803,
+          "worst_fall": 0.19803380477323174
+        },
+        "sharpe": 0.9071217624906464,
+        "growth": 0.173628448578988,
+        "worst_fall": -0.41674057829722794,
+        "invested": 0.8484880213227494,
+        "owner": {
+          "sharpe": 0.8669806486931704,
+          "sharpe_vs_live": -0.11335291741428732,
+          "growth": 0.15226273927495715,
+          "worst_fall": -0.4391784001477649,
+          "growth_vs_holding": -0.02062800049102198
+        }
+      },
+      "check": {
+        "vs_live": {
+          "sharpe": -0.06000368580538555,
+          "sharpe_low": -0.14265298861996697,
+          "sharpe_high": 0.025943196522370374,
+          "p": 0.9015,
+          "books_better": 0.37,
+          "growth": -0.002009538471909823,
+          "growth_low": -0.021799883367823552,
+          "growth_high": 0.01800088462495183,
+          "p_growth": 0.5275,
+          "worst_fall": -0.02243785556483091
+        },
+        "vs_holding": {
+          "sharpe": 0.12334536319726386,
+          "sharpe_low": -0.1371048124340925,
+          "sharpe_high": 0.36756554064843394,
+          "p": 0.146,
+          "books_better": 0.76,
+          "growth": -0.013443436798833641,
+          "growth_low": -0.06614752303115001,
+          "growth_high": 0.031879796852477736,
+          "p_growth": 0.657,
+          "worst_fall": 0.08696013898756456
+        },
+        "sharpe": 0.8982806885048821,
+        "growth": 0.1514837138269678,
+        "worst_fall": -0.29898996271202183,
+        "invested": 0.8769214253184856,
+        "owner": {
+          "sharpe": 0.7103420504515702,
+          "sharpe_vs_live": -0.18900309654309233,
+          "growth": 0.09902427228480759,
+          "worst_fall": -0.3304269649539149,
+          "growth_vs_holding": 0.002661787499729673
+        }
+      },
+      "trades_a_year": 19.11237390049478,
+      "p_adjusted": 1.0,
+      "checks": {
+        "chosen": false,
+        "confirmed": false,
+        "growth_kept": false,
+        "owner_not_worse": false
+      },
+      "passed": false
+    },
+    "own_and_index": {
+      "choose": {
+        "vs_live": {
+          "sharpe": -0.06045416858152976,
+          "sharpe_low": -0.11879603925612725,
+          "sharpe_high": 0.0005538593201489903,
+          "p": 0.9735,
+          "books_better": 0.14,
+          "growth": -0.0012078427614896697,
+          "growth_low": -0.015509654537565485,
+          "growth_high": 0.013601823942190781,
+          "p_growth": 0.5415,
+          "worst_fall": -0.018913378692122593
+        },
+        "vs_holding": {
+          "sharpe": 0.07365781540721965,
+          "sharpe_low": -0.12152717184558749,
+          "sharpe_high": 0.32600158832734216,
+          "p": 0.248,
+          "books_better": 0.75,
+          "growth": -0.01746284324818321,
+          "growth_low": -0.06839057597291151,
+          "growth_high": 0.04119250183378219,
+          "p_growth": 0.7475,
+          "worst_fall": 0.2002082756469373
+        },
+        "sharpe": 0.9401619932145797,
+        "growth": 0.17994874045504342,
+        "worst_fall": -0.4145661074235224,
+        "invested": 0.8435037165666167,
+        "owner": {
+          "sharpe": 0.9295657809438427,
+          "sharpe_vs_live": -0.05076778516361502,
+          "growth": 0.16634125370976705,
+          "worst_fall": -0.43094134842235254,
+          "growth_vs_holding": -0.006549486056212084
+        }
+      },
+      "check": {
+        "vs_live": {
+          "sharpe": -0.06311949905842011,
+          "sharpe_low": -0.12408034492280877,
+          "sharpe_high": 0.009249767017426538,
+          "p": 0.953,
+          "books_better": 0.25,
+          "growth": -0.0032745052353879466,
+          "growth_low": -0.019180590165354058,
+          "growth_high": 0.012614812069571393,
+          "p_growth": 0.591,
+          "worst_fall": -0.02452812506657355
+        },
+        "vs_holding": {
+          "sharpe": 0.1202295499442293,
+          "sharpe_low": -0.13148751707480952,
+          "sharpe_high": 0.36079117900558577,
+          "p": 0.145,
+          "books_better": 0.7,
+          "growth": -0.01470840356231176,
+          "growth_low": -0.06324044888148829,
+          "growth_high": 0.030619528774157034,
+          "p_growth": 0.6865,
+          "worst_fall": 0.08486986948582192
+        },
+        "sharpe": 0.8951648752518474,
+        "growth": 0.1502017611755062,
+        "worst_fall": -0.3010802322137644,
+        "invested": 0.8622483604313014,
+        "owner": {
+          "sharpe": 0.7709203936187494,
+          "sharpe_vs_live": -0.12842475337591308,
+          "growth": 0.10534409594844152,
+          "worst_fall": -0.33161325886423987,
+          "growth_vs_holding": 0.008981611163363601
+        }
+      },
+      "trades_a_year": 16.484441313908743,
+      "p_adjusted": 1.0,
+      "checks": {
+        "chosen": false,
+        "confirmed": false,
+        "growth_kept": false,
+        "owner_not_worse": false
+      },
+      "passed": false
+    },
+    "tilt": {
+      "choose": {
+        "vs_live": {
+          "sharpe": -0.07150354095788723,
+          "sharpe_low": -0.2813239010661197,
+          "sharpe_high": 0.10176281410490168,
+          "p": 0.762,
+          "books_better": 0.25,
+          "growth": 0.021082220518883626,
+          "growth_low": -0.028549654642097303,
+          "growth_high": 0.06880222331774384,
+          "p_growth": 0.188,
+          "worst_fall": -0.19003782951711867
+        },
+        "vs_holding": {
+          "sharpe": 0.06260844303086216,
+          "sharpe_low": 0.014189126284953472,
+          "sharpe_high": 0.11976100208603183,
+          "p": 0.0045,
+          "books_better": 0.79,
+          "growth": 0.004827220032190096,
+          "growth_low": -0.009394475369427186,
+          "growth_high": 0.020553535741144408,
+          "p_growth": 0.237,
+          "worst_fall": 0.02908382482194122
+        },
+        "sharpe": 0.9291126208382222,
+        "growth": 0.20589356912799378,
+        "worst_fall": -0.5856905582485186,
+        "invested": 0.9708234693979645,
+        "owner": {
+          "sharpe": 0.8654404536849879,
+          "sharpe_vs_live": -0.1148931124224698,
+          "growth": 0.17758629421755923,
+          "worst_fall": -0.5400445248936632,
+          "growth_vs_holding": 0.004695554451580097
+        }
+      },
+      "check": {
+        "vs_live": {
+          "sharpe": -0.00520548776346154,
+          "sharpe_low": -0.1433860636356378,
+          "sharpe_high": 0.181365124611117,
+          "p": 0.481,
+          "books_better": 0.49,
+          "growth": 0.036657186339032116,
+          "growth_low": -6.0684580712972064e-05,
+          "growth_high": 0.08407986517286195,
+          "p_growth": 0.0255,
+          "worst_fall": -0.0941739462610089
+        },
+        "vs_holding": {
+          "sharpe": 0.17814356123918784,
+          "sharpe_low": 0.05518593146279364,
+          "sharpe_high": 0.3575268303553594,
+          "p": 0.002,
+          "books_better": 0.8,
+          "growth": 0.02522328801210834,
+          "growth_low": 0.0024430218300990434,
+          "growth_high": 0.05456669612775098,
+          "p_growth": 0.0145,
+          "worst_fall": 0.015224048291386577
+        },
+        "sharpe": 0.953078886546806,
+        "growth": 0.19655383360535184,
+        "worst_fall": -0.3707260534081998,
+        "invested": 0.9701108903207912,
+        "owner": {
+          "sharpe": 0.7337901612581457,
+          "sharpe_vs_live": -0.16555498573651684,
+          "growth": 0.12817011733098616,
+          "worst_fall": -0.39448921191334296,
+          "growth_vs_holding": 0.03180763254590824
+        }
+      },
+      "trades_a_year": 42.94398261407367,
+      "p_adjusted": 1.0,
+      "checks": {
+        "chosen": false,
+        "confirmed": false,
+        "growth_kept": true,
+        "owner_not_worse": false
+      },
+      "passed": false
+    },
+    "rotate": {
+      "choose": {
+        "vs_live": {
+          "sharpe": -0.08647441803568728,
+          "sharpe_low": -0.19680673036746618,
+          "sharpe_high": -0.004330862549363569,
+          "p": 0.985,
+          "books_better": 0.07,
+          "growth": 0.006971640602766758,
+          "growth_low": -0.018782058959110594,
+          "growth_high": 0.028392253307055748,
+          "p_growth": 0.2735,
+          "worst_fall": -0.12449002419603733
+        },
+        "vs_holding": {
+          "sharpe": 0.04763756595306212,
+          "sharpe_low": -0.06382137808525774,
+          "sharpe_high": 0.1827057393420794,
+          "p": 0.2075,
+          "books_better": 0.71,
+          "growth": -0.009283359883926777,
+          "growth_low": -0.043961100075161574,
+          "growth_high": 0.02787911485917557,
+          "p_growth": 0.703,
+          "worst_fall": 0.09463163014302255
+        },
+        "sharpe": 0.9141417437604221,
+        "growth": 0.1895005645521695,
+        "worst_fall": -0.5201427529274371,
+        "invested": 0.916493380046117,
+        "owner": {
+          "sharpe": 0.901120278705994,
+          "sharpe_vs_live": -0.07921328740146372,
+          "growth": 0.17067116366157964,
+          "worst_fall": -0.5087514058890577,
+          "growth_vs_holding": -0.00221957610439949
+        }
+      },
+      "check": {
+        "vs_live": {
+          "sharpe": -0.06941390402413328,
+          "sharpe_low": -0.15169788830299571,
+          "sharpe_high": 0.04112171241162467,
+          "p": 0.874,
+          "books_better": 0.22,
+          "growth": 0.012543020504366969,
+          "growth_low": -0.014894333320238424,
+          "growth_high": 0.03932739442422611,
+          "p_growth": 0.1605,
+          "worst_fall": -0.08577741725012698
+        },
+        "vs_holding": {
+          "sharpe": 0.11393514497851615,
+          "sharpe_low": -0.06024771660352497,
+          "sharpe_high": 0.3202571621536133,
+          "p": 0.0975,
+          "books_better": 0.71,
+          "growth": 0.0011091221774431584,
+          "growth_low": -0.030724904282986115,
+          "growth_high": 0.034805497903346194,
+          "p_growth": 0.429,
+          "worst_fall": 0.02362057730226847
+        },
+        "sharpe": 0.8888704702861341,
+        "growth": 0.1686788024986199,
+        "worst_fall": -0.3623295243973179,
+        "invested": 0.9270575924951525,
+        "owner": {
+          "sharpe": 0.7552625789924238,
+          "sharpe_vs_live": -0.14408256800223873,
+          "growth": 0.1204893868797261,
+          "worst_fall": -0.38149898074790856,
+          "growth_vs_holding": 0.024126902094648184
+        }
+      },
+      "trades_a_year": 40.996250343595385,
+      "p_adjusted": 1.0,
+      "checks": {
+        "chosen": false,
+        "confirmed": false,
+        "growth_kept": true,
+        "owner_not_worse": false
+      },
+      "passed": false
+    },
+    "vol_target": {
+      "choose": {
+        "vs_live": {
+          "sharpe": -0.06663052723818978,
+          "sharpe_low": -0.2695460501637497,
+          "sharpe_high": 0.11927104219684158,
+          "p": 0.75,
+          "books_better": 0.25,
+          "growth": 0.0012123680254131327,
+          "growth_low": -0.03981974101022377,
+          "growth_high": 0.043500699773026244,
+          "p_growth": 0.4795,
+          "worst_fall": -0.1272355254016027
+        },
+        "vs_holding": {
+          "sharpe": 0.06748145675055961,
+          "sharpe_low": -0.029503244450591624,
+          "sharpe_high": 0.17359018020789696,
+          "p": 0.0835,
+          "books_better": 0.76,
+          "growth": -0.015042632461280393,
+          "growth_low": -0.04305226308836465,
+          "growth_high": 0.015861708923279868,
+          "p_growth": 0.838,
+          "worst_fall": 0.09188612893745718
+        },
+        "sharpe": 0.9339856345579197,
+        "growth": 0.18265573668446716,
+        "worst_fall": -0.5228882541330024,
+        "invested": 0.881592759511562,
+        "owner": {
+          "sharpe": 0.8784115430288382,
+          "sharpe_vs_live": -0.10192202307861953,
+          "growth": 0.1576921265655331,
+          "worst_fall": -0.5298109975539083,
+          "growth_vs_holding": -0.01519861320044602
+        }
+      },
+      "check": {
+        "vs_live": {
+          "sharpe": 0.03343904303639329,
+          "sharpe_low": -0.08720490510465816,
+          "sharpe_high": 0.1692013803971487,
+          "p": 0.3035,
+          "books_better": 0.58,
+          "growth": 0.01084519268073572,
+          "growth_low": -0.013674366006744241,
+          "growth_high": 0.039010767461505155,
+          "p_growth": 0.224,
+          "worst_fall": -0.0026713961539476428
+        },
+        "vs_holding": {
+          "sharpe": 0.2167880920390427,
+          "sharpe_low": 0.02416868220933637,
+          "sharpe_high": 0.4025577026769669,
+          "p": 0.0175,
+          "books_better": 0.88,
+          "growth": -0.0005887056461880845,
+          "growth_low": -0.03244465279540882,
+          "growth_high": 0.03097282911091594,
+          "p_growth": 0.4675,
+          "worst_fall": 0.10672659839844784
+        },
+        "sharpe": 0.9917234173466609,
+        "growth": 0.166057467696407,
+        "worst_fall": -0.2792235033011386,
+        "invested": 0.8695567295396583,
+        "owner": {
+          "sharpe": 0.7237056950871638,
+          "sharpe_vs_live": -0.17563945190749874,
+          "growth": 0.09991714405162,
+          "worst_fall": -0.317109926190251,
+          "growth_vs_holding": 0.0035546592665420818
+        }
+      },
+      "trades_a_year": 33.29969591808686,
+      "p_adjusted": 1.0,
+      "checks": {
+        "chosen": false,
+        "confirmed": false,
+        "growth_kept": true,
+        "owner_not_worse": false
+      },
+      "passed": false
+    }
+  }
+}

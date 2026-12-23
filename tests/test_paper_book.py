@@ -4,6 +4,7 @@ from datetime import date
 
 import pytest
 
+from scaata.config import INDIA_DP_CHARGE
 from scaata.live.paper_book import (
     BUY, COST_PER_SIDE, SELL, execute_pending, mark_to_market, new_book, queue_order, start_benchmark, summary,
 )
@@ -57,7 +58,7 @@ def test_sell_closes_the_position_and_pays_costs():
     execute_pending(book, {"A.NS": 110.0}, DAY3)
 
     assert book["positions"] == {}
-    assert book["cash"] == pytest.approx(cash_after_buy + qty * 110.0 * (1 - COST_PER_SIDE))
+    assert book["cash"] == pytest.approx(cash_after_buy + qty * 110.0 * (1 - COST_PER_SIDE) - INDIA_DP_CHARGE)
 
 
 def test_redundant_orders_are_no_ops():
@@ -145,7 +146,33 @@ def test_target_order_buys_up_to_the_target_value():
     filled = execute_pending(book, {"A.NS": 100.0}, DAY2)
 
     assert filled[0]["action"] == BUY
-    assert book["positions"]["A.NS"]["qty"] == int(3_000 // (100.0 * (1 + COST_PER_SIDE)))
+    assert book["positions"]["A.NS"]["qty"] == 30
+
+
+def test_a_target_is_filled_to_the_nearest_whole_share():
+    """₹2,180 at ₹1,350 a share is 1.6 shares: hold two, not one."""
+    from scaata.live.paper_book import queue_target, whole_shares
+
+    book = _book()
+    queue_target(book, "A.NS", 2_180.0, "brain", DAY1)
+    execute_pending(book, {"A.NS": 1_350.0}, DAY2)
+
+    assert book["positions"]["A.NS"]["qty"] == 2
+    assert whole_shares(600.0, 1_350.0) == 0 and whole_shares(0.0, 100.0) == 0
+
+
+def test_sales_fill_before_purchases_whatever_order_they_were_queued_in():
+    from scaata.live.paper_book import queue_target
+
+    book = _book()
+    queue_target(book, "A.NS", 10_000.0, "all in", DAY1)
+    execute_pending(book, {"A.NS": 100.0}, DAY2)
+    queue_target(book, "B.NS", 5_000.0, "buy", DAY2)
+    queue_target(book, "A.NS", 0.0, "exit", DAY2)
+    filled = execute_pending(book, {"A.NS": 100.0, "B.NS": 100.0}, DAY3)
+
+    assert [(t["symbol"], t["action"]) for t in filled] == [("A.NS", SELL), ("B.NS", BUY)]
+    assert book["positions"]["B.NS"]["qty"] == 50 and book["cash"] >= 0
 
 
 def test_target_order_trims_partially_and_keeps_the_rest():
@@ -183,3 +210,62 @@ def test_target_buy_never_spends_more_cash_than_the_book_has():
     execute_pending(book, {"A.NS": 100.0}, DAY2)
 
     assert book["cash"] >= 0
+
+
+def _held_since_day1(qty=6):
+    book = _book()
+    book["positions"] = {"A.NS": {"qty": qty, "avg_price": 100.0}}
+    book["trades"] = [{"date": DAY1.isoformat(), "symbol": "A.NS", "action": BUY, "qty": qty}]
+    book["cash"] = 1_000.0
+    book["benchmark"].update(started=True, started_on=DAY1.isoformat(), cash=50.0,
+                             positions={"A.NS": {"qty": 7, "avg_price": 100.0}})
+    return book
+
+
+def test_a_dividend_is_paid_once_to_both_legs_on_the_shares_held_before_it():
+    from scaata.live.paper_book import apply_corporate_actions
+
+    book = _held_since_day1()
+    book["trades"].append({"date": DAY2.isoformat(), "symbol": "A.NS", "action": BUY, "qty": 4})   # too late for it
+    book["positions"]["A.NS"]["qty"] += 4
+    paid = [{"symbol": "A.NS", "date": DAY2.isoformat(), "kind": "dividend", "amount": 7.0}]
+    for _ in range(2):
+        apply_corporate_actions(book, paid, {}, DAY3)
+    assert book["cash"] == pytest.approx(1_042.0) and book["benchmark"]["cash"] == pytest.approx(99.0)
+
+
+def test_actions_before_the_start_or_after_today_are_left_alone():
+    from scaata.live.paper_book import apply_corporate_actions
+
+    book = _held_since_day1()
+    both = [{"symbol": "A.NS", "date": d.isoformat(), "kind": "dividend", "amount": 7.0} for d in (DAY1, DAY3)]
+    assert apply_corporate_actions(book, both, {}, DAY2) == [] and book["cash"] == 1_000.0
+
+
+def test_a_split_leaves_both_legs_worth_the_same():
+    from scaata.live.paper_book import apply_corporate_actions
+
+    book = _held_since_day1(qty=5)
+    split = [{"symbol": "A.NS", "date": DAY2.isoformat(), "kind": "split", "ratio": 1.5}]
+    assert apply_corporate_actions(book, split, {}, DAY2) == []          # no price yet: it waits
+    apply_corporate_actions(book, split, {"A.NS": 80.0}, DAY2)
+    assert book["positions"]["A.NS"]["qty"] == 7                         # 7.5, the half paid in cash
+    assert book["cash"] + 7 * 80 == pytest.approx(1_000 + 5 * 120)
+    assert book["benchmark"]["cash"] + 10 * 80 == pytest.approx(50 + 7 * 120)
+
+
+def test_an_order_must_bring_a_holding_usefully_closer():
+    from scaata.live.paper_book import worth_trading
+
+    assert worth_trading(1_600.0, 1_000.0, 1) and worth_trading(0.0, 1_000.0, 2)
+    assert not worth_trading(1_520.0, 1_000.0, 1) and not worth_trading(1_480.0, 1_000.0, 2)   # no ping-pong
+
+
+def test_the_smallest_purchase_fills_first_when_cash_is_short():
+    from scaata.live.paper_book import queue_target
+
+    book = _book()
+    queue_target(book, "A.NS", 9_000.0, "big", DAY1)
+    queue_target(book, "B.NS", 3_000.0, "small", DAY1)
+    execute_pending(book, {"A.NS": 100.0, "B.NS": 100.0}, DAY2)
+    assert book["positions"]["B.NS"]["qty"] == 30 and book["positions"]["A.NS"]["qty"] < 90

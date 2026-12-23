@@ -16,6 +16,7 @@ It acts only when it has to:
   again, unless material news is strong enough to override that;
 - if a holding drifts more than 20% away from an equal share of the book,
   it rebalances -- the one mechanical rule that edged out holding in tests.
+  News never hurries this one: tidying up is not a reaction to anything.
 
 Every decision carries its reasons in plain words, so the journal says why,
 not just what.
@@ -81,7 +82,8 @@ def decide(symbol: str, views: dict[str, float], weights: dict[str, float], curr
     gap = target - current_exposure
 
     strong_news = abs(views.get("news", 0.0)) >= NEWS_OVERRIDE
-    waiting = days_since_trade is not None and days_since_trade < min_hold_days and not strong_news
+    traded_lately = days_since_trade is not None and days_since_trade < min_hold_days
+    waiting = traded_lately and not strong_news
 
     if abs(gap) >= act_threshold and not waiting:
         action = "BUY" if gap > 0 else "SELL"
@@ -93,7 +95,7 @@ def decide(symbol: str, views: dict[str, float], weights: dict[str, float], curr
         return Decision(symbol, score, target, current_exposure, action, reasons)
 
     if (weight_in_book is not None and equal_weight and current_exposure > 0 and target >= 0.99
-            and abs(weight_in_book / equal_weight - 1) > DRIFT_LIMIT and not waiting):
+            and abs(weight_in_book / equal_weight - 1) > DRIFT_LIMIT and not traded_lately):
         direction = "over" if weight_in_book > equal_weight else "under"
         reasons.insert(0, f"Rebalancing {symbol.replace('.NS', '')}: {direction}weight at "
                           f"{weight_in_book:.0%} of the book vs {equal_weight:.0%} target")

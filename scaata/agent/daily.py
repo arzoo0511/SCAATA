@@ -31,10 +31,11 @@ import pandas as pd
 
 from scaata.agent import advisors, brain, memory as mem
 from scaata.agent.news import gather, news_signal, stories
-from scaata.config import INDIA_TICKERS, ROOT_DIR
+from scaata.config import INDIA_DP_CHARGE, INDIA_TICKERS, ROOT_DIR
+from scaata.live import corporate_actions as corp
 from scaata.live.paper_book import (
-    BOOK_PATH, accrue_cash_yield, execute_pending, load_book, mark_to_market, new_book, queue_target, save_book,
-    start_benchmark, summary,
+    BOOK_PATH, accrue_cash_yield, apply_corporate_actions, execute_pending, fee_too_big, load_book, mark_to_market, new_book, queue_target,
+    reinvest_for_holding, save_book, start_benchmark, summary, worth_trading,
 )
 
 JOURNAL_PATH = ROOT_DIR / "forward_test" / "hansei_journal.json"
@@ -58,11 +59,8 @@ def _save_journal(entries: list[dict], path: Path | None = None) -> None:
 
 
 def _fetch_prices(today: date) -> pd.DataFrame:
-    from scaata.data.loaders import load_market_data
-
     # yfinance's `end` is exclusive: ask through tomorrow so today's bar is included.
-    return load_market_data(list(INDIA_TICKERS), HISTORY_START, (today + timedelta(days=1)).isoformat(),
-                            use_cache=False)
+    return corp.fetch(list(INDIA_TICKERS), HISTORY_START, (today + timedelta(days=1)).isoformat())
 
 
 def _fetch_market(today: date) -> pd.Series | None:
@@ -114,17 +112,18 @@ def _news_known_by(news: dict, symbol: str, cutoff: datetime, now: datetime) -> 
 def run_day(today: date | None = None, prices: pd.DataFrame | None = None, news_fn=gather,
             book_path: Path | None = None, memory_path: Path | None = None,
             journal_path: Path | None = None, now: datetime | None = None,
-            market: pd.Series | None = None) -> dict:
+            market: pd.Series | None = None, actions: list[dict] | None = None) -> dict:
     now = now or datetime.now(timezone.utc)
     today = today or now.astimezone(IST).date()
     if market is None and prices is None:
         market = _fetch_market(today)
     raw = prices if prices is not None else _fetch_prices(today)
+    if actions is None:            # read before any row is dropped, so an event is never lost with its bar
+        actions = corp.read(raw, corp.MANUAL_PATH if prices is None else None)
     raw = raw[raw["Volume"] > 0]   # Yahoo sometimes adds a flat, zero-volume bar on an NSE holiday
-    closes = raw.reset_index().pivot_table(index="Date", columns="Ticker", values="Close").dropna(how="all")
-    opens = raw.reset_index().pivot_table(index="Date", columns="Ticker", values="Open").dropna(how="all")
-    closes, opens = _drop_unsettled_bar(closes, now), _drop_unsettled_bar(opens, now)
-    session = closes.index.max()
+    raw = _drop_unsettled_bar(raw.dropna(subset=["Open", "Close"]), now)
+    session = raw.index.max()
+    closes, opens, traded = corp.as_of(raw, actions, session)
     session_day = session.date()
 
     book = load_book(book_path) or new_book(list(INDIA_TICKERS))
@@ -143,10 +142,13 @@ def run_day(today: date | None = None, prices: pd.DataFrame | None = None, news_
         missed = [t for t in closes.index if book["last_session"] < t.date().isoformat() < session_day.isoformat()]
         for t in missed:
             run_day(today, prices=raw.loc[raw.index <= t], news_fn=news_fn, book_path=book_path,
-                    memory_path=memory_path, journal_path=journal_path, now=now, market=market)
+                    memory_path=memory_path, journal_path=journal_path, now=now, market=market, actions=actions)
             caught_up.append(t.date().isoformat())
         if missed:
             book = load_book(book_path)
+
+    memory = mem.load_memory(memory_path)
+    corp.undo_later(memory, actions, book.get("actions", []), closes, opens, traded, session_day.isoformat())
 
     # 1-2: yesterday's decisions fill at today's open; mark to today's close
     today_opens = {s: float(opens.loc[session, s]) for s in INDIA_TICKERS if pd.notna(opens.loc[session].get(s))}
@@ -158,14 +160,17 @@ def run_day(today: date | None = None, prices: pd.DataFrame | None = None, news_
         if pd.isna(closes.loc[session, symbol]):
             print(f"{symbol}: no close for {session_day}; valued at its last known close")
     accrue_cash_yield(book, session_day)
+    paid = apply_corporate_actions(book, actions, today_opens, session_day)
+    corp.restate(memory, paid, traded, book.get("actions", []), session_day.isoformat())
+    corp.check(memory, traded, book.get("actions", []), session_day.isoformat())
     filled = execute_pending(book, today_opens, session_day)
     start_benchmark(book, today_opens, session_day)
+    reinvest_for_holding(book, today_opens, session_day)
     marked = mark_to_market(book, today_closes, session_day)
     equity = marked["equity"]
     share = equity / len(INDIA_TICKERS)
 
     # 3: learn from views that are now old enough to judge
-    memory = mem.load_memory(memory_path)
     lessons = mem.learn(memory, {s: closes[s].dropna() for s in INDIA_TICKERS}, session_day)
     weights = memory["weights"]
 
@@ -192,6 +197,16 @@ def run_day(today: date | None = None, prices: pd.DataFrame | None = None, news_
         decision = brain.decide(symbol, view, weights, exposure,
                                 _sessions_since_trade(book, symbol, closes.index),
                                 value / equity if equity > 0 else 0.0, 1 / len(INDIA_TICKERS))
+        # today's decision replaces any order still unfilled (a stock with no open keeps its old one otherwise)
+        book["pending"] = [o for o in book["pending"] if o["symbol"] != symbol]
+        if decision.action != "HOLD" and not worth_trading(share * decision.target_exposure,
+                                                           float(history.iloc[-1]), position["qty"]):
+            why = (f"selling down to {decision.target_exposure:.0%} of its share is too small a sale for the "
+                   f"₹{INDIA_DP_CHARGE:.0f} fee" if fee_too_big(share * decision.target_exposure, float(history.iloc[-1]),
+                                                               position["qty"]) else
+                   f"no whole number is usefully closer to {decision.target_exposure:.0%} of its share")
+            decision.action = "HOLD"
+            decision.reasons.insert(0, f"Holding {position['qty']} share(s): {why}")
         if decision.action != "HOLD":
             queue_target(book, symbol, share * decision.target_exposure, "; ".join(decision.reasons), session_day)
 
@@ -205,14 +220,14 @@ def run_day(today: date | None = None, prices: pd.DataFrame | None = None, news_
     mem.save_memory(memory, memory_path)
 
     result = {"skipped": False, "session": session_day.isoformat(), "caught_up": caught_up,
-              "filled": filled, "marked": marked,
+              "filled": filled, "marked": marked, "corporate_actions": paid,
               "decisions": decisions, "queued": list(book["pending"]), "weights": weights,
               "lessons": lessons, "news": news_digest, "summary": summary(book)}
     journal = load_journal(journal_path)
     journal = [e for e in journal if e["session"] != result["session"]] + [{
         "session": result["session"], "ran_utc": book["last_run_utc"], "equity": marked["equity"],
         "benchmark_equity": marked["benchmark_equity"], "filled": filled, "decisions": decisions,
-        "weights": weights, "lessons_learned": len(lessons), "news": news_digest}]
+        **({"corporate_actions": paid} if paid else {}), "weights": weights, "lessons_learned": len(lessons), "news": news_digest}]
     _save_journal(journal, journal_path)
     return result
 
@@ -239,6 +254,10 @@ def main() -> None:
     else:
         if result["caught_up"]:
             print(f"  caught up first on missed session(s): {', '.join(result['caught_up'])}")
+        for a in result["corporate_actions"]:
+            print(f"  {a['kind'].upper()} {a['symbol'].replace('.NS', '')} {a['date']}: "
+                  + (f"₹{a['paid']:.2f} paid in (holding ₹{a['paid_holding']:.2f})" if a["kind"] != "split"
+                     else f"{a['ratio']:g} shares for each one held"))
         for t in result["filled"]:
             print(f"  FILLED {t['action']:<4} {t['symbol'].replace('.NS', ''):<10} {t['qty']:>4} @ ₹{t['price']:,.2f}"
                   f"  (cost ₹{t['cost']:.2f})")
