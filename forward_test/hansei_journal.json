@@ -17202,5 +17202,332 @@
         ]
       }
     }
+  },
+  {
+    "session": "2026-12-23",
+    "ran_utc": "2026-12-23T11:45:22.414318+00:00",
+    "equity": 10952.55,
+    "benchmark_equity": 11624.78,
+    "filled": [],
+    "decisions": [
+      {
+        "symbol": "HDFCBANK.NS",
+        "score": 0.246,
+        "target_exposure": 1.0,
+        "current_exposure": 0.79,
+        "action": "REBALANCE",
+        "reasons": [
+          "Rebalancing HDFCBANK: underweight at 16% of the book vs 20% target",
+          "trend supportive (+0.92, trusted 23%)",
+          "momentum supportive (+0.26, trusted 25%)"
+        ],
+        "views": {
+          "trend": 0.917,
+          "volatility": -0.0,
+          "momentum": 0.26,
+          "news": -0.073
+        },
+        "shadow": {
+          "relstr": -0.078,
+          "rebound": 0.0
+        },
+        "value": 1730.0
+      },
+      {
+        "symbol": "ICICIBANK.NS",
+        "score": 0.35,
+        "target_exposure": 1.0,
+        "current_exposure": 0.745,
+        "action": "REBALANCE",
+        "reasons": [
+          "Rebalancing ICICIBANK: underweight at 15% of the book vs 20% target",
+          "trend supportive (+0.98, trusted 23%)",
+          "momentum supportive (+0.84, trusted 25%)"
+        ],
+        "views": {
+          "trend": 0.976,
+          "volatility": -0.437,
+          "momentum": 0.838,
+          "news": -0.01
+        },
+        "shadow": {
+          "relstr": 0.701,
+          "rebound": 0.0
+        },
+        "value": 1632.1
+      },
+      {
+        "symbol": "PETRONET.NS",
+        "score": 0.397,
+        "target_exposure": 1.0,
+        "current_exposure": 0.93,
+        "action": "HOLD",
+        "reasons": [
+          "Holding at 93%: no strong reason to change",
+          "trend supportive (+0.99, trusted 23%)",
+          "momentum supportive (+0.80, trusted 25%)"
+        ],
+        "views": {
+          "trend": 0.987,
+          "volatility": -0.24,
+          "momentum": 0.797,
+          "news": 0.048
+        },
+        "shadow": {
+          "relstr": 0.633,
+          "rebound": 0.0
+        },
+        "value": 2036.1
+      },
+      {
+        "symbol": "IOC.NS",
+        "score": 0.103,
+        "target_exposure": 1.0,
+        "current_exposure": 1.001,
+        "action": "HOLD",
+        "reasons": [
+          "Holding at 100%: no strong reason to change",
+          "trend supportive (+0.48, trusted 23%)",
+          "news against (-0.08, trusted 36%)"
+        ],
+        "views": {
+          "trend": 0.482,
+          "volatility": -0.0,
+          "momentum": 0.088,
+          "news": -0.078
+        },
+        "shadow": {
+          "relstr": -0.251,
+          "rebound": 0.0
+        },
+        "value": 2192.1
+      },
+      {
+        "symbol": "ITC.NS",
+        "score": 0.327,
+        "target_exposure": 1.0,
+        "current_exposure": 0.832,
+        "action": "HOLD",
+        "reasons": [
+          "Holding at 83%: no strong reason to change",
+          "trend supportive (+0.69, trusted 23%)",
+          "news supportive (+0.33, trusted 36%)"
+        ],
+        "views": {
+          "trend": 0.689,
+          "volatility": -0.0,
+          "momentum": 0.22,
+          "news": 0.326
+        },
+        "shadow": {
+          "relstr": -0.121,
+          "rebound": 0.0
+        },
+        "value": 1823.4
+      }
+    ],
+    "weights": {
+      "trend": 0.227,
+      "volatility": 0.1684,
+      "momentum": 0.2457,
+      "news": 0.359
+    },
+    "lessons_learned": 1,
+    "news": {
+      "HDFCBANK.NS": {
+        "signal": {
+          "score": -0.073,
+          "strength": 1.0,
+          "material_count": 4,
+          "view": -0.073
+        },
+        "top": [
+          {
+            "title": "Sonipat Police (Haryana Police) issued a notice under Section 94 to the Mumbai office of HDFC Bank Managing Director and CEO Anup Bagchi.",
+            "source": "AIMA Media",
+            "event": "management",
+            "sentiment": -0.5,
+            "material": 0.8,
+            "published_utc": "2026-12-23T00:54:06+00:00",
+            "count": 1
+          },
+          {
+            "title": "Jahid Ahmed steps down from HDFC Bank after 11 years",
+            "source": "afaqs!",
+            "event": "management",
+            "sentiment": -0.2,
+            "material": 0.7,
+            "published_utc": "2026-12-23T05:03:04+00:00",
+            "count": 4
+          },
+          {
+            "title": "HDFC Bank stock: Board sets January 16 results meeting",
+            "source": "AD HOC NEWS",
+            "event": "results",
+            "sentiment": 0.0,
+            "material": 0.7,
+            "published_utc": "2026-12-22T14:31:57+00:00",
+            "count": 4
+          },
+          {
+            "title": "HDFC Asset Management stock expands private-markets fund with Temasek",
+            "source": "AD HOC NEWS",
+            "event": "business",
+            "sentiment": 0.3,
+            "material": 0.6,
+            "published_utc": "2026-12-22T23:09:48+00:00",
+            "count": 1
+          }
+        ]
+      },
+      "ICICIBANK.NS": {
+        "signal": {
+          "score": -0.01,
+          "strength": 1.0,
+          "material_count": 6,
+          "view": -0.01
+        },
+        "top": [
+          {
+            "title": "ICICI Bank H1 Net Profit Rises to Rs. 317.73B YoY | IBN SEC Filing - Form 6-K",
+            "source": "StockTitan",
+            "event": "results",
+            "sentiment": -0.523,
+            "material": 0.9,
+            "published_utc": "2026-12-23T11:11:51+00:00",
+            "count": 13
+          },
+          {
+            "title": "IBN: ICICI Bank Reports First-Half Fiscal 2027 Profit",
+            "source": "GuruFocus",
+            "event": "results",
+            "sentiment": 1.0,
+            "material": 0.9,
+            "published_utc": "2026-12-22T17:11:05+00:00",
+            "count": 2
+          },
+          {
+            "title": "ICICI Bank Limited Filed Semi-Annual Report for the Six-Month Period Ended September 30, 2026",
+            "source": "Nasdaq",
+            "event": "other",
+            "sentiment": 0.0,
+            "material": 0.8,
+            "published_utc": "2026-12-22T11:49:00+00:00",
+            "count": 1
+          },
+          {
+            "title": "ICICI Bank Q3 Results Date: When will the board meet? Check key details on dividend, earnings, share price history",
+            "source": "Livemint",
+            "event": "results",
+            "sentiment": 0.0,
+            "material": 0.5,
+            "published_utc": "2026-12-23T10:06:11+00:00",
+            "count": 3
+          }
+        ]
+      },
+      "PETRONET.NS": {
+        "signal": {
+          "score": 0.07,
+          "strength": 0.687,
+          "material_count": 2,
+          "view": 0.048
+        },
+        "top": [
+          {
+            "title": "GAIL vs Petronet: PL Capital turns cautious on PSU stock, downgrades LNG major too | What should investors do? Target",
+            "source": "Livemint",
+            "event": "rating",
+            "sentiment": -1.0,
+            "material": 0.8,
+            "published_utc": "2026-12-22T10:33:00+00:00",
+            "count": 1
+          },
+          {
+            "title": "Petronet LNG - Religare picks HAL among 10 names for its 2027 portfolio. Do you own any?",
+            "source": "The Economic Times",
+            "event": "other",
+            "sentiment": 0.5,
+            "material": 0.5,
+            "published_utc": "2026-12-22T09:00:39+00:00",
+            "count": 1
+          }
+        ]
+      },
+      "IOC.NS": {
+        "signal": {
+          "score": -0.078,
+          "strength": 1.0,
+          "material_count": 7,
+          "view": -0.078
+        },
+        "top": [
+          {
+            "title": "IOC Q1 net profit slumps 47 pc on lower refinery margins, inventory gains",
+            "source": "ET Auto",
+            "event": "results",
+            "sentiment": -0.7,
+            "material": 0.9,
+            "published_utc": "2026-12-21T13:28:47+00:00",
+            "count": 1
+          },
+          {
+            "title": "Indian Oil Plans To Buy Supertankers For The First Time After Hormuz Supply Crisis",
+            "source": "Business Today",
+            "event": "other",
+            "sentiment": 0.4,
+            "material": 0.7,
+            "published_utc": "2026-12-22T07:46:25+00:00",
+            "count": 1
+          },
+          {
+            "title": "West Asia oil shock burnt Rs 88,153 cr hole in OMCs\u2019 pockets in 1st 8 months of FY27, govt tells RS",
+            "source": "ThePrint",
+            "event": "other",
+            "sentiment": -0.6,
+            "material": 0.7,
+            "published_utc": "2026-12-21T11:28:38+00:00",
+            "count": 1
+          },
+          {
+            "title": "Guruvayur Explosion: Kerala High Court Grants Regular Bail To Indian Oil-Adani Gas Official",
+            "source": "Live Law",
+            "event": "legal",
+            "sentiment": -0.5,
+            "material": 0.6,
+            "published_utc": "2026-12-23T08:40:39+00:00",
+            "count": 2
+          }
+        ]
+      },
+      "ITC.NS": {
+        "signal": {
+          "score": 0.51,
+          "strength": 0.639,
+          "material_count": 2,
+          "view": 0.326
+        },
+        "top": [
+          {
+            "title": "ITC shareholders approve final dividend, reappoint Hemant Bhargava",
+            "source": "scanx.trade",
+            "event": "payout",
+            "sentiment": 1.0,
+            "material": 0.8,
+            "published_utc": "2026-12-22T10:10:41+00:00",
+            "count": 1
+          },
+          {
+            "title": "ITC Hotels\u2019 EPIQ Collection surpasses 1,000 keys across seven destinations",
+            "source": "Hospitality Net",
+            "event": "other",
+            "sentiment": 1.0,
+            "material": 0.5,
+            "published_utc": "2026-12-21T12:21:32+00:00",
+            "count": 1
+          }
+        ]
+      }
+    }
   }
 ]
