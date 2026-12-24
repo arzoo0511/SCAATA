@@ -9,7 +9,7 @@
     "ITC.NS"
   ],
   "sleeve": 2000.0,
-  "cash": 1538.845448005259,
+  "cash": 717.1494148260849,
   "positions": {
     "ICICIBANK.NS": {
       "qty": 1,
@@ -28,26 +28,11 @@
       "avg_price": 286.8833312988281
     },
     "HDFCBANK.NS": {
-      "qty": 2,
-      "avg_price": 752.1999816894531
+      "qty": 3,
+      "avg_price": 788.9666544596354
     }
   },
-  "pending": [
-    {
-      "symbol": "HDFCBANK.NS",
-      "action": "TARGET",
-      "target_value": 2190.51,
-      "reason": "Rebalancing HDFCBANK: underweight at 16% of the book vs 20% target; trend supportive (+0.92, trusted 23%); momentum supportive (+0.26, trusted 25%)",
-      "queued_on": "2026-12-23"
-    },
-    {
-      "symbol": "ICICIBANK.NS",
-      "action": "TARGET",
-      "target_value": 2190.51,
-      "reason": "Rebalancing ICICIBANK: underweight at 15% of the book vs 20% target; trend supportive (+0.98, trusted 23%); momentum supportive (+0.84, trusted 25%)",
-      "queued_on": "2026-12-23"
-    }
-  ],
+  "pending": [],
   "trades": [
     {
       "date": "2026-09-25",
@@ -188,6 +173,16 @@
       "cost": 2.82,
       "reason": "Adding to IOC: 20% -> 100% of its share; news supportive (+0.52, trusted 38%); momentum supportive (+0.58, trusted 24%); material news overrode the waiting period",
       "cash_after": 1537.3
+    },
+    {
+      "date": "2026-12-24",
+      "symbol": "HDFCBANK.NS",
+      "action": "BUY",
+      "qty": 1,
+      "price": 862.5,
+      "cost": 1.39,
+      "reason": "Rebalancing HDFCBANK: underweight at 16% of the book vs 20% target; trend supportive (+0.92, trusted 23%); momentum supportive (+0.26, trusted 25%)",
+      "cash_after": 717.15
     }
   ],
   "equity_history": [
@@ -620,10 +615,17 @@
       "benchmark_equity": 11624.78,
       "cash": 1538.85,
       "holdings": 5
+    },
+    {
+      "date": "2026-12-24",
+      "equity": 10945.3,
+      "benchmark_equity": 11618.94,
+      "cash": 717.15,
+      "holdings": 5
     }
   ],
   "benchmark": {
-    "cash": 81.86572566899055,
+    "cash": 130.87602770163153,
     "positions": {
       "HDFCBANK.NS": {
         "qty": 2,
@@ -647,9 +649,21 @@
       }
     },
     "started": true,
-    "started_on": "2026-09-24"
+    "started_on": "2026-09-24",
+    "to_reinvest": 49.0
   },
-  "cash_accrued_through": "2026-12-23",
-  "last_session": "2026-12-23",
-  "last_run_utc": "2026-12-23T11:45:22.414318+00:00"
+  "cash_accrued_through": "2026-12-24",
+  "last_session": "2026-12-24",
+  "last_run_utc": "2026-12-24T11:51:19.075945+00:00",
+  "actions": [
+    {
+      "symbol": "PETRONET.NS",
+      "date": "2026-11-06",
+      "kind": "dividend",
+      "amount": 7.0,
+      "paid": 42.0,
+      "paid_holding": 49.0,
+      "factor": 0.9779179810725552
+    }
+  ]
 }

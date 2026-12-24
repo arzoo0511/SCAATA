@@ -1,9 +1,9 @@
 {
   "weights": {
-    "trend": 0.227,
-    "volatility": 0.1684,
-    "momentum": 0.2457,
-    "news": 0.359
+    "trend": 0.2276,
+    "volatility": 0.1651,
+    "momentum": 0.2527,
+    "news": 0.3546
   },
   "observations": [
     {
@@ -41,7 +41,7 @@
         "momentum": 0.848,
         "news": 0.073
       },
-      "close": 286.6000061035156,
+      "close": 280.271299344132,
       "judged": true,
       "forward_return": 0.0142
     },
@@ -106,7 +106,7 @@
         "momentum": 0.843,
         "news": -0.346
       },
-      "close": 286.5,
+      "close": 280.1735015772871,
       "judged": true,
       "forward_return": 0.0294
     },
@@ -171,7 +171,7 @@
         "momentum": 0.748,
         "news": 0.202
       },
-      "close": 289.8500061035156,
+      "close": 283.44953278261784,
       "judged": true,
       "forward_return": -0.0208
     },
@@ -236,7 +236,7 @@
         "momentum": 0.86,
         "news": 0.202
       },
-      "close": 282.95001220703125,
+      "close": 276.70190468195483,
       "judged": true,
       "forward_return": 0.0182
     },
@@ -301,7 +301,7 @@
         "momentum": 0.792,
         "news": 0.208
       },
-      "close": 284.5,
+      "close": 278.217665615142,
       "judged": true,
       "forward_return": 0.0138
     },
@@ -366,7 +366,7 @@
         "momentum": 0.753,
         "news": 0.149
       },
-      "close": 285.5,
+      "close": 279.19558359621453,
       "judged": true,
       "forward_return": 0.0504
     },
@@ -431,7 +431,7 @@
         "momentum": 0.714,
         "news": 0.722
       },
-      "close": 290.0,
+      "close": 283.596214511041,
       "judged": true,
       "forward_return": 0.0411
     },
@@ -496,7 +496,7 @@
         "momentum": 0.761,
         "news": 0.56
       },
-      "close": 297.5,
+      "close": 290.9305993690852,
       "judged": true,
       "forward_return": 0.0416
     },
@@ -561,7 +561,7 @@
         "momentum": 0.747,
         "news": 0.516
       },
-      "close": 297.0,
+      "close": 290.4416403785489,
       "judged": true,
       "forward_return": 0.0636
     },
@@ -626,7 +626,7 @@
         "momentum": 0.772,
         "news": 0.417
       },
-      "close": 288.5,
+      "close": 282.1293375394322,
       "judged": true,
       "forward_return": 0.0951
     },
@@ -691,7 +691,7 @@
         "momentum": 0.431,
         "news": 0.325
       },
-      "close": 291.5,
+      "close": 285.06309148264984,
       "judged": true,
       "forward_return": 0.0956
     },
@@ -756,7 +756,7 @@
         "momentum": 0.412,
         "news": 0.068
       },
-      "close": 290.5,
+      "close": 284.0851735015773,
       "judged": true,
       "forward_return": 0.1316
     },
@@ -821,7 +821,7 @@
         "momentum": 0.481,
         "news": 0.058
       },
-      "close": 290.0,
+      "close": 283.596214511041,
       "judged": true,
       "forward_return": 0.1514
     },
@@ -886,7 +886,7 @@
         "momentum": 0.575,
         "news": 0.163
       },
-      "close": 292.95001220703125,
+      "close": 286.4810844926804,
       "judged": true,
       "forward_return": 0.1024
     },
@@ -951,7 +951,7 @@
         "momentum": 0.378,
         "news": -0.047
       },
-      "close": 295.20001220703125,
+      "close": 288.68139995009363,
       "judged": true,
       "forward_return": 0.1006
     },
@@ -1016,7 +1016,7 @@
         "momentum": 0.328,
         "news": 0.007
       },
-      "close": 293.0,
+      "close": 286.52996845425866,
       "judged": true,
       "forward_return": 0.1161
     },
@@ -1081,7 +1081,7 @@
         "momentum": 0.318,
         "news": 0.113
       },
-      "close": 293.6499938964844,
+      "close": 287.1656091732182,
       "judged": true,
       "forward_return": 0.1047
     },
@@ -1146,7 +1146,7 @@
         "momentum": 0.526,
         "news": 0.0
       },
-      "close": 295.0,
+      "close": 288.48580441640377,
       "judged": true,
       "forward_return": 0.1176
     },
@@ -1211,7 +1211,7 @@
         "momentum": 0.303,
         "news": 0.064
       },
-      "close": 290.3999938964844,
+      "close": 283.9873757347324,
       "judged": true,
       "forward_return": 0.1297
     },
@@ -1276,7 +1276,7 @@
         "momentum": 0.129,
         "news": 0.618
       },
-      "close": 286.29998779296875,
+      "close": 279.9779060435972,
       "judged": true,
       "forward_return": 0.1351
     },
@@ -1341,7 +1341,7 @@
         "momentum": 0.312,
         "news": 0.824
       },
-      "close": 291.75,
+      "close": 285.307570977918,
       "judged": true,
       "forward_return": 0.1171
     },
@@ -1406,7 +1406,7 @@
         "momentum": 0.381,
         "news": 0.941
       },
-      "close": 296.0,
+      "close": 289.4637223974764,
       "judged": true,
       "forward_return": 0.0991
     },
@@ -1471,7 +1471,7 @@
         "momentum": 0.232,
         "news": 0.338
       },
-      "close": 284.8999938964844,
+      "close": 278.6088268388333,
       "judged": true,
       "forward_return": 0.1277
     },
@@ -1536,7 +1536,7 @@
         "momentum": 0.355,
         "news": 0.604
       },
-      "close": 289.1499938964844,
+      "close": 282.7649782583917,
       "judged": true,
       "forward_return": 0.1548
     },
@@ -1601,7 +1601,7 @@
         "momentum": 0.144,
         "news": 0.198
       },
-      "close": 289.5,
+      "close": 283.10725552050474,
       "judged": true,
       "forward_return": 0.1445
     },
@@ -1669,7 +1669,7 @@
         "news": 0.351,
         "relstr": 0.57
       },
-      "close": 300.95001220703125,
+      "close": 294.30442834126086,
       "judged": true,
       "forward_return": 0.0974
     },
@@ -1739,7 +1739,7 @@
         "news": 0.488,
         "relstr": 0.641
       },
-      "close": 303.0,
+      "close": 296.30914826498423,
       "judged": true,
       "forward_return": 0.0978
     },
@@ -1809,7 +1809,7 @@
         "news": 0.425,
         "relstr": 0.581
       },
-      "close": 311.0,
+      "close": 304.1324921135647,
       "judged": true,
       "forward_return": 0.1056
     },
@@ -1879,7 +1879,7 @@
         "news": 0.399,
         "relstr": 0.686
       },
-      "close": 317.0,
+      "close": 310.0,
       "judged": true,
       "forward_return": 0.059
     },
@@ -2788,7 +2788,8 @@
         "rebound": 0.0
       },
       "close": 862.0,
-      "judged": false
+      "judged": true,
+      "forward_return": -0.0063
     },
     {
       "date": "2026-11-26",
@@ -2802,7 +2803,8 @@
         "rebound": 0.0
       },
       "close": 1611.0,
-      "judged": false
+      "judged": true,
+      "forward_return": 0.0081
     },
     {
       "date": "2026-11-26",
@@ -2816,7 +2818,8 @@
         "rebound": 0.0
       },
       "close": 326.45001220703125,
-      "judged": false
+      "judged": true,
+      "forward_return": 0.0375
     },
     {
       "date": "2026-11-26",
@@ -2830,7 +2833,8 @@
         "rebound": 0.0
       },
       "close": 144.4199981689453,
-      "judged": false
+      "judged": true,
+      "forward_return": 0.012
     },
     {
       "date": "2026-11-26",
@@ -2844,7 +2848,8 @@
         "rebound": 0.0
       },
       "close": 307.0,
-      "judged": false
+      "judged": true,
+      "forward_return": -0.0379
     },
     {
       "date": "2026-11-27",
@@ -4175,6 +4180,76 @@
       },
       "close": 303.8999938964844,
       "judged": false
+    },
+    {
+      "date": "2026-12-24",
+      "symbol": "HDFCBANK.NS",
+      "views": {
+        "trend": 0.903,
+        "volatility": -0.0,
+        "momentum": 0.548,
+        "news": 0.197,
+        "relstr": 0.057,
+        "rebound": 0.0
+      },
+      "close": 859.7999877929688,
+      "judged": false
+    },
+    {
+      "date": "2026-12-24",
+      "symbol": "ICICIBANK.NS",
+      "views": {
+        "trend": 0.974,
+        "volatility": -0.367,
+        "momentum": 0.917,
+        "news": -0.44,
+        "relstr": 0.767,
+        "rebound": 0.0
+      },
+      "close": 1630.0,
+      "judged": false
+    },
+    {
+      "date": "2026-12-24",
+      "symbol": "PETRONET.NS",
+      "views": {
+        "trend": 0.987,
+        "volatility": -0.234,
+        "momentum": 0.82,
+        "news": -0.059,
+        "relstr": 0.536,
+        "rebound": 0.0
+      },
+      "close": 339.8999938964844,
+      "judged": false
+    },
+    {
+      "date": "2026-12-24",
+      "symbol": "IOC.NS",
+      "views": {
+        "trend": 0.528,
+        "volatility": -0.0,
+        "momentum": 0.27,
+        "news": 0.435,
+        "relstr": -0.275,
+        "rebound": 0.0
+      },
+      "close": 146.69000244140625,
+      "judged": false
+    },
+    {
+      "date": "2026-12-24",
+      "symbol": "ITC.NS",
+      "views": {
+        "trend": 0.48,
+        "volatility": -0.0,
+        "momentum": 0.416,
+        "news": 0.464,
+        "relstr": -0.115,
+        "rebound": 0.0
+      },
+      "close": 296.5,
+      "judged": false
     }
   ],
   "weight_history": [
@@ -4464,6 +4539,13 @@
       "volatility": 0.1684,
       "momentum": 0.2457,
       "news": 0.359
+    },
+    {
+      "date": "2026-12-24",
+      "trend": 0.2276,
+      "volatility": 0.1651,
+      "momentum": 0.2527,
+      "news": 0.3546
     }
   ],
   "lessons": [
@@ -5550,6 +5632,31 @@
         "PETRONET.NS": 0.034,
         "IOC.NS": -0.0149,
         "ITC.NS": -0.021
+      }
+    },
+    {
+      "learned_on": "2026-12-24",
+      "about_day": "2026-11-26",
+      "best": "momentum",
+      "worst": "volatility",
+      "weights_before": {
+        "trend": 0.227,
+        "volatility": 0.1684,
+        "momentum": 0.2457,
+        "news": 0.359
+      },
+      "weights_after": {
+        "trend": 0.2276,
+        "volatility": 0.1651,
+        "momentum": 0.2527,
+        "news": 0.3546
+      },
+      "stocks": {
+        "HDFCBANK.NS": -0.0063,
+        "ICICIBANK.NS": 0.0081,
+        "PETRONET.NS": 0.0375,
+        "IOC.NS": 0.012,
+        "ITC.NS": -0.0379
       }
     }
   ]

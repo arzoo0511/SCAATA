@@ -17529,5 +17529,319 @@
         ]
       }
     }
+  },
+  {
+    "session": "2026-12-24",
+    "ran_utc": "2026-12-24T11:51:19.075945+00:00",
+    "equity": 10945.3,
+    "benchmark_equity": 11618.94,
+    "filled": [
+      {
+        "date": "2026-12-24",
+        "symbol": "HDFCBANK.NS",
+        "action": "BUY",
+        "qty": 1,
+        "price": 862.5,
+        "cost": 1.39,
+        "reason": "Rebalancing HDFCBANK: underweight at 16% of the book vs 20% target; trend supportive (+0.92, trusted 23%); momentum supportive (+0.26, trusted 25%)",
+        "cash_after": 717.15
+      }
+    ],
+    "decisions": [
+      {
+        "symbol": "HDFCBANK.NS",
+        "score": 0.414,
+        "target_exposure": 1.0,
+        "current_exposure": 1.178,
+        "action": "HOLD",
+        "reasons": [
+          "Holding at 118%: no strong reason to change",
+          "trend supportive (+0.90, trusted 23%)",
+          "momentum supportive (+0.55, trusted 25%)"
+        ],
+        "views": {
+          "trend": 0.903,
+          "volatility": -0.0,
+          "momentum": 0.548,
+          "news": 0.197
+        },
+        "shadow": {
+          "relstr": 0.057,
+          "rebound": 0.0
+        },
+        "value": 2579.4
+      },
+      {
+        "symbol": "ICICIBANK.NS",
+        "score": 0.237,
+        "target_exposure": 1.0,
+        "current_exposure": 0.745,
+        "action": "HOLD",
+        "reasons": [
+          "Holding 1 share(s): no whole number is usefully closer to 100% of its share",
+          "Rebalancing ICICIBANK: underweight at 15% of the book vs 20% target",
+          "momentum supportive (+0.92, trusted 25%)",
+          "trend supportive (+0.97, trusted 23%)"
+        ],
+        "views": {
+          "trend": 0.974,
+          "volatility": -0.367,
+          "momentum": 0.917,
+          "news": -0.44
+        },
+        "shadow": {
+          "relstr": 0.767,
+          "rebound": 0.0
+        },
+        "value": 1630.0
+      },
+      {
+        "symbol": "PETRONET.NS",
+        "score": 0.372,
+        "target_exposure": 1.0,
+        "current_exposure": 0.932,
+        "action": "HOLD",
+        "reasons": [
+          "Holding at 93%: no strong reason to change",
+          "trend supportive (+0.99, trusted 23%)",
+          "momentum supportive (+0.82, trusted 25%)"
+        ],
+        "views": {
+          "trend": 0.987,
+          "volatility": -0.234,
+          "momentum": 0.82,
+          "news": -0.059
+        },
+        "shadow": {
+          "relstr": 0.536,
+          "rebound": 0.0
+        },
+        "value": 2039.4
+      },
+      {
+        "symbol": "IOC.NS",
+        "score": 0.343,
+        "target_exposure": 1.0,
+        "current_exposure": 1.005,
+        "action": "HOLD",
+        "reasons": [
+          "Holding at 101%: no strong reason to change",
+          "news supportive (+0.43, trusted 35%)",
+          "trend supportive (+0.53, trusted 23%)"
+        ],
+        "views": {
+          "trend": 0.528,
+          "volatility": -0.0,
+          "momentum": 0.27,
+          "news": 0.435
+        },
+        "shadow": {
+          "relstr": -0.275,
+          "rebound": 0.0
+        },
+        "value": 2200.35
+      },
+      {
+        "symbol": "ITC.NS",
+        "score": 0.379,
+        "target_exposure": 1.0,
+        "current_exposure": 0.813,
+        "action": "HOLD",
+        "reasons": [
+          "Holding at 81%: no strong reason to change",
+          "news supportive (+0.46, trusted 35%)",
+          "trend supportive (+0.48, trusted 23%)"
+        ],
+        "views": {
+          "trend": 0.48,
+          "volatility": -0.0,
+          "momentum": 0.416,
+          "news": 0.464
+        },
+        "shadow": {
+          "relstr": -0.115,
+          "rebound": 0.0
+        },
+        "value": 1779.0
+      }
+    ],
+    "corporate_actions": [
+      {
+        "symbol": "PETRONET.NS",
+        "date": "2026-11-06",
+        "kind": "dividend",
+        "amount": 7.0,
+        "paid": 42.0,
+        "paid_holding": 49.0,
+        "factor": 0.9779179810725552
+      }
+    ],
+    "weights": {
+      "trend": 0.2276,
+      "volatility": 0.1651,
+      "momentum": 0.2527,
+      "news": 0.3546
+    },
+    "lessons_learned": 1,
+    "news": {
+      "HDFCBANK.NS": {
+        "signal": {
+          "score": 0.197,
+          "strength": 1.0,
+          "material_count": 2,
+          "view": 0.197
+        },
+        "top": [
+          {
+            "title": "Emkay\u2019s top stock picks for 2027: HDFC Bank, Adani Ports, 9 others with up to 37% upside potential - Add to cart",
+            "source": "The Economic Times",
+            "event": "other",
+            "sentiment": 0.7,
+            "material": 0.5,
+            "published_utc": "2026-12-24T05:05:49+00:00",
+            "count": 1
+          },
+          {
+            "title": "\u2018Potential LTCG tax relief in Union Budget\u2019: HDFC Bank, VAML among Emkay\u2019s 12 stock picks for 2027",
+            "source": "Business Today",
+            "event": "regulation",
+            "sentiment": 0.7,
+            "material": 0.5,
+            "published_utc": "2026-12-23T09:31:28+00:00",
+            "count": 1
+          }
+        ]
+      },
+      "ICICIBANK.NS": {
+        "signal": {
+          "score": -0.44,
+          "strength": 1.0,
+          "material_count": 3,
+          "view": -0.44
+        },
+        "top": [
+          {
+            "title": "ICICI Bank Limited (NSE:ICICIBANK) Receives \u20b917.16 Crore GST Order in West Bengal",
+            "source": "Kalkine India",
+            "event": "deal",
+            "sentiment": -0.9,
+            "material": 0.9,
+            "published_utc": "2026-12-24T09:55:00+00:00",
+            "count": 15
+          },
+          {
+            "title": "ICICI Bank Receives Tax Order Demanding 171.6 Million Rupees Including Tax, Interest, Penalty",
+            "source": "TradingView",
+            "event": "deal",
+            "sentiment": -1.0,
+            "material": 0.9,
+            "published_utc": "2026-12-23T08:15:37+00:00",
+            "count": 1
+          },
+          {
+            "title": "ICICI Bank Limited Schedules Board Meeting for January 16, 2027 to Approve Financial Results",
+            "source": "Nasdaq",
+            "event": "results",
+            "sentiment": 0.0,
+            "material": 0.6,
+            "published_utc": "2026-12-23T11:59:00+00:00",
+            "count": 4
+          }
+        ]
+      },
+      "PETRONET.NS": {
+        "signal": {
+          "score": -0.279,
+          "strength": 0.212,
+          "material_count": 1,
+          "view": -0.059
+        },
+        "top": [
+          {
+            "title": "GAIL vs Petronet: PL Capital turns cautious on PSU stock, downgrades LNG major too | What should investors do? Target",
+            "source": "Livemint",
+            "event": "rating",
+            "sentiment": -1.0,
+            "material": 0.7,
+            "published_utc": "2026-12-22T10:33:00+00:00",
+            "count": 1
+          }
+        ]
+      },
+      "IOC.NS": {
+        "signal": {
+          "score": 0.435,
+          "strength": 1.0,
+          "material_count": 4,
+          "view": 0.435
+        },
+        "top": [
+          {
+            "title": "Indian Oil Plans New 47-Acre Petroleum Terminal In Patna's Bihta, Aims To Ease Heavy Fuel Tanker Movement In City",
+            "source": "Patna Press",
+            "event": "business",
+            "sentiment": 1.0,
+            "material": 0.7,
+            "published_utc": "2026-12-24T10:29:56+00:00",
+            "count": 1
+          },
+          {
+            "title": "Indian Oil Corporation dividend 2026: PSU stock announces interim payout | Here's amount, record date, history, returns",
+            "source": "Livemint",
+            "event": "payout",
+            "sentiment": 0.911,
+            "material": 0.6,
+            "published_utc": "2026-12-24T08:34:06+00:00",
+            "count": 19
+          },
+          {
+            "title": "Indian Oil (IOC) \u20b93 Dividend: 10% Tax Cut? Form 121 Deadline 30 Dec",
+            "source": "PSU Connect",
+            "event": "payout",
+            "sentiment": 1.0,
+            "material": 0.6,
+            "published_utc": "2026-12-23T10:55:00+00:00",
+            "count": 1
+          },
+          {
+            "title": "Kerala High Court grants bail to Indian Oil-Adani Gas employee in PNG leak blast case",
+            "source": "The Indian Express",
+            "event": "legal",
+            "sentiment": -1.0,
+            "material": 0.5,
+            "published_utc": "2026-12-23T13:00:23+00:00",
+            "count": 3
+          }
+        ]
+      },
+      "ITC.NS": {
+        "signal": {
+          "score": 1.0,
+          "strength": 0.464,
+          "material_count": 2,
+          "view": 0.464
+        },
+        "top": [
+          {
+            "title": "ITC shareholders approve final dividend, reappoint Hemant Bhargava",
+            "source": "scanx.trade",
+            "event": "payout",
+            "sentiment": 1.0,
+            "material": 0.6,
+            "published_utc": "2026-12-23T23:22:13+00:00",
+            "count": 1
+          },
+          {
+            "title": "ITC targets a bigger plate for Fresh Food with multichannel expansion",
+            "source": "Business Standard",
+            "event": "business",
+            "sentiment": 1.0,
+            "material": 0.5,
+            "published_utc": "2026-12-23T18:07:55+00:00",
+            "count": 1
+          }
+        ]
+      }
+    }
   }
 ]

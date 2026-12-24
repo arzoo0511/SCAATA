@@ -1,0 +1,102 @@
+{
+  "symbol": "ITC.NS",
+  "date": "2026-12-24",
+  "headlines": [
+    {
+      "title": "ITC shareholders approve final dividend, reappoint Hemant Bhargava",
+      "source": "scanx.trade",
+      "published_utc": "2026-12-23T23:22:13+00:00",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNRy1jS2tHNDMyYXkwUW1HNWVPbV9CQ3R6ZE9ja1ltTjMtQ2RpT3A0QUZLdUN0WGRoSkZ4T2hIZEQzYkVhTFlWaDdfWW9XeWd6MU5DMGEwd2FwV2R6SEg0TEgwVnV4TzB6SENyRzU3WUwxY2lRMzhQM1U1UmN1am1tVGx3VUhpOVhGYTBSTkdjdkd0ckNZaDVwZTVXbTVoVW4xRGpzWXVCZHA4Vl9kSjdBbTJ0aU0?oc=5",
+      "relevant": true,
+      "sentiment": 1.0,
+      "material": 0.6,
+      "scorer": "openai/gpt-oss-120b",
+      "event": "payout"
+    },
+    {
+      "title": "ITC targets a bigger plate for Fresh Food with multichannel expansion",
+      "source": "Business Standard",
+      "published_utc": "2026-12-23T18:07:55+00:00",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQT2prTXZOMlJCU3pfTDFPeV94T08zNmp5YW9RS2t5SWozRThVVndOUmZmUEFtZWJJVjFHMXd6UUNaZUU0SFczNlNVTE0zWS1KN3hhZ2h1cW11c1hYaEFLblZObHJ5TXpJMV82YkQ0d292R3hmeHBFNFo5bDZ3cEhybVVWc0hxWV9SbmN2U2tGZE9wME55V0pWc2JjaW9xT0tWd21ab3F1RFM5LTRLd05DS0dfTThEYVV0aER2Z2ZUYnFMT1VyNTAxb0gxRFJZWXFpY25UTNIB2gFBVV95cUxOdXVqdmJFa1hqem1uT0dLelFaSVVLNUtJRElnb1BVVEdHbE9NV0p0MnJ4SDJaSlU5MEpMaVF3T1dwSnJucGJZVEVENmNER3RGNUgzVm9HWldWRG52RDhBTW5rd1NvSDdBX2Zqelh4cHpIRmtQQjFvSUtiQmRUQzBLSWJhdndJYmZxUWVLb0FHWUVuNnhZbFZRX09kQlJ3bmU4cWg0emlQUUdMbEJ6NjBac1RjbklyM0tlX2pFamlhVVk5by1GQ3hnSHNkZmlXejJ5SW0yckxjT3pxZw?oc=5",
+      "relevant": true,
+      "sentiment": 1.0,
+      "material": 0.5,
+      "scorer": "openai/gpt-oss-120b",
+      "event": "business"
+    },
+    {
+      "title": "ITC, Adani Power, L&T among 8 stocks FIIs bought in November, says BofA",
+      "source": "IndiaIPO",
+      "published_utc": "2026-12-23T10:33:32+00:00",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNSzhRc3owZkV3bXJmRnZ3TWNEUU92bTlMUi1HckR4SFpWZzd1Q2NQVzhXX1hlQjA1RU1ZaHNyaWNvQjZuMnVTT0twTEdpMmVBQ0ZXSHNBRVRoWmU4SXVKbUVBYWNURV9CanZOY1BtcVVhLVZGbUE1Nnl1NGtXSjF0ZlM1WnN6NnB4dmNEU3ZDZzQyaGVVa2VaWTYzdG8zcXVEbWtURHBn?oc=5",
+      "relevant": false,
+      "sentiment": 0.0,
+      "material": 0.0,
+      "scorer": "openai/gpt-oss-120b",
+      "event": "other"
+    },
+    {
+      "title": "ITC rallies Wednesday, outperforms market",
+      "source": "MarketWatch",
+      "published_utc": "2026-12-23T10:32:00+00:00",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQYlpIYzFCSXVJM1c5M2lSM0k4ZWw2YXgwU251aWhuR2dDRF9wNC1uc0RqbDV5WS1WME9fVlpqeUp1bFROSFdzTDFCRVlXNzFpVExDTWtLVEhnMlNmTjJGY3ctek5MTk9VQjZtT1BiNVNXZ2ttM2I4SVdldjhycVJZakt0alBRX1VjSG4xTDZJdTNVS0FFRTVncTN6eGo?oc=5",
+      "relevant": false,
+      "sentiment": 0.0,
+      "material": 0.0,
+      "scorer": "openai/gpt-oss-120b",
+      "event": "other"
+    },
+    {
+      "title": "SRF, Dixon Technologies, Hindalco, ITC And More: 12 Stocks In Focus After Government Announces Four Duty Measures",
+      "source": "NDTV Profit",
+      "published_utc": "2026-12-23T02:41:19+00:00",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPdndvUndDaUZjV1BrVlJuYWF3VkM4WEVQd0VpYXVGZ0duRWYzSko3VWEyYjlDcWNfbXlONXZKZFNsNmZ2YjNYZ2JtMGlqM2FPNmctQ0JLamJmN3N4MnlJaDVvWlU1a0FUNk9HNWphRHlvZUJXaHpxZzZXR2NjeDEtRGhKMnRjY01iUDBVZWdPdkFhLVlaX0J4Y2VvTk9Lb1g5MmtFUlY5UExRdVN6WVVWQlJnYU5paEVKNXJ2RUx4enlDRXZUNWw5anJ6YmZtTDl6c3F2YU1PVdIB3wFBVV95cUxQRTBTR25WU184VFFhMTB3R0RPUDlNRnVoMk96clpZT0ZLRG5DTzNBTllxX0w0Rkl1VjFGVnIzM0l3NEtqVlpUc2ZxQUM3TkdzVUcwVUZqeVJWVzF0dUtfeUZUcndaSDVmTkZSUnM1bjBpVnpUUnFkQS12NU8wdHl4SUs2d3dtak9QeWlyVlphcFVJOWdwNHZIZXlTR3JOMGllclBOYnIyUGdONmg5MFRNbHBpSUliU0xCb2JpalAwanRFWVJ0OTQzTnRxWjNqTWFVdDV4RnYtQmFNYmM2NW80?oc=5",
+      "relevant": false,
+      "sentiment": 0.0,
+      "material": 0.0,
+      "scorer": "openai/gpt-oss-120b",
+      "event": "regulation"
+    },
+    {
+      "title": "ITC falls Tuesday, outperforms competitors",
+      "source": "MarketWatch",
+      "published_utc": "2026-12-22T10:32:00+00:00",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZjQ5RmUta2xuaFZSaHowTUtuSDNJUGg5NW9mZWdKWEY2SHFMbWlRTVdCd1dPNkVnQXdjN1VUN1ltSUp4dU1GTlYwOGdVZTAxNXNuVGNhcjRCYlYwNGEycG94cW9aMWYwcDloVUstQU9SQWN3MVEyVnltTEdzYURaSTF2ZGstdXF6cEdzR0J5QVQ4LUdvOFlWR0xhUHdTUQ?oc=5",
+      "relevant": false,
+      "sentiment": 0.0,
+      "material": 0.0,
+      "scorer": "openai/gpt-oss-120b",
+      "event": "other"
+    },
+    {
+      "title": "Top 20 Shares For Long-Term Investment In India For December 2026",
+      "source": "Samco",
+      "published_utc": "2026-12-22T06:51:02+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOa19lTDRSSlBMY0kzOUhFc2JXTGxaaE9FWld6VlNwMVZ6N3BENjZRa1FZdFFJbjdDQ1MwMHZ5eHFheS1abWJBZGRJMFJZM3h5OVNxYW04eE1WUjhLN0VBT0ktMDA1c21NMUc2TkJIb3ZpTUFXOFdYWUlWWDd5QlJtalRacl91WlVDOGgzUkxtUXNzUEd6WVB1NVZsZEtJZnpxZjBKbjBHN1F1ajZ1Sk9EZlpEX0JYYWNi?oc=5",
+      "relevant": false,
+      "sentiment": 0.0,
+      "material": 0.0,
+      "scorer": "openai/gpt-oss-120b",
+      "event": "business"
+    },
+    {
+      "title": "ITC Hotels\u2019 EPIQ Collection surpasses 1,000 keys across seven destinations",
+      "source": "Hospitality Net",
+      "published_utc": "2026-12-21T12:21:32+00:00",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPaDBqM0lKdlBFZmx0cVZNX19qRmI1YjU4dlJ0WXp1Ujc4OHJqSVhoejFjcnBRR3NRZzZRMG5qaUIwVVY1WGZuSWlZM0hMeXIwSEw0bloycU9CTnJfdjJlV2dwMVExN2ZpR3dUcUp0OGt0MElCS2d5cjdYcWxLUmFFRWZJa2dJZU15OTdxYTNBZnNPYkh3NzNGTC1NbzNwTExMY1dubFRvTmVWMGIyT2RmWUhHaEpTNzQ?oc=5",
+      "relevant": true,
+      "sentiment": 1.0,
+      "material": 0.4,
+      "scorer": "openai/gpt-oss-120b",
+      "event": "other"
+    }
+  ],
+  "signal": {
+    "score": 1.0,
+    "strength": 0.464,
+    "material_count": 2,
+    "view": 0.464
+  },
+  "scorer": "openai/gpt-oss-120b",
+  "fetched_utc": "2026-12-24T11:51:19.072848+00:00"
+}
