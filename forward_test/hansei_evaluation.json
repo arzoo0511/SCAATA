@@ -376,24 +376,24 @@
     ]
   },
   "significance": {
-    "backtest_cagr_edge": -0.0070474238977173975,
+    "backtest_cagr_edge": -0.007412233084705511,
     "daily_gap_volatility": 0.0048326243416483864
   },
   "backtest_reference": {
     "Full period": {
-      "cagr_diff": -0.0070474238977173975,
-      "hansei_max_drawdown": -0.27086065878524057,
-      "hold_max_drawdown": -0.3881028713774236
+      "cagr_diff": -0.007412233084705511,
+      "hansei_max_drawdown": -0.2708606448296091,
+      "hold_max_drawdown": -0.3881027978179487
     },
     "First half": {
-      "cagr_diff": -0.017746099936745585,
-      "hansei_max_drawdown": -0.27086065878524057,
-      "hold_max_drawdown": -0.3881028713774236
+      "cagr_diff": -0.017746112518049362,
+      "hansei_max_drawdown": -0.2708606448296091,
+      "hold_max_drawdown": -0.3881027978179487
     },
     "Second half": {
-      "cagr_diff": -0.014208982566829675,
-      "hansei_max_drawdown": -0.1393463003246088,
-      "hold_max_drawdown": -0.2048452900967745
+      "cagr_diff": -0.015389483430224837,
+      "hansei_max_drawdown": -0.1393463145540738,
+      "hold_max_drawdown": -0.20484528902726837
     }
   }
 }
