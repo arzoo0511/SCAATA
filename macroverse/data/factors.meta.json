@@ -1,12 +1,12 @@
 {
   "source": "Yahoo Finance via yfinance: market=^NSEI, crude=BZ=F, rupee=INR=X",
-  "retrieved_utc": "2026-12-19T09:29:38+00:00",
+  "retrieved_utc": "2026-12-26T10:25:16+00:00",
   "first": {
     "market": "2007-09-17",
     "crude": "2007-07-30",
     "rupee": "2006-01-02"
   },
-  "last": "2026-12-19",
-  "rows": 5469,
-  "sha256": "e2be38c08d5ab88fa758a378aa751450b9dfed6cad19c62e9412ec049ae9fb5b"
+  "last": "2026-12-26",
+  "rows": 5473,
+  "sha256": "ba2984d236dbf857fafbc02c52143aa22c6759fc80ce027a482e0a69ab42eb6b"
 }
