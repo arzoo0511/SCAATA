@@ -17843,5 +17843,249 @@
         ]
       }
     }
+  },
+  {
+    "session": "2026-12-28",
+    "ran_utc": "2026-12-29T09:48:33.144634+00:00",
+    "equity": 10992.86,
+    "benchmark_equity": 11689.76,
+    "filled": [],
+    "decisions": [
+      {
+        "symbol": "HDFCBANK.NS",
+        "score": 0.141,
+        "target_exposure": 1.0,
+        "current_exposure": 1.17,
+        "action": "HOLD",
+        "reasons": [
+          "Holding at 117%: no strong reason to change",
+          "trend supportive (+0.90, trusted 23%)",
+          "news against (-0.58, trusted 35%)"
+        ],
+        "views": {
+          "trend": 0.896,
+          "volatility": -0.0,
+          "momentum": 0.521,
+          "news": -0.584
+        },
+        "shadow": {
+          "relstr": 0.061,
+          "rebound": 0.0
+        },
+        "value": 2572.65
+      },
+      {
+        "symbol": "ICICIBANK.NS",
+        "score": 0.259,
+        "target_exposure": 1.0,
+        "current_exposure": 0.749,
+        "action": "HOLD",
+        "reasons": [
+          "Holding 1 share(s): no whole number is usefully closer to 100% of its share",
+          "Rebalancing ICICIBANK: underweight at 15% of the book vs 20% target",
+          "trend supportive (+0.98, trusted 23%)",
+          "momentum supportive (+0.84, trusted 26%)"
+        ],
+        "views": {
+          "trend": 0.98,
+          "volatility": -0.347,
+          "momentum": 0.839,
+          "news": -0.376
+        },
+        "shadow": {
+          "relstr": 0.605,
+          "rebound": 0.0
+        },
+        "value": 1646.0
+      },
+      {
+        "symbol": "PETRONET.NS",
+        "score": 0.408,
+        "target_exposure": 1.0,
+        "current_exposure": 0.941,
+        "action": "HOLD",
+        "reasons": [
+          "Holding at 94%: no strong reason to change",
+          "trend supportive (+0.99, trusted 23%)",
+          "momentum supportive (+0.79, trusted 26%)"
+        ],
+        "views": {
+          "trend": 0.991,
+          "volatility": -0.207,
+          "momentum": 0.787,
+          "news": 0.02
+        },
+        "shadow": {
+          "relstr": 0.499,
+          "rebound": 0.0
+        },
+        "value": 2068.8
+      },
+      {
+        "symbol": "IOC.NS",
+        "score": 0.262,
+        "target_exposure": 1.0,
+        "current_exposure": 1.003,
+        "action": "HOLD",
+        "reasons": [
+          "Holding at 100%: no strong reason to change",
+          "news supportive (+0.40, trusted 35%)",
+          "trend supportive (+0.55, trusted 23%)"
+        ],
+        "views": {
+          "trend": 0.553,
+          "volatility": -0.0,
+          "momentum": -0.027,
+          "news": 0.402
+        },
+        "shadow": {
+          "relstr": -0.496,
+          "rebound": 0.0
+        },
+        "value": 2204.7
+      },
+      {
+        "symbol": "ITC.NS",
+        "score": 0.239,
+        "target_exposure": 1.0,
+        "current_exposure": 0.811,
+        "action": "HOLD",
+        "reasons": [
+          "Holding at 81%: no strong reason to change",
+          "trend supportive (+0.51, trusted 23%)",
+          "momentum supportive (+0.36, trusted 26%)"
+        ],
+        "views": {
+          "trend": 0.505,
+          "volatility": -0.0,
+          "momentum": 0.365,
+          "news": 0.076
+        },
+        "shadow": {
+          "relstr": -0.134,
+          "rebound": 0.0
+        },
+        "value": 1783.2
+      }
+    ],
+    "weights": {
+      "trend": 0.2338,
+      "volatility": 0.1616,
+      "momentum": 0.2578,
+      "news": 0.3469
+    },
+    "lessons_learned": 1,
+    "news": {
+      "HDFCBANK.NS": {
+        "signal": {
+          "score": -0.927,
+          "strength": 0.63,
+          "material_count": 0,
+          "view": -0.584
+        },
+        "top": []
+      },
+      "ICICIBANK.NS": {
+        "signal": {
+          "score": -0.376,
+          "strength": 1.0,
+          "material_count": 3,
+          "view": -0.376
+        },
+        "top": [
+          {
+            "title": "Chanda Kochhar appears before Enforcement Directorate in ICICI-Videocon bank loan case",
+            "source": "Mumbai Mirror",
+            "event": "other",
+            "sentiment": -1.0,
+            "material": 0.9,
+            "published_utc": "2026-12-28T22:20:09+00:00",
+            "count": 1
+          },
+          {
+            "title": "Delhi consumer commission orders ICICI Bank to pay Rs 6 lakh over rejected tuition draft",
+            "source": "NYOOOZ",
+            "event": "other",
+            "sentiment": -0.8,
+            "material": 0.7,
+            "published_utc": "2026-12-28T10:39:53+00:00",
+            "count": 1
+          },
+          {
+            "title": "Moneyboxx Finance secures term loan from ICICI Bank, lender base expands to 12 banks",
+            "source": "CNBC TV18",
+            "event": "business",
+            "sentiment": 0.25,
+            "material": 0.5,
+            "published_utc": "2026-12-28T09:19:42+00:00",
+            "count": 2
+          }
+        ]
+      },
+      "PETRONET.NS": {
+        "signal": {
+          "score": 0.348,
+          "strength": 0.058,
+          "material_count": 0,
+          "view": 0.02
+        },
+        "top": []
+      },
+      "IOC.NS": {
+        "signal": {
+          "score": 0.402,
+          "strength": 1.0,
+          "material_count": 5,
+          "view": 0.402
+        },
+        "top": [
+          {
+            "title": "Indian OMCs face \u20b91.4 lakh crore funding requirement in FY27 amid crude price volatility: CareEdge",
+            "source": "ET Manufacturing",
+            "event": "crude",
+            "sentiment": -1.0,
+            "material": 0.7,
+            "published_utc": "2026-12-27T12:48:52+00:00",
+            "count": 1
+          },
+          {
+            "title": "Indian Oil Corporation dividend record date on Dec 30: Last day to buy for payout",
+            "source": "Upstox",
+            "event": "payout",
+            "sentiment": 1.0,
+            "material": 0.5,
+            "published_utc": "2026-12-29T03:32:28+00:00",
+            "count": 1
+          },
+          {
+            "title": "Indian Oil dividend 2026 record date soon: Check amount, stock returns, deadline to buy share for eligibility",
+            "source": "Livemint",
+            "event": "payout",
+            "sentiment": 1.0,
+            "material": 0.5,
+            "published_utc": "2026-12-28T14:47:08+00:00",
+            "count": 1
+          },
+          {
+            "title": "Indian Oil Dividend: OMC To Trade Ex-Dividend This Week; Check Last Date To Qualify",
+            "source": "NDTV Profit",
+            "event": "payout",
+            "sentiment": 1.0,
+            "material": 0.5,
+            "published_utc": "2026-12-28T11:15:44+00:00",
+            "count": 3
+          }
+        ]
+      },
+      "ITC.NS": {
+        "signal": {
+          "score": 0.178,
+          "strength": 0.429,
+          "material_count": 0,
+          "view": 0.076
+        },
+        "top": []
+      }
+    }
   }
 ]
