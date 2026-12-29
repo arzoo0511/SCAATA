@@ -18087,5 +18087,277 @@
         "top": []
       }
     }
+  },
+  {
+    "session": "2026-12-29",
+    "ran_utc": "2026-12-29T12:56:56.098566+00:00",
+    "equity": 10964.15,
+    "benchmark_equity": 11663.06,
+    "filled": [],
+    "decisions": [
+      {
+        "symbol": "HDFCBANK.NS",
+        "score": 0.045,
+        "target_exposure": 1.0,
+        "current_exposure": 1.164,
+        "action": "HOLD",
+        "reasons": [
+          "Holding at 116%: no strong reason to change",
+          "news against (-0.81, trusted 34%)",
+          "trend supportive (+0.87, trusted 23%)"
+        ],
+        "views": {
+          "trend": 0.872,
+          "volatility": -0.0,
+          "momentum": 0.47,
+          "news": -0.815
+        },
+        "shadow": {
+          "relstr": 0.08,
+          "rebound": 0.0
+        },
+        "value": 2552.25
+      },
+      {
+        "symbol": "ICICIBANK.NS",
+        "score": 0.366,
+        "target_exposure": 1.0,
+        "current_exposure": 0.749,
+        "action": "HOLD",
+        "reasons": [
+          "Holding 1 share(s): no whole number is usefully closer to 100% of its share",
+          "Rebalancing ICICIBANK: underweight at 15% of the book vs 20% target",
+          "trend supportive (+0.98, trusted 23%)",
+          "momentum supportive (+0.78, trusted 26%)"
+        ],
+        "views": {
+          "trend": 0.978,
+          "volatility": -0.0,
+          "momentum": 0.783,
+          "news": -0.188
+        },
+        "shadow": {
+          "relstr": 0.554,
+          "rebound": 0.0
+        },
+        "value": 1642.1
+      },
+      {
+        "symbol": "PETRONET.NS",
+        "score": 0.43,
+        "target_exposure": 1.0,
+        "current_exposure": 0.939,
+        "action": "HOLD",
+        "reasons": [
+          "Holding at 94%: no strong reason to change",
+          "trend supportive (+0.99, trusted 23%)",
+          "momentum supportive (+0.81, trusted 26%)"
+        ],
+        "views": {
+          "trend": 0.99,
+          "volatility": -0.0,
+          "momentum": 0.807,
+          "news": -0.027
+        },
+        "shadow": {
+          "relstr": 0.597,
+          "rebound": 0.0
+        },
+        "value": 2058.9
+      },
+      {
+        "symbol": "IOC.NS",
+        "score": 0.243,
+        "target_exposure": 1.0,
+        "current_exposure": 1.006,
+        "action": "HOLD",
+        "reasons": [
+          "Holding at 101%: no strong reason to change",
+          "trend supportive (+0.56, trusted 23%)",
+          "news supportive (+0.28, trusted 34%)"
+        ],
+        "views": {
+          "trend": 0.561,
+          "volatility": -0.0,
+          "momentum": 0.074,
+          "news": 0.279
+        },
+        "shadow": {
+          "relstr": -0.341,
+          "rebound": 0.0
+        },
+        "value": 2205.0
+      },
+      {
+        "symbol": "ITC.NS",
+        "score": 0.23,
+        "target_exposure": 1.0,
+        "current_exposure": 0.816,
+        "action": "HOLD",
+        "reasons": [
+          "Holding at 82%: no strong reason to change",
+          "trend supportive (+0.53, trusted 23%)",
+          "momentum supportive (+0.33, trusted 26%)"
+        ],
+        "views": {
+          "trend": 0.533,
+          "volatility": -0.0,
+          "momentum": 0.326,
+          "news": 0.064
+        },
+        "shadow": {
+          "relstr": -0.092,
+          "rebound": 0.0
+        },
+        "value": 1788.3
+      }
+    ],
+    "weights": {
+      "trend": 0.2285,
+      "volatility": 0.1663,
+      "momentum": 0.2639,
+      "news": 0.3412
+    },
+    "lessons_learned": 1,
+    "news": {
+      "HDFCBANK.NS": {
+        "signal": {
+          "score": -0.815,
+          "strength": 1.0,
+          "material_count": 3,
+          "view": -0.815
+        },
+        "top": [
+          {
+            "title": "US court names Dutch fund lead plaintiff in securities lawsuit against HDFC Bank",
+            "source": "tennews.in",
+            "event": "legal",
+            "sentiment": -1.0,
+            "material": 0.8,
+            "published_utc": "2026-12-29T09:19:51+00:00",
+            "count": 1
+          },
+          {
+            "title": "HDFC Bank Faces US Class-Action Lawsuit Over MSRDC Disclosures",
+            "source": "Sahi",
+            "event": "legal",
+            "sentiment": -1.0,
+            "material": 0.8,
+            "published_utc": "2026-12-29T07:50:51+00:00",
+            "count": 1
+          },
+          {
+            "title": "HDFC Bank US Class Action: Dutch Fund Appointed Lead Plaintiff With $7.9 Million Losses",
+            "source": "NDTV Profit",
+            "event": "management",
+            "sentiment": -1.0,
+            "material": 0.8,
+            "published_utc": "2026-12-29T07:42:22+00:00",
+            "count": 1
+          }
+        ]
+      },
+      "ICICIBANK.NS": {
+        "signal": {
+          "score": -0.188,
+          "strength": 1.0,
+          "material_count": 4,
+          "view": -0.188
+        },
+        "top": [
+          {
+            "title": "Chanda Kochhar appears before Enforcement Directorate in ICICI-Videocon bank loan case",
+            "source": "Mumbai Mirror",
+            "event": "other",
+            "sentiment": -1.0,
+            "material": 0.9,
+            "published_utc": "2026-12-28T22:20:09+00:00",
+            "count": 1
+          },
+          {
+            "title": "Delhi consumer commission orders ICICI Bank to pay Rs 6 lakh over rejected tuition draft",
+            "source": "NYOOOZ",
+            "event": "other",
+            "sentiment": -0.8,
+            "material": 0.7,
+            "published_utc": "2026-12-28T10:39:53+00:00",
+            "count": 1
+          },
+          {
+            "title": "ICICI BANK BIGGEST WEALTH CREATOR, RIL TOP LAGGARD | Financial Express Mumbai - newspaper",
+            "source": "Magzter",
+            "event": "other",
+            "sentiment": 0.7,
+            "material": 0.5,
+            "published_utc": "2026-12-29T06:26:54+00:00",
+            "count": 1
+          },
+          {
+            "title": "Moneyboxx Finance secures term loan from ICICI Bank, lender base expands to 12 banks",
+            "source": "CNBC TV18",
+            "event": "business",
+            "sentiment": 0.25,
+            "material": 0.5,
+            "published_utc": "2026-12-28T09:19:42+00:00",
+            "count": 2
+          }
+        ]
+      },
+      "PETRONET.NS": {
+        "signal": {
+          "score": -0.291,
+          "strength": 0.092,
+          "material_count": 0,
+          "view": -0.027
+        },
+        "top": []
+      },
+      "IOC.NS": {
+        "signal": {
+          "score": 0.279,
+          "strength": 1.0,
+          "material_count": 3,
+          "view": 0.279
+        },
+        "top": [
+          {
+            "title": "Indian OMCs face \u20b91.4 lakh crore funding requirement in FY27 amid crude price volatility: CareEdge",
+            "source": "ET Manufacturing",
+            "event": "crude",
+            "sentiment": -1.0,
+            "material": 0.7,
+            "published_utc": "2026-12-27T12:48:52+00:00",
+            "count": 1
+          },
+          {
+            "title": "Maharatna PSU Dividend: Last day to Buy! Rs 3/share cash reward for shareholders",
+            "source": "Zee Business",
+            "event": "payout",
+            "sentiment": 1.0,
+            "material": 0.5,
+            "published_utc": "2026-12-29T08:43:16+00:00",
+            "count": 9
+          },
+          {
+            "title": "10 high dividend yield stocks for 2027: Coal India, REC, PTL Enterprises, Indian Oil and others to watch | List",
+            "source": "Livemint",
+            "event": "rates",
+            "sentiment": 1.0,
+            "material": 0.5,
+            "published_utc": "2026-12-27T06:01:51+00:00",
+            "count": 1
+          }
+        ]
+      },
+      "ITC.NS": {
+        "signal": {
+          "score": 0.178,
+          "strength": 0.359,
+          "material_count": 0,
+          "view": 0.064
+        },
+        "top": []
+      }
+    }
   }
 ]

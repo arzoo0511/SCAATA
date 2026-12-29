@@ -9,7 +9,7 @@
     "ITC.NS"
   ],
   "sleeve": 2000.0,
-  "cash": 717.5104690436091,
+  "cash": 717.6007609968281,
   "positions": {
     "ICICIBANK.NS": {
       "qty": 1,
@@ -629,10 +629,17 @@
       "benchmark_equity": 11689.76,
       "cash": 717.51,
       "holdings": 5
+    },
+    {
+      "date": "2026-12-29",
+      "equity": 10964.15,
+      "benchmark_equity": 11663.06,
+      "cash": 717.6,
+      "holdings": 5
     }
   ],
   "benchmark": {
-    "cash": 130.941918213145,
+    "cash": 130.95839602366317,
     "positions": {
       "HDFCBANK.NS": {
         "qty": 2,
@@ -659,9 +666,9 @@
     "started_on": "2026-09-24",
     "to_reinvest": 49.0
   },
-  "cash_accrued_through": "2026-12-28",
-  "last_session": "2026-12-28",
-  "last_run_utc": "2026-12-29T09:48:33.144634+00:00",
+  "cash_accrued_through": "2026-12-29",
+  "last_session": "2026-12-29",
+  "last_run_utc": "2026-12-29T12:56:56.098566+00:00",
   "actions": [
     {
       "symbol": "PETRONET.NS",
