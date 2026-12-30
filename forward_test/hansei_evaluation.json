@@ -1,94 +1,94 @@
 {
-  "as_of": "2026-12-29",
+  "as_of": "2026-12-30",
   "performance": {
-    "sessions": 64,
+    "sessions": 65,
     "first": "2026-09-24",
-    "last": "2026-12-29",
-    "hansei_return": 0.09641499999999992,
-    "hold_return": 0.16630599999999984,
-    "gap": -0.06989099999999993,
+    "last": "2026-12-30",
+    "hansei_return": 0.08378400000000008,
+    "hold_return": 0.1509959999999999,
+    "gap": -0.06721199999999983,
     "hansei_max_drawdown": -0.020474047230953585,
     "hold_max_drawdown": -0.026440999999999937,
     "sessions_ahead": 22,
-    "gap_from_exposure": -0.0668501913385744,
-    "gap_from_selection": -0.0030408086614255314,
-    "average_invested": 0.6119360217136104,
+    "gap_from_exposure": -0.06501878863251687,
+    "gap_from_selection": -0.002193211367482961,
+    "average_invested": 0.6168235770914224,
     "same_exposure_max_drawdown": -0.019126173636285215,
-    "constant_mix_max_drawdown": -0.015306892010063744,
-    "constant_mix_return": 0.10525663701719745,
-    "daily_gap_volatility": 0.004755740458411419,
-    "hansei_volatility": 0.11688751492587095,
-    "hold_volatility": 0.18013659079364164,
-    "volatility_ratio": 0.6488826862487551,
-    "hansei_sharpe": 3.15589242825779,
-    "hansei_sharpe_se": 2.0038844361594363,
-    "hold_sharpe": 3.4483216793713374,
-    "hold_sharpe_se": 2.007705241449311,
-    "days_observed": 63,
-    "gap_per_year": -0.24415697893230992,
-    "gap_per_year_se": 0.14859341072025628,
-    "gap_t": -1.6431211703725057,
-    "gap_per_year_low": -0.5354000639440122,
-    "gap_per_year_high": 0.0470861060793924
+    "constant_mix_max_drawdown": -0.01544404113735487,
+    "constant_mix_return": 0.09711633950458287,
+    "daily_gap_volatility": 0.004729122820693447,
+    "hansei_volatility": 0.11876683921029867,
+    "hold_volatility": 0.18134039215528977,
+    "volatility_ratio": 0.6549386918089015,
+    "hansei_sharpe": 2.6825350312930216,
+    "hansei_sharpe_se": 1.9827301139190672,
+    "hold_sharpe": 3.092749882683887,
+    "hold_sharpe_se": 1.9873920997378254,
+    "days_observed": 64,
+    "gap_per_year": -0.23403860486969297,
+    "gap_per_year_se": 0.14660280744149684,
+    "gap_t": -1.5964128447068666,
+    "gap_per_year_low": -0.5213801074550268,
+    "gap_per_year_high": 0.05330289771564084
   },
   "advisors": {
     "5_sessions": {
       "trend": {
-        "judged": 286,
-        "hit_rate": 0.5454545454545454,
-        "correlation": -0.08486635725567294
+        "judged": 291,
+        "hit_rate": 0.5395189003436426,
+        "correlation": -0.0945881569397205
       },
       "volatility": {
-        "judged": 120,
-        "hit_rate": 0.30833333333333335,
-        "correlation": 0.06083794510761419
+        "judged": 122,
+        "hit_rate": 0.319672131147541,
+        "correlation": 0.058757503570102246
       },
       "momentum": {
-        "judged": 282,
-        "hit_rate": 0.4929078014184397,
-        "correlation": -0.11175230099613231
+        "judged": 287,
+        "hit_rate": 0.4878048780487805,
+        "correlation": -0.11922247024504784
       },
       "news": {
-        "judged": 230,
-        "hit_rate": 0.5217391304347826,
-        "correlation": 0.030333926117656326
+        "judged": 234,
+        "hit_rate": 0.5170940170940171,
+        "correlation": 0.030018471653217835
       },
       "relstr": {
-        "judged": 154,
-        "hit_rate": 0.5194805194805194,
-        "correlation": 0.01125898972729481
+        "judged": 159,
+        "hit_rate": 0.5094339622641509,
+        "correlation": 0.011345682378941648
       },
       "rebound": {
         "judged": 2,
         "hit_rate": 1.0,
-        "correlation": 0.20366854567745707
+        "correlation": 0.20113700735134185
       }
     },
     "20_sessions": {
       "trend": {
-        "judged": 213,
-        "hit_rate": 0.539906103286385,
-        "correlation": -0.25973985550430595
+        "judged": 217,
+        "hit_rate": 0.5345622119815668,
+        "correlation": -0.2829812446217481
       },
       "volatility": {
-        "judged": 93,
-        "hit_rate": 0.12903225806451613,
-        "correlation": 0.012569710583103673
+        "judged": 96,
+        "hit_rate": 0.14583333333333334,
+        "correlation": 0.023619407821070346
       },
       "momentum": {
-        "judged": 217,
-        "hit_rate": 0.4838709677419355,
-        "correlation": -0.04914993787472187
+        "judged": 222,
+        "hit_rate": 0.4864864864864865,
+        "correlation": -0.04732339840307168
       },
       "news": {
-        "judged": 175,
-        "hit_rate": 0.6628571428571428,
-        "correlation": 0.03464697045826995
+        "judged": 178,
+        "hit_rate": 0.6629213483146067,
+        "correlation": 0.02384240106287618
       },
       "relstr": {
-        "judged": 89,
-        "hit_rate": 0.5056179775280899,
-        "correlation": 0.1457916605414203
+        "judged": 94,
+        "hit_rate": 0.5106382978723404,
+        "correlation": 0.1455244892109552
       },
       "rebound": {
         "judged": 0,
@@ -98,13 +98,13 @@
     }
   },
   "trust": {
-    "trend": 0.2285,
-    "volatility": 0.1663,
-    "momentum": 0.2639,
-    "news": 0.3412
+    "trend": 0.2223,
+    "volatility": 0.1703,
+    "momentum": 0.2678,
+    "news": 0.3396
   },
   "health": {
-    "last_session": "2026-12-29",
+    "last_session": "2026-12-30",
     "weekdays_without_a_session": [
       "2026-10-02",
       "2026-10-20",
@@ -378,7 +378,7 @@
   },
   "significance": {
     "backtest_cagr_edge": -0.007412233084705511,
-    "daily_gap_volatility": 0.004755740458411419
+    "daily_gap_volatility": 0.004729122820693447
   },
   "backtest_reference": {
     "Full period": {

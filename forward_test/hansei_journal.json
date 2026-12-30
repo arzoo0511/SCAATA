@@ -18359,5 +18359,306 @@
         "top": []
       }
     }
+  },
+  {
+    "session": "2026-12-30",
+    "ran_utc": "2026-12-30T12:09:44.984179+00:00",
+    "equity": 10837.84,
+    "benchmark_equity": 11509.96,
+    "filled": [],
+    "decisions": [
+      {
+        "symbol": "HDFCBANK.NS",
+        "score": 0.184,
+        "target_exposure": 1.0,
+        "current_exposure": 1.151,
+        "action": "HOLD",
+        "reasons": [
+          "Holding at 115%: no strong reason to change",
+          "trend supportive (+0.78, trusted 22%)",
+          "momentum supportive (+0.56, trusted 27%)"
+        ],
+        "views": {
+          "trend": 0.775,
+          "volatility": -0.0,
+          "momentum": 0.557,
+          "news": -0.405
+        },
+        "shadow": {
+          "relstr": 0.016,
+          "rebound": 0.0
+        },
+        "value": 2495.4
+      },
+      {
+        "symbol": "ICICIBANK.NS",
+        "score": 0.251,
+        "target_exposure": 1.0,
+        "current_exposure": 0.744,
+        "action": "HOLD",
+        "reasons": [
+          "Holding 1 share(s): no whole number is usefully closer to 100% of its share",
+          "Rebalancing ICICIBANK: underweight at 15% of the book vs 20% target",
+          "momentum supportive (+0.91, trusted 27%)",
+          "trend supportive (+0.96, trusted 22%)"
+        ],
+        "views": {
+          "trend": 0.961,
+          "volatility": -0.0,
+          "momentum": 0.905,
+          "news": -0.603
+        },
+        "shadow": {
+          "relstr": 0.708,
+          "rebound": 0.0
+        },
+        "value": 1612.0
+      },
+      {
+        "symbol": "PETRONET.NS",
+        "score": 0.447,
+        "target_exposure": 1.0,
+        "current_exposure": 0.928,
+        "action": "HOLD",
+        "reasons": [
+          "Holding at 93%: no strong reason to change",
+          "momentum supportive (+0.90, trusted 27%)",
+          "trend supportive (+0.98, trusted 22%)"
+        ],
+        "views": {
+          "trend": 0.978,
+          "volatility": -0.063,
+          "momentum": 0.896,
+          "news": 0.0
+        },
+        "shadow": {
+          "relstr": 0.686,
+          "rebound": 0.0
+        },
+        "value": 2010.6
+      },
+      {
+        "symbol": "IOC.NS",
+        "score": 0.236,
+        "target_exposure": 1.0,
+        "current_exposure": 1.014,
+        "action": "HOLD",
+        "reasons": [
+          "Holding at 101%: no strong reason to change",
+          "trend supportive (+0.70, trusted 22%)",
+          "momentum supportive (+0.23, trusted 27%)"
+        ],
+        "views": {
+          "trend": 0.705,
+          "volatility": -0.0,
+          "momentum": 0.235,
+          "news": 0.049
+        },
+        "shadow": {
+          "relstr": -0.357,
+          "rebound": 0.0
+        },
+        "value": 2198.55
+      },
+      {
+        "symbol": "ITC.NS",
+        "score": 0.197,
+        "target_exposure": 1.0,
+        "current_exposure": 0.811,
+        "action": "HOLD",
+        "reasons": [
+          "Holding at 81%: no strong reason to change",
+          "momentum supportive (+0.43, trusted 27%)",
+          "trend supportive (+0.36, trusted 22%)"
+        ],
+        "views": {
+          "trend": 0.361,
+          "volatility": -0.0,
+          "momentum": 0.426,
+          "news": 0.007
+        },
+        "shadow": {
+          "relstr": -0.157,
+          "rebound": 0.0
+        },
+        "value": 1758.6
+      }
+    ],
+    "corporate_actions": [
+      {
+        "symbol": "IOC.NS",
+        "date": "2026-12-30",
+        "kind": "dividend",
+        "amount": 3.0,
+        "paid": 45.0,
+        "paid_holding": 42.0,
+        "factor": 0.9795918367346939
+      }
+    ],
+    "weights": {
+      "trend": 0.2223,
+      "volatility": 0.1703,
+      "momentum": 0.2678,
+      "news": 0.3396
+    },
+    "lessons_learned": 1,
+    "news": {
+      "HDFCBANK.NS": {
+        "signal": {
+          "score": -0.405,
+          "strength": 1.0,
+          "material_count": 4,
+          "view": -0.405
+        },
+        "top": [
+          {
+            "title": "Dutch fund named lead plaintiff in US class action against HDFC Bank",
+            "source": "Rediff.com",
+            "event": "other",
+            "sentiment": -1.0,
+            "material": 0.8,
+            "published_utc": "2026-12-30T08:19:11+00:00",
+            "count": 16
+          },
+          {
+            "title": "Top 10@10: Tata Trust gets meeting relief, HDFC lands in US court spotlight, crypto disclosures jump",
+            "source": "LinkedIn",
+            "event": "legal",
+            "sentiment": -1.0,
+            "material": 0.7,
+            "published_utc": "2026-12-29T16:30:06+00:00",
+            "count": 1
+          },
+          {
+            "title": "HDFC Bank Faces U.S. Lawsuit: Will The Stock Recover And Can It Still Hit The \u20b91,100 Target",
+            "source": "Business Today",
+            "event": "legal",
+            "sentiment": -1.0,
+            "material": 0.6,
+            "published_utc": "2026-12-29T11:34:42+00:00",
+            "count": 1
+          },
+          {
+            "title": "ICICI Securities Adjusts HDFC Bank's Price Target to 1,000 Indian Rupees",
+            "source": "www.marketscreener.com",
+            "event": "other",
+            "sentiment": 1.0,
+            "material": 0.5,
+            "published_utc": "2026-12-30T02:31:07+00:00",
+            "count": 1
+          }
+        ]
+      },
+      "ICICIBANK.NS": {
+        "signal": {
+          "score": -0.603,
+          "strength": 1.0,
+          "material_count": 4,
+          "view": -0.603
+        },
+        "top": [
+          {
+            "title": "\u20b9229 Crore GST Demand Lands On ICICI Bank, Lender To Contest Tax Order & \u20b923 Crore Penalty",
+            "source": "Free Press Journal",
+            "event": "deal",
+            "sentiment": -1.0,
+            "material": 0.9,
+            "published_utc": "2026-12-30T11:52:32+00:00",
+            "count": 3
+          },
+          {
+            "title": "ICICI Bank (NSE:ICICIBANK): Why Has a GST Authority Upheld a Rs 229 Crore Demand?",
+            "source": "Kalkine India",
+            "event": "regulation",
+            "sentiment": -1.0,
+            "material": 0.9,
+            "published_utc": "2026-12-30T11:08:00+00:00",
+            "count": 1
+          },
+          {
+            "title": "Chanda Kochhar appears before Enforcement Directorate in ICICI-Videocon bank loan case",
+            "source": "Mumbai Mirror",
+            "event": "other",
+            "sentiment": -1.0,
+            "material": 0.8,
+            "published_utc": "2026-12-29T22:52:58+00:00",
+            "count": 1
+          },
+          {
+            "title": "ED questions former ICICI Bank Ceo Chanda Kochhar, Videocon chairman Venugopal Dhoot",
+            "source": "Mumbai Mirror",
+            "event": "management",
+            "sentiment": -1.0,
+            "material": 0.8,
+            "published_utc": "2026-12-29T22:38:27+00:00",
+            "count": 1
+          }
+        ]
+      },
+      "PETRONET.NS": {
+        "signal": {
+          "score": 0.0,
+          "strength": 0.0,
+          "material_count": 0,
+          "view": 0.0
+        },
+        "top": []
+      },
+      "IOC.NS": {
+        "signal": {
+          "score": 0.049,
+          "strength": 1.0,
+          "material_count": 8,
+          "view": 0.049
+        },
+        "top": [
+          {
+            "title": "India's Two Largest State-Owned Refiners Fully Switch to Buying Dollars on the Open Market as Central Bank's Special Window Winds Down",
+            "source": "BigGo Finance",
+            "event": "other",
+            "sentiment": 0.235,
+            "material": 0.6,
+            "published_utc": "2026-12-30T08:52:05+00:00",
+            "count": 8
+          },
+          {
+            "title": "Rs 74,000-cr silent bill squeezes India's oil companies",
+            "source": "The Economic Times",
+            "event": "other",
+            "sentiment": -0.4,
+            "material": 0.6,
+            "published_utc": "2026-12-30T07:46:10+00:00",
+            "count": 1
+          },
+          {
+            "title": "Indian Oil and Bharat Petroleum take crude-dollar shopping back to market, report says",
+            "source": "Digg",
+            "event": "crude",
+            "sentiment": 0.3,
+            "material": 0.6,
+            "published_utc": "2026-12-30T03:30:32+00:00",
+            "count": 1
+          },
+          {
+            "title": "India's oil PSUs absorbed \u20b95,323 crore in ATF losses during Hormuz crisis as Cabinet's \u20b910,000 crore fund sat unused",
+            "source": "Swarajya",
+            "event": "crude",
+            "sentiment": -0.4,
+            "material": 0.6,
+            "published_utc": "2026-12-29T09:01:10+00:00",
+            "count": 1
+          }
+        ]
+      },
+      "ITC.NS": {
+        "signal": {
+          "score": 0.04,
+          "strength": 0.185,
+          "material_count": 0,
+          "view": 0.007
+        },
+        "top": []
+      }
+    }
   }
 ]

@@ -1,9 +1,9 @@
 {
   "weights": {
-    "trend": 0.2285,
-    "volatility": 0.1663,
-    "momentum": 0.2639,
-    "news": 0.3412
+    "trend": 0.2223,
+    "volatility": 0.1703,
+    "momentum": 0.2678,
+    "news": 0.3396
   },
   "observations": [
     {
@@ -54,7 +54,7 @@
         "momentum": 0.142,
         "news": -0.418
       },
-      "close": 136.27000427246094,
+      "close": 133.48898377710458,
       "judged": true,
       "forward_return": -0.0435
     },
@@ -119,7 +119,7 @@
         "momentum": 0.166,
         "news": 0.049
       },
-      "close": 135.6999969482422,
+      "close": 132.9306092554209,
       "judged": true,
       "forward_return": -0.0328
     },
@@ -184,7 +184,7 @@
         "momentum": 0.127,
         "news": 0.0
       },
-      "close": 133.32000732421875,
+      "close": 130.59919084821428,
       "judged": true,
       "forward_return": -0.0275
     },
@@ -249,7 +249,7 @@
         "momentum": 0.301,
         "news": 0.0
       },
-      "close": 131.3300018310547,
+      "close": 128.64979771205356,
       "judged": true,
       "forward_return": -0.0107
     },
@@ -314,7 +314,7 @@
         "momentum": 0.182,
         "news": 0.092
       },
-      "close": 134.92999267578125,
+      "close": 132.17631935586735,
       "judged": true,
       "forward_return": -0.0392
     },
@@ -379,7 +379,7 @@
         "momentum": 0.185,
         "news": 0.061
       },
-      "close": 131.33999633789062,
+      "close": 128.65958824936223,
       "judged": true,
       "forward_return": 0.021
     },
@@ -444,7 +444,7 @@
         "momentum": 0.122,
         "news": 0.709
       },
-      "close": 130.5,
+      "close": 127.83673469387755,
       "judged": true,
       "forward_return": 0.0589
     },
@@ -509,7 +509,7 @@
         "momentum": 0.239,
         "news": 0.653
       },
-      "close": 131.60000610351562,
+      "close": 128.9142916932398,
       "judged": true,
       "forward_return": 0.0755
     },
@@ -574,7 +574,7 @@
         "momentum": 0.233,
         "news": 0.189
       },
-      "close": 130.0,
+      "close": 127.3469387755102,
       "judged": true,
       "forward_return": 0.1078
     },
@@ -639,7 +639,7 @@
         "momentum": 0.095,
         "news": -0.687
       },
-      "close": 126.25,
+      "close": 123.6734693877551,
       "judged": true,
       "forward_return": 0.1547
     },
@@ -704,7 +704,7 @@
         "momentum": -0.348,
         "news": -0.465
       },
-      "close": 126.3499984741211,
+      "close": 123.77142707669005,
       "judged": true,
       "forward_return": 0.1585
     },
@@ -769,7 +769,7 @@
         "momentum": -0.225,
         "news": 0.43
       },
-      "close": 125.3499984741211,
+      "close": 122.79183523995536,
       "judged": true,
       "forward_return": 0.18
     },
@@ -834,7 +834,7 @@
         "momentum": -0.308,
         "news": 0.127
       },
-      "close": 126.13999938964844,
+      "close": 123.56571368781887,
       "judged": true,
       "forward_return": 0.1551
     },
@@ -899,7 +899,7 @@
         "momentum": -0.221,
         "news": 0.39
       },
-      "close": 127.80000305175781,
+      "close": 125.19183972417092,
       "judged": true,
       "forward_return": 0.1233
     },
@@ -964,7 +964,7 @@
         "momentum": -0.502,
         "news": 0.24
       },
-      "close": 128.8300018310547,
+      "close": 126.20081812021684,
       "judged": true,
       "forward_return": 0.1143
     },
@@ -1029,7 +1029,7 @@
         "momentum": -0.364,
         "news": -0.1
       },
-      "close": 130.3800048828125,
+      "close": 127.71918845663265,
       "judged": true,
       "forward_return": 0.1127
     },
@@ -1094,7 +1094,7 @@
         "momentum": -0.443,
         "news": 0.39
       },
-      "close": 130.25,
+      "close": 127.59183673469387,
       "judged": true,
       "forward_return": 0.1005
     },
@@ -1159,7 +1159,7 @@
         "momentum": -0.374,
         "news": -0.672
       },
-      "close": 129.61000061035156,
+      "close": 126.96489855707908,
       "judged": true,
       "forward_return": 0.1366
     },
@@ -1224,7 +1224,7 @@
         "momentum": -0.408,
         "news": -0.608
       },
-      "close": 130.97999572753906,
+      "close": 128.30693459024235,
       "judged": true,
       "forward_return": 0.1453
     },
@@ -1289,7 +1289,7 @@
         "momentum": -0.36,
         "news": -0.115
       },
-      "close": 129.08999633789062,
+      "close": 126.45550661670919,
       "judged": true,
       "forward_return": 0.1195
     },
@@ -1354,7 +1354,7 @@
         "momentum": -0.272,
         "news": 0.14
       },
-      "close": 130.85000610351562,
+      "close": 128.17959781568877,
       "judged": true,
       "forward_return": 0.1257
     },
@@ -1419,7 +1419,7 @@
         "momentum": -0.271,
         "news": 0.097
       },
-      "close": 131.75,
+      "close": 129.0612244897959,
       "judged": true,
       "forward_return": 0.0924
     },
@@ -1484,7 +1484,7 @@
         "momentum": -0.402,
         "news": -0.312
       },
-      "close": 130.14999389648438,
+      "close": 127.49387157206633,
       "judged": true,
       "forward_return": 0.1043
     },
@@ -1549,7 +1549,7 @@
         "momentum": -0.461,
         "news": -0.022
       },
-      "close": 130.41000366210938,
+      "close": 127.74857501594387,
       "judged": true,
       "forward_return": 0.0921
     },
@@ -1614,7 +1614,7 @@
         "momentum": -0.493,
         "news": -0.017
       },
-      "close": 130.14999389648438,
+      "close": 127.49387157206633,
       "judged": true,
       "forward_return": 0.0995
     },
@@ -1683,7 +1683,7 @@
         "news": 0.256,
         "relstr": 0.096
       },
-      "close": 134.58999633789062,
+      "close": 131.84326171875,
       "judged": true,
       "forward_return": 0.0449
     },
@@ -1753,7 +1753,7 @@
         "news": 0.278,
         "relstr": 0.012
       },
-      "close": 138.6699981689453,
+      "close": 135.83999820631377,
       "judged": true,
       "forward_return": 0.02
     },
@@ -1823,7 +1823,7 @@
         "news": 0.323,
         "relstr": -0.081
       },
-      "close": 142.02999877929688,
+      "close": 139.13142737563774,
       "judged": true,
       "forward_return": 0.0123
     },
@@ -1893,7 +1893,7 @@
         "news": 0.448,
         "relstr": -0.262
       },
-      "close": 144.5,
+      "close": 141.55102040816325,
       "judged": true,
       "forward_return": -0.0003
     },
@@ -1963,7 +1963,7 @@
         "news": 0.115,
         "relstr": -0.237
       },
-      "close": 146.25,
+      "close": 143.26530612244898,
       "judged": true,
       "forward_return": 0.0062
     },
@@ -2033,7 +2033,7 @@
         "news": 0.346,
         "relstr": -0.256
       },
-      "close": 146.85000610351562,
+      "close": 143.85306720344389,
       "judged": true,
       "forward_return": 0.0093
     },
@@ -2103,7 +2103,7 @@
         "news": 0.452,
         "relstr": -0.245
       },
-      "close": 148.3800048828125,
+      "close": 145.35184151785714,
       "judged": true,
       "forward_return": -0.0206
     },
@@ -2173,7 +2173,7 @@
         "news": 0.443,
         "relstr": -0.247
       },
-      "close": 146.1699981689453,
+      "close": 143.18693698182398,
       "judged": true,
       "forward_return": 0.0011
     },
@@ -2243,7 +2243,7 @@
         "news": 0.415,
         "relstr": -0.448
       },
-      "close": 144.0399932861328,
+      "close": 141.1004015864158,
       "judged": true,
       "forward_return": 0.0097
     },
@@ -2313,7 +2313,7 @@
         "news": 0.173,
         "relstr": -0.233
       },
-      "close": 144.02999877929688,
+      "close": 141.09061104910714,
       "judged": true,
       "forward_return": 0.0103
     },
@@ -2383,7 +2383,7 @@
         "news": 0.803,
         "relstr": -0.041
       },
-      "close": 145.55999755859375,
+      "close": 142.5893853635204,
       "judged": true,
       "forward_return": -0.0217
     },
@@ -2457,7 +2457,7 @@
         "relstr": 0.128,
         "rebound": 0.0
       },
-      "close": 143.82000732421875,
+      "close": 140.88490513392856,
       "judged": true,
       "forward_return": -0.0135
     },
@@ -2532,7 +2532,7 @@
         "relstr": 0.029,
         "rebound": 0.0
       },
-      "close": 147.8000030517578,
+      "close": 144.7836764588648,
       "judged": true,
       "forward_return": -0.0227
     },
@@ -2607,7 +2607,7 @@
         "relstr": -0.112,
         "rebound": 0.0
       },
-      "close": 150.5,
+      "close": 147.42857142857142,
       "judged": true,
       "forward_return": -0.0469
     },
@@ -2682,7 +2682,7 @@
         "relstr": -0.124,
         "rebound": 0.0
       },
-      "close": 145.0,
+      "close": 142.0408163265306,
       "judged": true,
       "forward_return": -0.0031
     },
@@ -2757,7 +2757,7 @@
         "relstr": -0.126,
         "rebound": 0.0
       },
-      "close": 147.7899932861328,
+      "close": 144.7738709741709,
       "judged": true,
       "forward_return": -0.0149
     },
@@ -2832,7 +2832,7 @@
         "relstr": -0.195,
         "rebound": 0.0
       },
-      "close": 144.4199981689453,
+      "close": 141.47265126753825,
       "judged": true,
       "forward_return": 0.012
     },
@@ -2907,7 +2907,7 @@
         "relstr": -0.118,
         "rebound": 0.0
       },
-      "close": 144.2100067138672,
+      "close": 141.2669453523597,
       "judged": true,
       "forward_return": 0.0155
     },
@@ -2982,7 +2982,7 @@
         "relstr": -0.243,
         "rebound": 0.0
       },
-      "close": 142.91000366210938,
+      "close": 139.99347297512756,
       "judged": true,
       "forward_return": 0.0249
     },
@@ -3013,7 +3013,8 @@
         "rebound": 0.0
       },
       "close": 868.0499877929688,
-      "judged": false
+      "judged": true,
+      "forward_return": -0.0455
     },
     {
       "date": "2026-12-01",
@@ -3027,7 +3028,8 @@
         "rebound": 0.0
       },
       "close": 1646.0,
-      "judged": false
+      "judged": true,
+      "forward_return": -0.0244
     },
     {
       "date": "2026-12-01",
@@ -3041,7 +3043,8 @@
         "rebound": 0.0
       },
       "close": 332.3999938964844,
-      "judged": false
+      "judged": true,
+      "forward_return": 0.0044
     },
     {
       "date": "2026-12-01",
@@ -3054,8 +3057,9 @@
         "relstr": -0.243,
         "rebound": 0.0
       },
-      "close": 143.59,
-      "judged": false
+      "close": 140.6595918367347,
+      "judged": true,
+      "forward_return": 0.0383
     },
     {
       "date": "2026-12-01",
@@ -3069,7 +3073,8 @@
         "rebound": 0.0
       },
       "close": 308.25,
-      "judged": false
+      "judged": true,
+      "forward_return": -0.0529
     },
     {
       "date": "2026-12-02",
@@ -3124,7 +3129,7 @@
         "relstr": -0.26,
         "rebound": 0.5
       },
-      "close": 141.13999938964844,
+      "close": 138.25959123883928,
       "judged": false
     },
     {
@@ -3194,7 +3199,7 @@
         "relstr": -0.133,
         "rebound": 0.5
       },
-      "close": 141.9600067138672,
+      "close": 139.06286371970663,
       "judged": false
     },
     {
@@ -3264,7 +3269,7 @@
         "relstr": 0.007,
         "rebound": 0.0
       },
-      "close": 144.30999755859375,
+      "close": 141.36489556760205,
       "judged": false
     },
     {
@@ -3334,7 +3339,7 @@
         "relstr": 0.054,
         "rebound": 0.0
       },
-      "close": 145.0,
+      "close": 142.0408163265306,
       "judged": false
     },
     {
@@ -3404,7 +3409,7 @@
         "relstr": 0.029,
         "rebound": 0.0
       },
-      "close": 147.6999969482422,
+      "close": 144.68571129623723,
       "judged": false
     },
     {
@@ -3474,7 +3479,7 @@
         "relstr": 0.038,
         "rebound": 0.0
       },
-      "close": 148.75999450683594,
+      "close": 145.7240762515944,
       "judged": false
     },
     {
@@ -3544,7 +3549,7 @@
         "relstr": -0.033,
         "rebound": 0.0
       },
-      "close": 145.8699951171875,
+      "close": 142.89305644132654,
       "judged": false
     },
     {
@@ -3614,7 +3619,7 @@
         "relstr": 0.039,
         "rebound": 0.0
       },
-      "close": 146.8699951171875,
+      "close": 143.87264827806123,
       "judged": false
     },
     {
@@ -3684,7 +3689,7 @@
         "relstr": 0.042,
         "rebound": 0.0
       },
-      "close": 145.97999572753906,
+      "close": 143.00081214126274,
       "judged": false
     },
     {
@@ -3754,7 +3759,7 @@
         "relstr": -0.218,
         "rebound": 0.0
       },
-      "close": 146.0500030517578,
+      "close": 143.06939074457907,
       "judged": false
     },
     {
@@ -3824,7 +3829,7 @@
         "relstr": -0.348,
         "rebound": 0.0
       },
-      "close": 142.94000244140625,
+      "close": 140.02285953443877,
       "judged": false
     },
     {
@@ -3894,7 +3899,7 @@
         "relstr": -0.299,
         "rebound": 0.0
       },
-      "close": 142.4199981689453,
+      "close": 139.51346759406889,
       "judged": false
     },
     {
@@ -3964,7 +3969,7 @@
         "relstr": -0.319,
         "rebound": 0.0
       },
-      "close": 145.0,
+      "close": 142.0408163265306,
       "judged": false
     },
     {
@@ -4034,7 +4039,7 @@
         "relstr": -0.23,
         "rebound": 0.0
       },
-      "close": 144.0,
+      "close": 141.0612244897959,
       "judged": false
     },
     {
@@ -4104,7 +4109,7 @@
         "relstr": -0.105,
         "rebound": 0.0
       },
-      "close": 145.08999633789062,
+      "close": 142.12897600446428,
       "judged": false
     },
     {
@@ -4174,7 +4179,7 @@
         "relstr": -0.251,
         "rebound": 0.0
       },
-      "close": 146.13999938964844,
+      "close": 143.15755042251274,
       "judged": false
     },
     {
@@ -4244,7 +4249,7 @@
         "relstr": -0.275,
         "rebound": 0.0
       },
-      "close": 146.69000244140625,
+      "close": 143.69632892219389,
       "judged": false
     },
     {
@@ -4314,7 +4319,7 @@
         "relstr": -0.496,
         "rebound": 0.0
       },
-      "close": 146.97999572753906,
+      "close": 143.98040397799744,
       "judged": false
     },
     {
@@ -4384,7 +4389,7 @@
         "relstr": -0.341,
         "rebound": 0.0
       },
-      "close": 147.0,
+      "close": 144.0,
       "judged": false
     },
     {
@@ -4399,6 +4404,76 @@
         "rebound": 0.0
       },
       "close": 298.04998779296875,
+      "judged": false
+    },
+    {
+      "date": "2026-12-30",
+      "symbol": "HDFCBANK.NS",
+      "views": {
+        "trend": 0.775,
+        "volatility": -0.0,
+        "momentum": 0.557,
+        "news": -0.405,
+        "relstr": 0.016,
+        "rebound": 0.0
+      },
+      "close": 831.7999877929688,
+      "judged": false
+    },
+    {
+      "date": "2026-12-30",
+      "symbol": "ICICIBANK.NS",
+      "views": {
+        "trend": 0.961,
+        "volatility": -0.0,
+        "momentum": 0.905,
+        "news": -0.603,
+        "relstr": 0.708,
+        "rebound": 0.0
+      },
+      "close": 1612.0,
+      "judged": false
+    },
+    {
+      "date": "2026-12-30",
+      "symbol": "PETRONET.NS",
+      "views": {
+        "trend": 0.978,
+        "volatility": -0.063,
+        "momentum": 0.896,
+        "news": 0.0,
+        "relstr": 0.686,
+        "rebound": 0.0
+      },
+      "close": 335.1000061035156,
+      "judged": false
+    },
+    {
+      "date": "2026-12-30",
+      "symbol": "IOC.NS",
+      "views": {
+        "trend": 0.705,
+        "volatility": -0.0,
+        "momentum": 0.235,
+        "news": 0.049,
+        "relstr": -0.357,
+        "rebound": 0.0
+      },
+      "close": 146.57000732421875,
+      "judged": false
+    },
+    {
+      "date": "2026-12-30",
+      "symbol": "ITC.NS",
+      "views": {
+        "trend": 0.361,
+        "volatility": -0.0,
+        "momentum": 0.426,
+        "news": 0.007,
+        "relstr": -0.157,
+        "rebound": 0.0
+      },
+      "close": 293.1000061035156,
       "judged": false
     }
   ],
@@ -4710,6 +4785,13 @@
       "volatility": 0.1663,
       "momentum": 0.2639,
       "news": 0.3412
+    },
+    {
+      "date": "2026-12-30",
+      "trend": 0.2223,
+      "volatility": 0.1703,
+      "momentum": 0.2678,
+      "news": 0.3396
     }
   ],
   "lessons": [
@@ -5871,6 +5953,31 @@
         "PETRONET.NS": 0.0206,
         "IOC.NS": 0.0249,
         "ITC.NS": -0.044
+      }
+    },
+    {
+      "learned_on": "2026-12-30",
+      "about_day": "2026-12-01",
+      "best": "volatility",
+      "worst": "trend",
+      "weights_before": {
+        "trend": 0.2285,
+        "volatility": 0.1663,
+        "momentum": 0.2639,
+        "news": 0.3412
+      },
+      "weights_after": {
+        "trend": 0.2223,
+        "volatility": 0.1703,
+        "momentum": 0.2678,
+        "news": 0.3396
+      },
+      "stocks": {
+        "HDFCBANK.NS": -0.0455,
+        "ICICIBANK.NS": -0.0244,
+        "PETRONET.NS": 0.0044,
+        "IOC.NS": 0.0383,
+        "ITC.NS": -0.0529
       }
     }
   ]
