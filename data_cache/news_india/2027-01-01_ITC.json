@@ -1,0 +1,102 @@
+{
+  "symbol": "ITC.NS",
+  "date": "2027-01-01",
+  "headlines": [
+    {
+      "title": "ITC advances Friday, outperforms market",
+      "source": "MarketWatch",
+      "published_utc": "2027-01-01T10:32:00+00:00",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOd09VQ2pBRlR6S3ZJVEdCQmtLdV9zOHF3ZERxaV9DM3Q2V0pvc0liMlpoR3VjYWRMYXM2RUw2NEcyaDZIdDZ5bGtpT01wMGN1RzNUanRIWWdobmN4MzBrQUZWdGNWS2dGSXVJbm1udG9kVEVKYXhSZXJCa1poVlotclczTFRMdjMtenV6b29oSGJPbDZLT090Y3RB?oc=5",
+      "relevant": true,
+      "sentiment": 1.0,
+      "material": 0.1,
+      "scorer": "openai/gpt-oss-20b",
+      "event": "other"
+    },
+    {
+      "title": "ITC climbs Thursday, outperforms competitors",
+      "source": "MarketWatch",
+      "published_utc": "2026-12-31T10:32:00+00:00",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQYnd6YUxoTUdncExrRE9aQ3ZWaHZKdUZzdExEenM5WmNfd1JrazJxeDh2X1ZZd3pJeVNBQW5GaGV3V2U3WTBRSGxPLUNUUVMzTkotQjVxNWswZ2xEdmVMc0VUTUd5SjhZNHB0cVp4Mm4xZUxvSHRkd2tyU3pESW9aVy1iNnJMczlHczRBOF9TMk1ES2RJNktxSWdCRmZpY2Ez?oc=5",
+      "relevant": true,
+      "sentiment": 1.0,
+      "material": 0.1,
+      "scorer": "openai/gpt-oss-20b",
+      "event": "other"
+    },
+    {
+      "title": "Service Tax: Reimbursed electricity, telephone and maintenance charges not includible in renting service value - CESTAT Kolkata",
+      "source": "CAclubindia",
+      "published_utc": "2026-12-31T08:27:00+00:00",
+      "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOelo3WXpCZXRLU2E0bEQtZnY5Z3duV3JIVHZvQVRqUFd6RmtOZzNVeVRYYV80MDdtbDhvam1MT1hqMk5RdWp2cGdDbjNpUzFPcGJrcjdUR1FDMGE4ZGpGT0Z4bmlWYnd5NFYwa256YTVaYXRuWFl3aTF1eEpIendMMmFyUjJybFlKdDQxSUF1X3JySDV6NHBBSTlvbkZSUkJrTEstVG1YM1l3RmM4NnhaUFJKY0Z6M2NfVmZ3V1A4bXNYTTZVMHFrd0toVEczMG81NEhRY0dSR3N6UHFOdk1aZHV3VzMzS2t5WWtjSmM4NjliSVZCRlE0QUhaS0g3Umx2?oc=5",
+      "relevant": false,
+      "sentiment": 0.0,
+      "material": 0.0,
+      "scorer": "openai/gpt-oss-20b",
+      "event": "other"
+    },
+    {
+      "title": "ITC falls Wednesday, underperforms competitors",
+      "source": "MarketWatch",
+      "published_utc": "2026-12-30T10:32:00+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZTVQMkxOb0I1QmtpYnNkQS1JTnRWZ095enBWWlFSa0M0OERza1o0Z0Q0M3h1eXlsN1FhNlR3V1pFM1E3b0FtelVZdGdMU2c2dkowemM1ckJEWExzWU1RSnFaX1dLUkdLcWtNVXBja05lMXZaQ0oyWWJDb0JLR3FqbnZ1R2lpY3h4ZGdLY2hxd014V1NMdUNQQTE5T1RxRjVlN2RV?oc=5",
+      "relevant": true,
+      "sentiment": -1.0,
+      "material": 0.1,
+      "scorer": "openai/gpt-oss-20b",
+      "event": "other"
+    },
+    {
+      "title": "Nifty 50 Top Losers: Last 5 Days (Weekly Losers)",
+      "source": "Trade Brains Portal",
+      "published_utc": "2026-12-30T08:04:09+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9ndl91QUt3WlU4WF80TUpuUlZRalYyeENLVHRxSWVOTzN5RlhNVnZqelhQRFVvSDJZazJyMktGTVY4a1llRU1na2ZxMDJ2ZGc3ZkxMaHhYbEx1Nm9rYnc?oc=5",
+      "relevant": false,
+      "sentiment": 0.0,
+      "material": 0.0,
+      "scorer": "openai/gpt-oss-20b",
+      "event": "other"
+    },
+    {
+      "title": "Swara Baby Products Share Price, Stock Price Today - NSE/BSE Live",
+      "source": "NDTV Profit",
+      "published_utc": "2026-12-30T08:00:00+00:00",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9fZDBkNXZYc1cwR1hnM2FOeFVFM1NTZTZadVFpaVZPU2ppME9ZUHpNTjVROTVwNHlDd2Z6WDlRdG1QUjVFQWxORUN4UlhwZHRJY1JVbmtsMWdtSzdxWHVrNklxbDBJMHZtbWJjTEtQWGVSTWJIZi11S1ZJUQ?oc=5",
+      "relevant": false,
+      "sentiment": 0.0,
+      "material": 0.0,
+      "scorer": "openai/gpt-oss-20b",
+      "event": "other"
+    },
+    {
+      "title": "Top 20 Shares For Long-Term Investment In India For December 2026",
+      "source": "Samco",
+      "published_utc": "2026-12-30T06:51:22+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOa19lTDRSSlBMY0kzOUhFc2JXTGxaaE9FWld6VlNwMVZ6N3BENjZRa1FZdFFJbjdDQ1MwMHZ5eHFheS1abWJBZGRJMFJZM3h5OVNxYW04eE1WUjhLN0VBT0ktMDA1c21NMUc2TkJIb3ZpTUFXOFdYWUlWWDd5QlJtalRacl91WlVDOGgzUkxtUXNzUEd6WVB1NVZsZEtJZnpxZjBKbjBHN1F1ajZ1Sk9EZlpEX0JYYWNi?oc=5",
+      "relevant": false,
+      "sentiment": 0.0,
+      "material": 0.0,
+      "scorer": "openai/gpt-oss-20b",
+      "event": "business"
+    },
+    {
+      "title": "Sophie Choudry's Jaipur getaway is straight out of a royal fairytale: Inside the Rs 50,000-a-night luxury hotel with private plunge pools, Mughal gardens and Aravalli views",
+      "source": "ET Now",
+      "published_utc": "2026-12-30T02:33:19+00:00",
+      "link": "https://news.google.com/rss/articles/CBMixwJBVV95cUxNN0MtaEZJbS1ZMk1Tbnl6QWkwbVlqc05mcVdfQzJlNUgyM2ZqcWppTUlWSHMwd004Mkg1a3ExcEowd3hqZnBTTlZTREZ6SUxDVm9pTjIyOVVlT3F2ODRWTjRyVHY5RzVuNm1DVUFZa1BBSUo5M2laTjdHOV9SOUs2WThqa1JKY1VFYVY3R2tiRUhCUldGc1hyTEE1UXNsTGptdnZFV080S3BKUUlINmNTd3pqLXJVUUZUc3hUdnE1R1ZCRUpGUDFFYjNRbk5VY0VwQm1Oc2piU3BvdUVzU2F5aUdfZG9qaVhvbVh5S3lRekpDODBKTFAzdDBsRS1ad2doQWNURE5aV2Qwa0l4Wmx1cXUySjRiQ0lCV00zOGl2cEpsSzB1YW9kWG42S2dmWmttS014cWQ2T3hEcEJFSGh6c3M5Tm5IeFHSAcwCQVVfeXFMTkxHRlQtanRoaTQyMlJyTjJ6T1RzWkJpWU1LTElfUHJwSDFZS2psU2M3bWhZRGJJckFHMWhBbEF5NlZxU3paTlRWVzdCZjJTMjFfRzJoSmJ3em5MVWtfcXBBWGxfQ3ZOYVcxNndUazNhbHJVdTd6djNCcHZiVUROeGdRTmdUU0twVmpQZ2hZc0ZnSUpnTlBYNmtvZkkybl8wMFU4T0k1by15ZTJkNDF2UmpGZlA2VXJ6SG5PTU8yekVqQVpVZ3k1R0tpcWFrM1AzSHppYjBhZE1hZmdEYW9RaU1MQWJaSTZnNzFYdm9KMmpCU2daVGhwelRQVWo0QTZKWUxka3k0RTE4RDhDWFRGTllpaXBaU0hTS3lqU0hQYXV4TGozSmR3VWJGTDl1T1dQYUgtOTI0dHVuT25oNkZKd2luQmVUWnUtOWY3MHI?oc=5",
+      "relevant": false,
+      "sentiment": 0.0,
+      "material": 0.0,
+      "scorer": "openai/gpt-oss-20b",
+      "event": "other"
+    }
+  ],
+  "signal": {
+    "score": 0.608,
+    "strength": 0.096,
+    "material_count": 0,
+    "view": 0.059
+  },
+  "scorer": "openai/gpt-oss-20b",
+  "fetched_utc": "2027-01-01T13:05:27.515640+00:00"
+}
