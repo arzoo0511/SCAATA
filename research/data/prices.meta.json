@@ -1,9 +1,9 @@
 {
   "source": "Yahoo Finance via yfinance (adjusted; bad opens repaired, zero-volume bars dropped)",
-  "retrieved_utc": "2026-12-26T10:25:14+00:00",
+  "retrieved_utc": "2027-01-02T10:40:03+00:00",
   "first": "2006-01-02",
-  "last": "2026-12-24",
-  "sessions": 5168,
+  "last": "2027-01-01",
+  "sessions": 5173,
   "symbols": [
     "HDFCBANK.NS",
     "ICICIBANK.NS",
@@ -11,5 +11,5 @@
     "IOC.NS",
     "ITC.NS"
   ],
-  "sha256": "7c725dc39b12adfc5a9fecca2db9c1d6e1da1640d8075abe867cb3fe6022ed11"
+  "sha256": "de58f2d2fd6d39007141ba708a34d2e6cbf5c0dbb24a98399cd92554178d95ac"
 }
